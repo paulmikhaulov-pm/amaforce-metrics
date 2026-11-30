@@ -5,32 +5,483 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amaforce — метрики команды</title>
 <style>
- body{margin:0;background:#0D1117;color:#E6EDF3;font:15px/1.55 system-ui,sans-serif}
- .wrap{max-width:900px;margin:0 auto;padding:40px 24px}
- .muted{color:#7D8590;font-size:13px}
- table{width:100%;border-collapse:collapse;margin-top:20px}
- th,td{padding:8px 0;border-bottom:1px solid #21262D;text-align:right}
- th:first-child,td:first-child{text-align:left}
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+:root{
+  --bg:#0D1117; --panel:#161B22; --panel-2:#1C2128;
+  --line:#21262D; --line-2:#30363D;
+  --fg:#E6EDF3; --fg-2:#7D8590; --fg-3:#484F58;
+  --red:#F85149; --orange:#D29922; --blue:#388BFD;
+  --green:#3FB950; --purple:#A371F7; --cyan:#39C5CF;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;line-height:1.55}
+.wrap{max-width:1400px;margin:0 auto;padding:0 24px 72px}
+.topbar{height:3px;background:linear-gradient(90deg,var(--blue),var(--purple) 45%,var(--orange))}
+header{padding:44px 0 30px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(26px,3.4vw,40px);line-height:1.12;font-weight:700;letter-spacing:-.02em;margin:0 0 10px}
+.sub{color:var(--fg-2);font-size:15px;margin:0;max-width:78ch}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pill{border:1px solid var(--line-2);border-radius:999px;padding:5px 13px;font-size:12.5px;color:var(--fg-2);background:var(--panel)}
+.pill b{color:var(--fg);font-weight:600}
+.pill.fresh b{color:var(--green)}
+.pill.stale b{color:var(--red)}
+.hero{margin:34px 0 0;background:var(--panel);border:1px solid var(--line-2);border-radius:10px;overflow:hidden;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr)}
+.hero-note{padding:30px;border-right:1px solid var(--line-2)}
+.hero-note h2{font-size:20px;font-weight:600;margin:0 0 12px;letter-spacing:-.01em;line-height:1.25}
+.hero-note p{color:var(--fg-2);font-size:14px;margin:0 0 12px}
+.hero-note p:last-child{margin-bottom:0}
+.hero-note strong{color:var(--fg);font-weight:600}
+.hero-chart{padding:22px 26px 18px;min-width:0}
+section{margin-top:52px}
+h2.sec{font-size:19px;font-weight:600;margin:0 0 6px;letter-spacing:-.01em}
+.sec-sub{color:var(--fg-2);font-size:13.5px;margin:0 0 20px;max-width:78ch}
+.rule{height:1px;background:var(--line);margin:0 0 18px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel{background:var(--panel);border:1px solid var(--line-2);border-radius:8px;padding:20px 22px;min-width:0}
+.panel h3{font-size:15px;font-weight:600;margin:0 0 3px}
+.panel .cap{font-size:12.5px;color:var(--fg-2);margin:0 0 16px}
+.cbox{position:relative;width:100%}
+.ins{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ins .card{background:var(--panel);border:1px solid var(--line-2);border-radius:8px;padding:19px 20px}
+.ins .card h4{font-size:14.5px;font-weight:600;margin:0 0 8px;line-height:1.35}
+.ins .card p{font-size:13.5px;color:var(--fg-2);margin:0;line-height:1.55}
+.ins .card p+p{margin-top:9px}
+.ins .card b{color:var(--fg);font-weight:600}
+.tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;margin-bottom:10px}
+.t-warn{background:rgba(248,81,73,.13);color:var(--red)}
+.t-watch{background:rgba(210,153,34,.14);color:var(--orange)}
+.t-ok{background:rgba(63,185,80,.13);color:var(--green)}
+.dt{width:100%;border-collapse:collapse;font-size:13.5px}
+.dt th{text-align:right;font-weight:500;color:var(--fg-2);font-size:12.5px;padding:0 0 10px 12px;border-bottom:1px solid var(--line-2)}
+.dt th:first-child{text-align:left;padding-left:0}
+.dt td{padding:9px 0 9px 12px;border-bottom:1px solid var(--line);text-align:right;font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums}
+.dt td:first-child{text-align:left;font-family:'IBM Plex Sans',sans-serif;padding-left:0}
+.dt tr:last-child td{border-bottom:none}
+.dt .muted{color:var(--fg-3)}
+.dt td.name{font-family:'IBM Plex Sans',sans-serif;text-align:left}
+.bar-cell{display:flex;align-items:center;gap:8px;justify-content:flex-end}
+.bar-cell .b{height:6px;border-radius:3px;background:var(--blue);flex:0 0 auto}
+.tabs{display:flex;gap:4px;margin:26px 0 0;border-bottom:1px solid var(--line-2)}
+.tab{appearance:none;background:none;border:none;cursor:pointer;font-family:inherit;font-size:14.5px;font-weight:500;color:var(--fg-2);padding:11px 18px;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab:hover{color:var(--fg)}
+.tab[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--blue)}
+.tab:focus-visible{outline:2px solid var(--blue);outline-offset:-2px;border-radius:3px}
+.pane[hidden]{display:none}
+.note{background:var(--panel-2);border:1px solid var(--line-2);border-left:3px solid var(--orange);border-radius:6px;padding:18px 22px;margin-bottom:24px}
+.note h3{font-size:14.5px;font-weight:600;margin:0 0 10px}
+.note p{font-size:13.5px;color:var(--fg-2);margin:0 0 9px;line-height:1.55}
+.note p:last-child{margin-bottom:0}
+.note b{color:var(--fg);font-weight:600}
+footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--line);color:var(--fg-3);font-size:12.5px;line-height:1.6}
+footer b{color:var(--fg-2)}
+#err{display:none;margin:40px 0;color:var(--red)}
+@media(max-width:1200px){.ins{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero-note{border-right:none;border-bottom:1px solid var(--line-2)}.grid-2{grid-template-columns:1fr}}
+@media(max-width:600px){.wrap{padding:0 16px 56px}.ins{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<!-- Placeholder: proves the daily pipeline end to end.
-     The full dashboard layout replaces this page and reads the same data.json. -->
+<div class="topbar"></div>
 <div class="wrap">
- <h1>Amaforce — метрики команды</h1>
- <p class="muted" id="meta">Загрузка…</p>
- <table id="t"></table>
+
+<header>
+  <h1>Team Performance Metrics — Amaforce</h1>
+  <p class="sub" id="sub"></p>
+  <div class="pills" id="pills"></div>
+</header>
+<p id="err">Не удалось загрузить данные (data.json).</p>
+
+<div class="tabs" role="tablist">
+  <button class="tab" role="tab" id="tb-team" aria-controls="pane-team" aria-selected="true">Team metrics</button>
+  <button class="tab" role="tab" id="tb-indiv" aria-controls="pane-indiv" aria-selected="false">Individual metrics</button>
 </div>
+
+<div class="pane" id="pane-team" role="tabpanel" aria-labelledby="tb-team">
+  <div class="hero">
+    <div class="hero-note" id="heroNote"></div>
+    <div class="hero-chart"><div class="cbox" style="height:296px"><canvas id="cHero"></canvas></div></div>
+  </div>
+
+  <section>
+    <h2 class="sec">Все показатели</h2>
+    <p class="sec-sub" id="tblSub"></p>
+    <div class="rule"></div>
+    <div class="panel"><div style="overflow-x:auto"><table class="dt" id="tbl"></table></div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">Поток</h2>
+    <p class="sec-sub">Сколько работы приходит и сколько уходит. Разрыв между этими линиями — это и есть рост бэклога.</p>
+    <div class="rule"></div>
+    <div class="grid-2">
+      <div class="panel"><h3>Приход и поставка, задач в рабочий день</h3><p class="cap">Текущий месяц — по рабочим дням, прошедшим на момент данных</p><div class="cbox" style="height:270px"><canvas id="cFlow"></canvas></div></div>
+      <div class="panel"><h3>Просроченные задачи</h3><p class="cap">Снимок на конец месяца (для текущего — на последний день данных)</p><div class="cbox" style="height:270px"><canvas id="cOverdue"></canvas></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">Ёмкость команды</h2>
+    <p class="sec-sub">Сколько человек сдавало код и сколько дней они отработали. Человеко-дни берутся из PeopleForce; пока выгрузки за месяц нет, значение пустое.</p>
+    <div class="rule"></div>
+    <div class="grid-2">
+      <div class="panel"><h3>Отработано человеко-дней</h3><p class="cap">Только те, кто сдавал код в этом месяце, за вычетом отпусков и больничных</p><div class="cbox" style="height:270px"><canvas id="cCapDays"></canvas></div></div>
+      <div class="panel"><h3>Задач на человеко-день</h3><p class="cap">Поставлено задач, делённое на отработанные человеко-дни</p><div class="cbox" style="height:270px"><canvas id="cCapRate"></canvas></div></div>
+    </div>
+    <div class="panel" style="margin-top:18px"><table class="dt" id="tblCap"></table></div>
+  </section>
+
+  <section>
+    <h2 class="sec">Накопительная диаграмма потока (CFD)</h2>
+    <p class="sec-sub">Сколько задач находится на каждой стадии в каждый рабочий день. Нижняя зелёная зона — поставленное нарастающим итогом, выше — незавершённая работа по стадиям.</p>
+    <div class="rule"></div>
+    <div class="panel"><h3 id="cfdTitle"></h3><p class="cap" id="cfdCap"></p><div class="cbox" style="height:420px"><canvas id="cCFD"></canvas></div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">Где стоит работа</h2>
+    <p class="sec-sub">Среднее время на стадии. Там, где среднее сильно больше медианы (видно при наведении), стадия не «медленная», а содержит несколько застрявших задач.</p>
+    <div class="rule"></div>
+    <div class="panel"><h3>Среднее время на стадии по месяцам, рабочих дней</h3><p class="cap">Стадии упорядочены по значению последнего полного месяца. Наведите курсор, чтобы увидеть медиану и число прохождений</p><div class="cbox" style="height:460px"><canvas id="cStages"></canvas></div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">Возвраты</h2>
+    <p class="sec-sub">Задачи, отправленные на доработку: из QA обратно в разработку и из ревью назад к автору, в процентах от поставленного за месяц.</p>
+    <div class="rule"></div>
+    <div class="panel"><h3>Возвраты, % от поставки</h3><p class="cap">Число задач — в подсказке</p><div class="cbox" style="height:280px"><canvas id="cRet"></canvas></div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">Что это значит</h2>
+    <p class="sec-sub">Выводы формируются автоматически из чисел выше: сравнивается последний полный месяц с предыдущим.</p>
+    <div class="rule"></div>
+    <div class="ins" id="insTeam"></div>
+  </section>
+</div>
+
+<div class="pane" id="pane-indiv" role="tabpanel" aria-labelledby="tb-indiv" hidden>
+  <section style="margin-top:34px">
+    <div class="note">
+      <h3>Что здесь измеряется и чего эти числа не показывают</h3>
+      <p>В истории доски нет поля «исполнитель» — есть только <b>кто передвинул задачу</b>. Поэтому «сдал в ревью» означает: этот человек перевёл задачу в Code Review. Обычно это и есть тот, кто писал код, но не всегда: за коллегу могли двинуть лид или менеджер.</p>
+      <p>Числа <b>не сопоставимы между людьми напрямую</b>: задачи разного размера и сложности, выборки разные.</p>
+      <p>Это материал для разговора, а не для оценки. Высокая доля возвратов может означать и слабое качество, и то, что человеку достаются самые сложные задачи.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">Переделки: как быстро их подхватывают</h2>
+    <p class="sec-sub">Сколько задача лежит в стадии «Возврат из QA», прежде чем её снова возьмут в работу. На человека событий слишком мало, поэтому показатель командный.</p>
+    <div class="rule"></div>
+    <div class="grid-2">
+      <div class="panel"><h3>Время до подхвата возврата</h3><p class="cap">Медиана и среднее в рабочих днях. Разрыв между ними — отдельные задачи, пролежавшие неделями</p><div class="cbox" style="height:270px"><canvas id="cRework"></canvas></div></div>
+      <div class="panel"><h3>Доля взятого, что дошло до прода</h3><p class="cap">Из задач, впервые взятых в разработку в этом месяце. Последние месяцы занижены: часть взятого ещё в работе</p><div class="cbox" style="height:270px"><canvas id="cFinTeam"></canvas></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">Разработка по месяцам</h2>
+    <p class="sec-sub">Сколько каждый передавал в ревью и какая доля взятого им в работу дошла до прода. В списке — все, кто передал в ревью хотя бы 10 задач за период и был активен в последние два месяца.</p>
+    <div class="rule"></div>
+    <div class="panel"><h3>Сдано в ревью</h3><p class="cap">Число переводов задачи в Code Review за месяц</p><div class="cbox" id="boxVol" style="height:330px"><canvas id="cDevVol"></canvas></div></div>
+    <div class="panel" style="margin-top:18px"><h3>Доведено до прода, % от взятого в работу</h3><p class="cap">Знаменатель — задачи, которые человек первым перевёл в разработку в этом месяце. Серым — выборка меньше 10 задач</p><div class="cbox" id="boxFin" style="height:330px"><canvas id="cDevFin"></canvas></div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">Скорость и качество</h2>
+    <p class="sec-sub">Lead time — по задачам, поставленным в этом месяце, от момента, когда человек первым перевёл задачу в разработку.</p>
+    <div class="rule"></div>
+    <div class="grid-2">
+      <div class="panel"><h3>Lead time от взятия в работу</h3><p class="cap">Медиана в рабочих днях. Серым — выборка меньше 10 задач</p><div class="cbox" id="boxLead" style="height:330px"><canvas id="cDevLead"></canvas></div></div>
+      <div class="panel"><h3>Вернулось с ревью, % завершённых ревью</h3><p class="cap">Знаменатель — только завершённые ревью, иначе текущий месяц выглядел бы чище из-за открытых. Серым — выборка меньше 10</p><div class="cbox" id="boxRet" style="height:330px"><canvas id="cDevRet"></canvas></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">Таблица по разработчикам за период</h2>
+    <div class="rule"></div>
+    <div class="panel"><div style="overflow-x:auto"><table class="dt" id="tblDev" style="min-width:820px"></table></div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">Тестирование</h2>
+    <p class="sec-sub">Кто переводил задачи из QA Testing дальше и как часто отправлял их обратно на доработку.</p>
+    <div class="rule"></div>
+    <div class="panel"><div style="overflow-x:auto"><table class="dt" id="tblQA"></table></div></div>
+  </section>
+
+  <section>
+    <h2 class="sec">Что видно по людям</h2>
+    <div class="rule"></div>
+    <div class="ins" id="insPeople"></div>
+  </section>
+</div>
+
+<footer>
+  <span id="footSrc"></span><br>
+  <b>Определения.</b> «Поставлено» — задача, последний переход которой ведёт в Closed и которая по пути проходила QA Testing, Ready for Release или Released; всё прочее закрытое — административное закрытие.
+  Lead time — рабочие дни (пн–пт, праздники не исключаются) от создания до этого перехода; cycle time — от первого перевода в «В разработке». p90 — по методу ближайшего ранга.
+  Время на стадии — по каждому прохождению, обрезанному границами месяца и моментом завершения задачи. CFD и «в работе» — незавершённые задачи по текущей стадии на конец дня.
+  «Вернулось с ревью» — переход из Code Review в In Development, Ready for Development, Sprint Backlog или Returned from QA; «возврат из QA» — попадание в Returned from QA.
+  Время подхвата возврата — от попадания в Returned from QA до следующего перехода или завершения задачи.
+  «Доведено до прода» — доля поставленных среди задач, впервые взятых в разработку в месяце; «ещё в работе» — не закрытые и не завершённые.
+  Приход, просрочка и баги (задачи со словом bug в названии) — из списка задач Teamwork; за июль–октябрь 2026 — значения опубликованного дашборда. Ёмкость — из PeopleForce.<br>
+  <b>Проверка.</b> Определения закреплены тестами на исходной выгрузке от 04.11.2026; поток, lead/cycle time, возвраты, подхват возвратов, доля дошедшего до прода и вся вкладка Individual воспроизводят октябрьский дашборд в точности.
+  Таблица стадий и CFD считаются по определениям выше и расходятся с октябрьской версией на единицы (там «Готово к разработке» включало больше задач).<br>
+  Обновляется автоматически каждый день: GitHub Actions → Teamwork API → пересчёт → GitHub Pages.
+</footer>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
 <script>
-fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{
-  const f=s=>new Date(s).toLocaleString('ru-RU',{timeZone:'Europe/Warsaw'});
-  document.getElementById('meta').textContent=
-    `Данные до ${f(D.data_until)} · пересчитано ${f(D.generated_at)} (Варшава)`;
-  const rows=[['Поставлено',D.delivered],['Закрыто административно',D.admin_closed],
-    ['Lead time, медиана',D.lead.median],['Lead time, среднее',D.lead.mean],['Lead time, p90',D.lead.p90]];
-  document.getElementById('t').innerHTML='<tr><th></th>'+D.months.map(m=>`<th>${m}</th>`).join('')+'</tr>'+
-    rows.map(([k,v])=>`<tr><td>${k}</td>`+v.map(x=>`<td>${x??'—'}</td>`).join('')+'</tr>').join('');
-});
+const C={line:'#21262D',line2:'#30363D',fg:'#E6EDF3',fg2:'#7D8590',fg3:'#484F58',p2:'#1C2128',
+ red:'#F85149',orange:'#D29922',blue:'#388BFD',green:'#3FB950',purple:'#A371F7',cyan:'#39C5CF'};
+const PALETTE=[C.orange,C.purple,C.green,C.blue,C.cyan,C.red];
+const RU={'Blocked':'Заблокировано','Code Review':'Ревью кода','Task Owner Validation':'Приёмка владельцем',
+ 'Ready for Development':'Готово к разработке','Returned from QA':'Возврат из QA','Ready for Release':'Готово к релизу',
+ 'Released':'Выпущено','In Development':'В разработке','Ready for QA':'Готово к QA','QA Testing':'Тестирование','Sprint Backlog':'Спринт-бэклог'};
+const CFD_COLORS={'Ready for Development':'#484F58','Sprint Backlog':'#6E7681','In Development':'#388BFD','Code Review':'#D29922',
+ 'Ready for QA':'#39C5CF','QA Testing':'#3FB950','Returned from QA':'#F85149','Task Owner Validation':'#A371F7',
+ 'Ready for Release':'#1F6FEB','Released':'#2EA043','Blocked':'#8B1A16'};
+const MONTHS_RU=['Январь','Февраль','Март','Апрель','Май','Июнь','Июль','Август','Сентябрь','Октябрь','Ноябрь','Декабрь'];
+const MONTHS_GEN=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+
+const fmt=(v,d=1)=>v==null?'—':Number(v).toLocaleString('ru-RU',{minimumFractionDigits:d,maximumFractionDigits:d});
+const n0=v=>v==null?'—':Number(v).toLocaleString('ru-RU');
+const dt=s=>new Date(s).toLocaleString('ru-RU',{timeZone:'Europe/Warsaw',day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+const sum=a=>a.reduce((x,y)=>x+(y||0),0);
+const chg=(a,b)=>(a==null||!b)?null:Math.round((a-b)/b*100);
+const sign=x=>x>0?'+'+x:''+x;
+
+function setupChartDefaults(){
+  const d=Chart.defaults;
+  d.font.family="'IBM Plex Sans',system-ui,sans-serif"; d.font.size=12; d.color=C.fg2; d.maintainAspectRatio=false;
+  Object.assign(d.plugins.legend.labels,{usePointStyle:true,boxWidth:7,boxHeight:7,padding:15});
+  Object.assign(d.plugins.tooltip,{backgroundColor:C.p2,borderColor:C.line2,borderWidth:1,titleColor:C.fg,bodyColor:C.fg2,padding:11,cornerRadius:5,boxPadding:4});
+}
+const AX=(unit,extra={})=>Object.assign({grid:{color:C.line,drawTicks:false},border:{display:false},ticks:{padding:8,callback:v=>unit?v+unit:v}},extra);
+const AXX={grid:{display:false},border:{color:C.line2},ticks:{padding:6}};
+
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(render).catch(e=>{document.getElementById('err').style.display='block';console.error(e);});
+
+function render(D){
+  setupChartDefaults();
+  const T=D.team, M=D.months, nM=M.length;
+  const L=M.map((m,i)=>MONTHS_RU[+m.slice(5)-1]+((i===nM-1&&D.partialLast)?'*':''));
+  const MC=M.map((_,i)=>PALETTE[i%PALETTE.length]);
+  const until=new Date(D.dataUntil);
+  const untilTxt=until.toLocaleDateString('ru-RU',{timeZone:'Europe/Warsaw'});
+  // last full month index and the one before
+  const lf=D.partialLast?nM-2:nM-1, pf=lf-1;
+  const ageH=(Date.now()-until.getTime())/36e5;
+
+  // ----- header -----
+  document.getElementById('sub').textContent=
+    `Поток разработки Amaforce, ${L[0].replace('*','').toLowerCase()} — ${L[nM-1].replace('*','').toLowerCase()} ${M[nM-1].slice(0,4)}`+
+    (D.partialLast?` (текущий месяц* — по ${untilTxt})`:'')+
+    `. Считано по полной истории переходов: ${n0(D.tasks)} задач, ${n0(D.transitions)} переходов. Все длительности — в рабочих днях по графику 5/2.`;
+  document.getElementById('pills').innerHTML=
+    M.map((m,i)=>`<span class="pill">${L[i]} <b>${T.delivered[i]}</b> поставлено</span>`).join('')+
+    `<span class="pill ${ageH<36?'fresh':'stale'}">Данные до <b>${dt(D.dataUntil)}</b></span>`+
+    `<span class="pill">Пересчитано <b>${dt(D.generatedAt)}</b></span>`+
+    `<span class="pill">Источник: <b>Teamwork, workflow A4C</b></span>`;
+  document.getElementById('footSrc').textContent=
+    `Данные: Teamwork Projects, проект AMAFORCE (390042), workflow A4C. ${n0(D.tasks)} задач, ${n0(D.transitions)} переходов, данные до ${dt(D.dataUntil)} (Варшава).`;
+
+  // ----- hero -----
+  const dPct=chg(T.delivered[lf],T.delivered[pf]);
+  const best=T.deliveredPerDay.slice(0,lf+1).every((v,i)=>i===lf||v<=T.deliveredPerDay[lf]);
+  const leadUp=T.lead.med[lf]>T.lead.med[pf];
+  document.getElementById('heroNote').innerHTML=
+    `<h2>${L[lf]}: ${T.delivered[lf]} задач поставлено${dPct!=null?` (${sign(dPct)}% к прошлому месяцу)`:''}${best?' — лучший темп за период':''}.</h2>`+
+    `<p><strong>${fmt(T.deliveredPerDay[lf],2)}</strong> задачи в рабочий день против ${fmt(T.deliveredPerDay[pf],2)} в ${MONTHS_GEN[+M[pf].slice(5)-1]}.</p>`+
+    `<p>Медиана lead time ${leadUp?'выросла':'снизилась'} с ${fmt(T.lead.med[pf])} до <strong>${fmt(T.lead.med[lf])}</strong> рабочего дня, p90 — с ${fmt(T.lead.p90[pf])} до ${fmt(T.lead.p90[lf])}. `+
+    `В работе на конец месяца — ${T.wipEnd[lf]} задач (было ${T.wipEnd[pf]}).</p>`+
+    (D.partialLast?`<p>${L[nM-1]}: на ${untilTxt} поставлено ${T.delivered[nM-1]}, ${fmt(T.deliveredPerDay[nM-1],2)} в рабочий день.</p>`:'');
+  new Chart(document.getElementById('cHero'),{type:'line',
+    data:{labels:L,datasets:[
+      {label:'p90 (худшие 10%)',data:T.lead.p90,borderColor:C.red,backgroundColor:'rgba(248,81,73,.10)',fill:true,tension:.35,borderWidth:2.5,pointRadius:4,pointBackgroundColor:C.red,pointBorderWidth:0},
+      {label:'Среднее',data:T.lead.avg,borderColor:C.orange,backgroundColor:'rgba(210,153,34,.10)',fill:true,tension:.35,borderWidth:2.5,pointRadius:4,pointBackgroundColor:C.orange,pointBorderWidth:0},
+      {label:'Медиана',data:T.lead.med,borderColor:C.green,backgroundColor:'rgba(63,185,80,.12)',fill:true,tension:.35,borderWidth:2.5,pointRadius:4,pointBackgroundColor:C.green,pointBorderWidth:0}]},
+    options:{interaction:{mode:'index',intersect:false},scales:{y:AX(' р.д.',{beginAtZero:true}),x:AXX},
+      plugins:{title:{display:true,text:'Lead time поставленных задач, рабочих дней',color:C.fg2,align:'start'},legend:{position:'bottom'},
+        tooltip:{callbacks:{label:c=>` ${c.dataset.label}: ${c.parsed.y} раб. дней`}}}}});
+
+  // ----- main table -----
+  document.getElementById('tblSub').textContent=
+    `Рабочих дней: ${M.map((m,i)=>`${L[i].toLowerCase()} — ${T.workdays[i]}`).join(', ')}. «Поставлено» — задачи, закрытые после прохождения QA или релиза; административные закрытия показаны отдельной строкой и в поток не входят.`;
+  const rows=[
+    ['Поставлено задач',T.delivered,n0],['Закрыто административно',T.admin,n0],['Создано задач',T.arrived,n0],
+    ['Прирост бэклога',T.backlogGrowth,v=>v==null?'—':sign(v)],['В работе на конец месяца',T.wipEnd,n0],['Просрочено на конец',T.overdue,n0],
+    ['Lead time, медиана',T.lead.med,v=>v==null?'—':fmt(v)+' р.д.'],['Lead time, среднее',T.lead.avg,v=>v==null?'—':fmt(v)+' р.д.'],
+    ['Lead time, p90',T.lead.p90,v=>v==null?'—':fmt(v)+' р.д.'],
+    ['Cycle time, медиана',T.cycle.med,v=>v==null?'—':fmt(v)+' р.д.'],['Cycle time, среднее',T.cycle.avg,v=>v==null?'—':fmt(v)+' р.д.'],
+    ['Возвраты из QA',T.qaPct,v=>v==null?'—':v+'%'],['Возвраты из ревью',T.reviewPct,v=>v==null?'—':v+'%'],
+    ['Открыто / закрыто багов',M.map((_,i)=>i),i=>`${n0(T.bugsOpened[i])} / ${n0(T.bugsClosed[i])}`]];
+  document.getElementById('tbl').innerHTML='<thead><tr><th>Показатель</th>'+L.map(l=>`<th>${l}</th>`).join('')+'</tr></thead><tbody>'+
+    rows.map(([k,a,f])=>`<tr><td>${k}</td>`+a.map(v=>`<td>${f(v)}</td>`).join('')+'</tr>').join('')+'</tbody>';
+
+  // ----- flow -----
+  new Chart(document.getElementById('cFlow'),{type:'bar',
+    data:{labels:L,datasets:[
+      {label:'Приходит',data:T.arrivedPerDay,backgroundColor:C.orange,borderRadius:3,barPercentage:.72,categoryPercentage:.62},
+      {label:'Поставляется',data:T.deliveredPerDay,backgroundColor:C.green,borderRadius:3,barPercentage:.72,categoryPercentage:.62}]},
+    options:{scales:{y:AX('',{beginAtZero:true}),x:AXX},plugins:{legend:{position:'bottom'},
+      tooltip:{callbacks:{label:c=>` ${c.dataset.label}: ${c.parsed.y} в рабочий день`,
+        afterBody:c=>{const i=c[0].dataIndex;return [`Всего: ${n0(T.arrived[i])} создано, ${T.delivered[i]} поставлено`];}}}}}});
+  new Chart(document.getElementById('cOverdue'),{type:'line',
+    data:{labels:L,datasets:[{label:'Просрочено',data:T.overdue,borderColor:C.blue,backgroundColor:'rgba(56,139,253,.13)',fill:true,tension:.35,borderWidth:2.5,pointRadius:5,pointBackgroundColor:C.blue,pointBorderWidth:0,spanGaps:true}]},
+    options:{scales:{y:AX('',{beginAtZero:true}),x:AXX},plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>` ${c.parsed.y} просроченных задач`}}}}});
+
+  // ----- capacity -----
+  const CAP=T.capacity;
+  new Chart(document.getElementById('cCapDays'),{type:'bar',data:{labels:L,datasets:[{label:'Человеко-дни',data:CAP.personDays,backgroundColor:C.cyan,borderRadius:4,barPercentage:.6,categoryPercentage:.7}]},
+    options:{scales:{y:AX('',{beginAtZero:true}),x:AXX},plugins:{legend:{display:false}}}});
+  new Chart(document.getElementById('cCapRate'),{type:'bar',data:{labels:L,datasets:[{label:'Задач на человеко-день',data:CAP.perPersonDay,backgroundColor:C.purple,borderRadius:4,barPercentage:.6,categoryPercentage:.7}]},
+    options:{scales:{y:AX('',{beginAtZero:true}),x:AXX},plugins:{legend:{display:false}}}});
+  const capRows=[['Разработчиков, сдававших код',CAP.devs,n0],['Отработано человеко-дней',CAP.personDays,v=>fmt(v)],['В среднем дней на человека',CAP.perDev,v=>fmt(v)],
+    ['Поставлено задач',T.delivered,n0],['Задач на разработчика',CAP.perHead,v=>fmt(v)],['Задач на человеко-день',CAP.perPersonDay,v=>fmt(v,2)]];
+  document.getElementById('tblCap').innerHTML='<thead><tr><th>Показатель</th>'+L.map(l=>`<th>${l}</th>`).join('')+'</tr></thead><tbody>'+
+    capRows.map(([k,a,f])=>`<tr><td>${k}</td>`+a.map(v=>`<td${v==null?' class="muted"':''}>${v==null?'—':f(v)}</td>`).join('')+'</tr>').join('')+'</tbody>';
+
+  // ----- CFD -----
+  const F=T.cfd;
+  document.getElementById('cfdTitle').textContent=`Состояние доски по рабочим дням, ${F.labels[0]} — ${F.labels[F.labels.length-1]}`;
+  document.getElementById('cfdCap').textContent=`${F.labels.length} рабочих дней. Нижняя зелёная полоса — поставленное, она только растёт. В работе на ${F.labels[F.labels.length-1]} — ${T.wipEnd[nM-1]} задач`;
+  new Chart(document.getElementById('cCFD'),{type:'line',
+    data:{labels:F.labels,datasets:[
+      {label:'Поставлено (нарастающим итогом)',data:F.done,backgroundColor:'rgba(35,134,54,.55)',borderColor:'#238636',borderWidth:1.5,fill:true,tension:.2,pointRadius:0,pointHitRadius:6},
+      ...Object.keys(F.series).map(k=>({label:RU[k]||k,data:F.series[k],backgroundColor:CFD_COLORS[k],borderColor:CFD_COLORS[k],borderWidth:0,fill:true,tension:.2,pointRadius:0,pointHitRadius:6}))]},
+    options:{interaction:{mode:'index',intersect:false},
+      scales:{y:{stacked:true,grid:{color:C.line,drawTicks:false},border:{display:false},ticks:{padding:8},title:{display:true,text:'задач',color:C.fg3}},
+        x:{grid:{display:false},border:{color:C.line2},ticks:{padding:6,maxRotation:0,autoSkip:true,maxTicksLimit:11}}},
+      plugins:{legend:{position:'bottom'},tooltip:{callbacks:{footer:items=>{const d=items.find(i=>i.datasetIndex===0);
+        const wip=items.filter(i=>i.datasetIndex>0).reduce((a,b)=>a+b.parsed.y,0);return 'В работе: '+wip+(d?'  ·  поставлено: '+d.parsed.y:'');}}}}}});
+
+  // ----- stages -----
+  const ST=T.stages, stKeys=Object.keys(ST).filter(k=>ST[k].n.some(x=>x>0)).sort((a,b)=>(ST[b].avg[lf]||0)-(ST[a].avg[lf]||0));
+  new Chart(document.getElementById('cStages'),{type:'bar',
+    data:{labels:stKeys.map(k=>RU[k]||k),datasets:M.map((m,i)=>({label:L[i],data:stKeys.map(k=>ST[k].avg[i]),backgroundColor:MC[i],borderRadius:3}))},
+    options:{indexAxis:'y',scales:{x:AX(' р.д.',{beginAtZero:true}),y:{grid:{display:false},border:{display:false},ticks:{padding:6}}},
+      plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>{const k=stKeys[c.dataIndex],i=c.datasetIndex;
+        return ` ${c.dataset.label}: среднее ${fmt(ST[k].avg[i])} р.д. · медиана ${fmt(ST[k].med[i])} р.д. · ${ST[k].n[i]} прохождений`;}}}}}});
+
+  // ----- returns -----
+  new Chart(document.getElementById('cRet'),{type:'bar',
+    data:{labels:L,datasets:[
+      {label:'Возврат из QA',data:T.qaPct,backgroundColor:C.orange,borderRadius:3,barPercentage:.72,categoryPercentage:.62},
+      {label:'Возврат из ревью',data:T.reviewPct,backgroundColor:C.blue,borderRadius:3,barPercentage:.72,categoryPercentage:.62}]},
+    options:{scales:{y:AX('%',{beginAtZero:true}),x:AXX},plugins:{legend:{position:'bottom'},
+      tooltip:{callbacks:{label:c=>{const i=c.dataIndex,t=c.datasetIndex===0?T.qaTasks[i]:T.reviewTasks[i];
+        return ` ${c.dataset.label}: ${c.parsed.y}% (${t} задач при ${T.delivered[i]} поставленных)`;}}}}}});
+
+  // ----- team insights -----
+  const cards=[];
+  const card=(tag,cls,title,...ps)=>cards.push(`<div class="card"><span class="tag ${cls}">${tag}</span><h4>${title}</h4>${ps.map(p=>`<p>${p}</p>`).join('')}</div>`);
+  {const up=T.delivered[lf]>=T.delivered[pf];
+   card(up?'Улучшение':'Наблюдать',up?'t-ok':'t-watch',`Поставка ${up?'растёт':'снизилась'}: ${T.delivered[pf]} → ${T.delivered[lf]} задач`,
+     `Задач в рабочий день: ${T.deliveredPerDay.slice(0,lf+1).map((v,i)=>i===lf?`<b>${fmt(v,2)}</b>`:fmt(v,2)).join(' → ')}.`,
+     CAP.perHead[lf]!=null?`На разработчика за месяц: <b>${fmt(CAP.perHead[lf])}</b> (было ${fmt(CAP.perHead[pf])}).`:'');}
+  if(T.backlogGrowth[lf]!=null){const g=T.backlogGrowth[lf],r=T.arrived[lf]/T.delivered[lf],rp=T.arrived[pf]/T.delivered[pf];
+   card(g>0?'Требует решения':'Улучшение',g>0?'t-warn':'t-ok',g>0?`Бэклог растёт: +${g} за ${MONTHS_RU[+M[lf].slice(5)-1].toLowerCase()}`:'Бэклог сокращается',
+     `Приход минус поставка по месяцам: ${T.backlogGrowth.slice(0,lf+1).map(v=>v==null?'—':sign(v)).join(', ')}.`,
+     `На каждую поставленную задачу приходит <b>${fmt(r,2)}</b> новой против ${fmt(rp,2)} месяцем раньше. В работе на конец месяца: ${T.wipEnd[pf]} → <b>${T.wipEnd[lf]}</b>.`);}
+  {const top=stKeys[0],s=ST[top];
+   card('Требует решения','t-warn',`Дольше всего задачи стоят в «${RU[top]||top}»`,
+     `${L[lf]}: <b>${fmt(s.avg[lf])}</b> р.д. в среднем и <b>${fmt(s.med[lf])}</b> по медиане на ${s.n[lf]} прохождениях (рабочих дней в месяце: ${T.workdays[lf]}).`,
+     stKeys[1]?`Следом — «${RU[stKeys[1]]||stKeys[1]}»: ${fmt(ST[stKeys[1]].avg[lf])} р.д. в среднем.`:'');}
+  {const rv=T.reviewPct[lf],rvp=T.reviewPct[pf],qa=T.qaPct[lf],qap=T.qaPct[pf];
+   const worse=(rv-rvp)+(qa-qap)>0;
+   card(worse?'Наблюдать':'Улучшение',worse?'t-watch':'t-ok',`Возвраты: из ревью ${rvp}% → ${rv}%, из QA ${qap}% → ${qa}%`,
+     `Задач, вернувшихся с ревью: ${T.reviewTasks.slice(0,lf+1).join(', ')}. Из QA: ${T.qaTasks.slice(0,lf+1).join(', ')}.`,
+     `Доля считается от поставленного за месяц: при росте поставки она падает, даже если возвратов столько же.`);}
+  {const c=T.cycle;
+   card(c.med[lf]<=c.med[pf]?'Улучшение':'Наблюдать',c.med[lf]<=c.med[pf]?'t-ok':'t-watch',`Cycle time: медиана ${fmt(c.med[pf])} → ${fmt(c.med[lf])} р.д.`,
+     `От первого перевода в разработку до закрытия; среднее ${fmt(c.avg[lf])}, p90 ${fmt(c.p90[lf])} р.д. на ${c.n[lf]} задачах.`,
+     `Lead time (от создания) — ${fmt(T.lead.med[lf])} р.д.: разница с cycle time — это ожидание до начала работы.`);}
+  {const dv=ST['In Development'];
+   if(dv&&dv.med.slice(0,lf+1).every(v=>v!=null&&v<1))
+     card('Чинить процесс','t-warn','Стадию разработки ставят задним числом',
+       `Медиана «В разработке» — <b>${Math.min(...dv.med.slice(0,lf+1))}–${Math.max(...dv.med.slice(0,lf+1))}</b> рабочего дня во всех месяцах на ${sum(dv.n.slice(0,lf+1))} прохождениях. Задачу переводят в разработку и почти сразу в ревью.`,
+       'Поэтому cycle time — нижняя граница, а не точное измерение.');}
+  document.getElementById('insTeam').innerHTML=cards.join('');
+
+  window._D=D; window._ctx={L,MC,lf,pf,nM};
+}
+
+// ----- individual tab (drawn on first open) -----
+let indivDrawn=false;
+function drawIndiv(){
+  if(indivDrawn||!window._D) return; indivDrawn=true;
+  const D=window._D,T=D.team,{L,MC,lf,pf,nM}=window._ctx,P=D.people,MIN=P.minSample;
+  const R=T.rework,FT=T.cohort;
+  new Chart(document.getElementById('cRework'),{type:'bar',data:{labels:L,datasets:[
+    {label:'Медиана',data:R.med,backgroundColor:C.green,borderRadius:4,barPercentage:.7,categoryPercentage:.6},
+    {label:'Среднее',data:R.avg,backgroundColor:C.red,borderRadius:4,barPercentage:.7,categoryPercentage:.6}]},
+    options:{scales:{y:AX(' р.д.',{beginAtZero:true}),x:AXX},plugins:{legend:{position:'bottom'},
+      tooltip:{callbacks:{label:c=>` ${c.dataset.label}: ${c.parsed.y} р.д.`,afterBody:c=>[`${R.n[c[0].dataIndex]} возвратов в выборке`]}}}}});
+  new Chart(document.getElementById('cFinTeam'),{type:'bar',data:{labels:L,datasets:[{label:'Доведено до прода',data:FT.reachedPct,backgroundColor:MC,borderRadius:4,barPercentage:.6,categoryPercentage:.7}]},
+    options:{scales:{y:AX('%',{beginAtZero:true,max:100}),x:AXX},plugins:{legend:{display:false},
+      tooltip:{callbacks:{label:c=>` ${c.parsed.y}% доведено до прода`,afterBody:c=>{const i=c[0].dataIndex;return [`взято в работу: ${FT.taken[i]} задач`,`ещё в работе: ${FT.openPct[i]}%`];}}}}}});
+
+  const devs=P.devs,names=devs.map(d=>d.name);
+  ['boxVol','boxFin','boxLead','boxRet'].forEach(id=>document.getElementById(id).style.height=Math.max(260,90+devs.length*48)+'px');
+  const grouped=(id,key,unit,lab,nkey)=>new Chart(document.getElementById(id),{type:'bar',
+    data:{labels:names,datasets:L.map((l,i)=>({label:l,data:devs.map(d=>d[key][i]),
+      backgroundColor:devs.map(d=>(nkey&&d[nkey][i]<MIN)?C.fg3:MC[i]),borderRadius:3}))},
+    options:{indexAxis:'y',scales:{x:AX(unit,{beginAtZero:true}),y:{grid:{display:false},border:{display:false},ticks:{padding:6}}},
+      plugins:{legend:{position:'bottom'},tooltip:{callbacks:{label:c=>lab(c,devs[c.dataIndex],c.datasetIndex),
+        afterBody:c=>{const d=devs[c[0].dataIndex],i=c[0].datasetIndex;return (nkey&&d[nkey][i]<MIN)?['Серый цвет: выборка меньше '+MIN+', значение ненадёжно']:[];}}}}}});
+  grouped('cDevVol','handoffs','',(c)=>` ${c.dataset.label}: ${c.parsed.x} передач в ревью`);
+  grouped('cDevFin','reachedPct','%',(c,d,i)=>` ${c.dataset.label}: ${c.parsed.x}% из ${d.taken[i]} взятых задач`,'taken');
+  grouped('cDevLead','lead',' р.д.',(c,d,i)=>` ${c.dataset.label}: ${c.parsed.x} р.д. · задач в выборке: ${d.leadN[i]}`,'leadN');
+  grouped('cDevRet','reviewBackPct','%',(c,d,i)=>` ${c.dataset.label}: ${c.parsed.x}% из ${d.reviewed[i]} завершённых ревью`,'reviewed');
+
+  const maxH=Math.max(...devs.map(d=>sum(d.handoffs)),1);
+  document.getElementById('tblDev').innerHTML='<thead><tr><th>Разработчик</th><th>Сдано в ревью</th><th>Вернулось с ревью</th><th>Доля</th><th>Взято в разработку</th><th>Доведено до прода</th><th>Lead time, '+L[nM-1].toLowerCase()+'</th></tr></thead><tbody>'+
+    devs.map(d=>{const h=sum(d.handoffs),r=sum(d.reviewBack),rn=sum(d.reviewed),tk=sum(d.taken);
+      return `<tr><td class="name">${d.name}</td><td><div class="bar-cell"><span class="b" style="width:${Math.round(h/maxH*60)}px"></span>${h}</div></td>
+      <td>${r}</td><td>${rn?Math.round(r/rn*100)+'%':'—'}</td><td>${tk}</td><td>${d.reachedPct[lf]==null?'—':d.reachedPct[lf]+'% <span class="muted">('+L[lf].toLowerCase()+')</span>'}</td>
+      <td>${d.lead[nM-1]==null?'—':fmt(d.lead[nM-1])+' р.д.'}</td></tr>`;}).join('')+'</tbody>';
+
+  const qas=P.qa,maxT=Math.max(...qas.map(q=>sum(q.checks)),1);
+  document.getElementById('tblQA').innerHTML='<thead><tr><th>Кто проверял</th><th>Проверок за период</th>'+L.map(l=>`<th>${l}</th>`).join('')+'<th>На доработку</th><th>Доля</th></tr></thead><tbody>'+
+    qas.map(q=>`<tr><td class="name">${q.name}</td><td><div class="bar-cell"><span class="b" style="width:${Math.round(sum(q.checks)/maxT*70)}px"></span>${sum(q.checks)}</div></td>
+      ${q.checks.map(v=>`<td${v===0?' class="muted"':''}>${v}</td>`).join('')}<td>${sum(q.back)}</td><td>${sum(q.checks)?Math.round(sum(q.back)/sum(q.checks)*100)+'%':'—'}</td></tr>`).join('')+'</tbody>';
+
+  // people insights
+  const cards=[];const card=(tag,cls,title,...ps)=>cards.push(`<div class="card"><span class="tag ${cls}">${tag}</span><h4>${title}</h4>${ps.map(p=>`<p>${p}</p>`).join('')}</div>`);
+  {const better=R.avg[lf]<=R.avg[pf];
+   card(better?'Улучшение':'Наблюдать',better?'t-ok':'t-watch',`Возвраты подхватывают ${better?'быстрее':'медленнее'}`,
+     `Медиана времени до подхвата: ${R.med.slice(0,lf+1).map(v=>fmt(v)).join(' → ')} р.д.; среднее: ${R.avg.slice(0,lf+1).map(v=>fmt(v)).join(' → ')}.`,
+     `Среднее важнее медианы: оно показывает, есть ли возвраты, пролежавшие неделями. Выборка: ${R.n.slice(0,lf+1).join(', ')} случаев.`);}
+  card('Наблюдать','t-watch',`Взято в разработку: ${FT.taken[lf]} задач в ${MONTHS_GEN[+D.months[lf].slice(5)-1]}`,
+    `По месяцам: ${FT.taken.join(', ')}. Доведено до прода: ${FT.reachedPct.map(v=>v==null?'—':v+'%').join(', ')}.`,
+    `Последние месяцы занижены не качеством, а незавершённостью: из взятого в ${MONTHS_GEN[+D.months[lf].slice(5)-1]} ещё в работе <b>${FT.openPct[lf]}%</b>.`);
+  if(devs.length){const tot=sum(devs.map(d=>d.handoffs[lf])),top=[...devs].sort((a,b)=>b.handoffs[lf]-a.handoffs[lf])[0];
+    const share=tot?Math.round(top.handoffs[lf]/tot*100):0;
+    card(share>=35?'Наблюдать':'Улучшение',share>=35?'t-watch':'t-ok',`Нагрузка: у ${top.name} ${share}% передач в ревью`,
+      `${L[lf]}: ${top.handoffs[lf]} из ${tot} передач. По месяцам у ${top.name}: ${top.handoffs.join(', ')}.`,
+      `Доля вернувшегося с ревью у ${top.name}: ${top.reviewBackPct.map(v=>v==null?'—':v+'%').join(' → ')}.`);}
+  card('Про данные','t-watch','Как появляются и пропадают люди',
+    `В список попадает каждый, кто передал в ревью или проверил в QA хотя бы 10 задач за период и был активен в последние два месяца. Ушедшие пропадают сами, новые появляются без правок кода.`,
+    `Имена и роли можно поправить в <b>data/people.json</b> в репозитории.`);
+  document.getElementById('insPeople').innerHTML=cards.join('');
+}
+
+(function(){
+  const tabs=[...document.querySelectorAll('.tab')];
+  function show(id){
+    tabs.forEach(t=>{const on=t.id===id;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on;});
+    if(id==='tb-indiv') drawIndiv();
+    history.replaceState(null,'',id==='tb-indiv'?'#individual':'#');
+  }
+  tabs.forEach(t=>{t.addEventListener('click',()=>show(t.id));
+    t.addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();
+      const i=tabs.indexOf(t),n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();show(n.id);});});
+  if(location.hash==='#individual'){const w=setInterval(()=>{if(window._D){clearInterval(w);show('tb-indiv');}},50);}
+})();
 </script>
 </body>
 </html>
