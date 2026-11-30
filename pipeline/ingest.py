@@ -32,6 +32,9 @@ DATA = ROOT / "data"
 CSV = DATA / "transitions.csv"
 STAGES = DATA / "stages.json"
 STATE = DATA / "state.json"
+TASKS = DATA / "tasks.csv"            # full task list snapshot: names, due dates, statuses
+DAILY = DATA / "daily.csv"            # one row per day: open and overdue task counts
+USERS = DATA / "users.json"           # Teamwork user id -> display name
 
 SITE = os.environ.get("TW_SITE", "").rstrip("/")
 KEY = os.environ.get("TW_API_KEY", "")
@@ -73,17 +76,59 @@ def changed_tasks(since):
         page += 1
 
 
-def task_audits(task_id):
-    """Full audit list of a task plus the stage names included in the response."""
+def task_audits(task_id, users=None):
+    """Full audit list of a task plus the stage names included in the response.
+
+    User names found in the response are added to `users` when it is given."""
     audits, stages, page = [], {}, 1
     while True:
         js = get(AUDIT_PATH.format(task_id=task_id), {"page": page, "pageSize": 250})
         audits += js.get("audits", [])
-        for sid, st in (js.get("included", {}).get("stages") or {}).items():
+        inc = js.get("included", {}) or {}
+        for sid, st in (inc.get("stages") or {}).items():
             stages[str(sid)] = st.get("name")
+        if users is not None:
+            for uid, u in (inc.get("users") or {}).items():
+                name = f"{u.get('firstName', '')} {u.get('lastName', '')}".strip()
+                if name:
+                    users[str(uid)] = name
         if not js.get("meta", {}).get("page", {}).get("hasMore"):
             return audits, stages
         page += 1
+
+
+def snapshot_tasks(now):
+    """Full task list of the project -> tasks.csv, plus today's open/overdue counts -> daily.csv.
+
+    Failures here are not fatal: the previous snapshot is kept and the run goes on."""
+    try:
+        tasks, page = [], 1
+        while True:
+            js = get(f"/projects/api/v3/projects/{PROJECT_ID}/tasks.json", {
+                "includeCompletedTasks": "true", "page": page, "pageSize": 250})
+            tasks += js.get("tasks", [])
+            if not js.get("meta", {}).get("page", {}).get("hasMore"):
+                break
+            page += 1
+    except Exception as e:
+        print(f"WARNING: task snapshot failed, keeping the previous one: {e}")
+        return
+    if not tasks:
+        print("WARNING: task snapshot is empty, keeping the previous one")
+        return
+    t = pd.DataFrame([{k: x.get(k) for k in ("id", "name", "createdAt", "completedAt", "dueDate", "status")}
+                      for x in tasks])
+    t.to_csv(TASKS, index=False)
+
+    today = now.strftime("%Y-%m-%d")
+    open_ = t[t["status"] != "completed"]
+    due = pd.to_datetime(open_["dueDate"], utc=True, errors="coerce")
+    row = {"date": today, "open": int(len(open_)),
+           "overdue": int((due < pd.Timestamp(today, tz="UTC")).sum())}
+    daily = pd.read_csv(DAILY) if DAILY.exists() else pd.DataFrame(columns=list(row))
+    daily = pd.concat([daily[daily["date"] != today], pd.DataFrame([row])]).sort_values("date")
+    daily.to_csv(DAILY, index=False)
+    print(f"task snapshot: {len(t)} tasks, {row['open']} open, {row['overdue']} overdue")
 
 
 def to_rows(task, audits):
@@ -126,6 +171,7 @@ def main():
     since = state["updated_after"]
     old = pd.read_csv(CSV, dtype={"before": "Int64", "after": "Int64"})
     stage_names = json.loads(STAGES.read_text())
+    users = json.loads(USERS.read_text()) if USERS.exists() else {}
 
     tasks = changed_tasks(since)
     print(f"{len(tasks)} tasks updated since {since}")
@@ -134,7 +180,7 @@ def main():
     new_rows, refreshed, failed = [], set(), []
     for t in tasks:
         try:
-            audits, st = task_audits(t["id"])
+            audits, st = task_audits(t["id"], users)
         except Exception as e:                          # keep old rows for this task
             failed.append((t["id"], str(e)))
             continue
@@ -162,6 +208,8 @@ def main():
 
     merged.to_csv(CSV, index=False)
     STAGES.write_text(json.dumps(stage_names, indent=2, ensure_ascii=False, sort_keys=True))
+    USERS.write_text(json.dumps(users, indent=2, ensure_ascii=False, sort_keys=True))
+    snapshot_tasks(started)
     state.update(updated_after=(started - OVERLAP).strftime("%Y-%m-%dT%H:%M:%SZ"),
                  last_run=started.strftime("%Y-%m-%dT%H:%M:%SZ"))
     STATE.write_text(json.dumps(state, indent=2))

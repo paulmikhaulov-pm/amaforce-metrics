@@ -1,0 +1,16 @@
+{
+  "_comment": "Display names and roles for the dashboard. People not listed here appear automatically under their Teamwork name once they pass the activity threshold.",
+  "264311": {"name": "Illia S", "role": "dev"},
+  "257198": {"name": "Mykhailo D", "role": "dev"},
+  "257275": {"name": "Oleksandr M", "role": "dev"},
+  "263181": {"name": "Dmytro H", "role": "dev"},
+  "255862": {"name": "Viktoriia Sh", "role": "dev"},
+  "256852": {"name": "Anatolii L", "role": "dev"},
+  "255397": {"name": "Yurii QA", "role": "qa"},
+  "253448": {"name": "Arthur Horban", "role": "qa"},
+  "257398": {"name": "Nvard QA", "role": "qa"},
+  "257470": {"name": "Vitalii QA", "role": "qa"},
+  "262382": {"name": "Mitchell PSP", "role": "qa"},
+  "239587": {"name": "Teamwork Bot", "role": "ignore"},
+  "221929": {"name": "Admin", "role": "ignore"}
+}
