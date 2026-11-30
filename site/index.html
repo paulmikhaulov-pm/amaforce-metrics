@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amaforce — метрики команды</title>
+<style>
+ body{margin:0;background:#0D1117;color:#E6EDF3;font:15px/1.55 system-ui,sans-serif}
+ .wrap{max-width:900px;margin:0 auto;padding:40px 24px}
+ .muted{color:#7D8590;font-size:13px}
+ table{width:100%;border-collapse:collapse;margin-top:20px}
+ th,td{padding:8px 0;border-bottom:1px solid #21262D;text-align:right}
+ th:first-child,td:first-child{text-align:left}
+</style>
+</head>
+<body>
+<!-- Placeholder: proves the daily pipeline end to end.
+     The full dashboard layout replaces this page and reads the same data.json. -->
+<div class="wrap">
+ <h1>Amaforce — метрики команды</h1>
+ <p class="muted" id="meta">Загрузка…</p>
+ <table id="t"></table>
+</div>
+<script>
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{
+  const f=s=>new Date(s).toLocaleString('ru-RU',{timeZone:'Europe/Warsaw'});
+  document.getElementById('meta').textContent=
+    `Данные до ${f(D.data_until)} · пересчитано ${f(D.generated_at)} (Варшава)`;
+  const rows=[['Поставлено',D.delivered],['Закрыто административно',D.admin_closed],
+    ['Lead time, медиана',D.lead.median],['Lead time, среднее',D.lead.mean],['Lead time, p90',D.lead.p90]];
+  document.getElementById('t').innerHTML='<tr><th></th>'+D.months.map(m=>`<th>${m}</th>`).join('')+'</tr>'+
+    rows.map(([k,v])=>`<tr><td>${k}</td>`+v.map(x=>`<td>${x??'—'}</td>`).join('')+'</tr>').join('');
+});
+</script>
+</body>
+</html>
