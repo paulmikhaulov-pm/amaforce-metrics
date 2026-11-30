@@ -130,6 +130,7 @@ def main():
     tasks = changed_tasks(since)
     print(f"{len(tasks)} tasks updated since {since}")
 
+    known = set(old.taskId)
     new_rows, refreshed, failed = [], set(), []
     for t in tasks:
         try:
@@ -137,8 +138,13 @@ def main():
         except Exception as e:                          # keep old rows for this task
             failed.append((t["id"], str(e)))
             continue
+        rows = to_rows(t, audits)
+        # A task we already know must not lose its history because of an empty response.
+        if not rows and t["id"] in known:
+            failed.append((t["id"], "empty audit response"))
+            continue
         stage_names.update({k: v for k, v in st.items() if v})
-        new_rows += to_rows(t, audits)
+        new_rows += rows
         refreshed.add(t["id"])
 
     if tasks and len(failed) / len(tasks) > MAX_FAILED_SHARE:
