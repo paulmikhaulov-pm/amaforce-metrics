@@ -21,9 +21,9 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: pip
@@ -42,7 +42,7 @@ jobs:
           TW_AUDIT_PATH: ${{ vars.TW_AUDIT_PATH }}
         run: python pipeline/ingest.py
 
-      # Closed months must still match the published numbers; otherwise nothing is published.
+      # Metric definitions are checked on the frozen seed export; on failure nothing is published.
       - name: Regression tests
         run: pytest -q
 
@@ -55,12 +55,12 @@ jobs:
           git config user.email "metrics-bot@users.noreply.github.com"
           git add data/
           git diff --cached --quiet || git commit -m "data: daily refresh $(date -u +%F)"
-                    git pull --rebase origin main
+          git pull --rebase origin main
           git push
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
