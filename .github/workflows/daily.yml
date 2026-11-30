@@ -1,0 +1,65 @@
+name: Daily metrics
+
+on:
+  schedule:
+    - cron: "17 4 * * *"      # 04:17 UTC = 05:17 Warsaw in winter, 06:17 in summer
+  workflow_dispatch: {}        # manual run from the Actions tab
+
+permissions:
+  contents: write              # commit refreshed data/
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-metrics
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Check seed data
+        run: |
+          test -f data/transitions.csv || { echo "::error::data/transitions.csv is missing: upload the seed export (see README)"; exit 1; }
+
+      - run: pip install -r requirements.txt
+
+      - name: Ingest new transitions from Teamwork
+        env:
+          TW_SITE: ${{ vars.TW_SITE }}
+          TW_API_KEY: ${{ secrets.TW_API_KEY }}
+          TW_PROJECT_ID: ${{ vars.TW_PROJECT_ID }}
+          TW_AUDIT_PATH: ${{ vars.TW_AUDIT_PATH }}
+        run: python pipeline/ingest.py
+
+      # Closed months must still match the published numbers; otherwise nothing is published.
+      - name: Regression tests
+        run: pytest -q
+
+      - name: Compute metrics
+        run: python pipeline/metrics.py
+
+      - name: Commit refreshed data
+        run: |
+          git config user.name "metrics-bot"
+          git config user.email "metrics-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: daily refresh $(date -u +%F)"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
