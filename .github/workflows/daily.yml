@@ -1,8 +1,8 @@
 name: Daily metrics
 
 on:
-  schedule:
-    - cron: "17 4 * * *"      # 04:17 UTC = 05:17 Warsaw in winter, 06:17 in summer
+   schedule:
+    - cron: "17 */6 * * *"     # every 6 hours: 01:17, 07:17, 13:17, 19:17 Warsaw (winter)
   workflow_dispatch: {}        # manual run from the Actions tab
 
 permissions:
