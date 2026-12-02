@@ -1921,6 +1921,7 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17629329,[UI/UX] Review and redesign Email Verification Flow after registration,2026-12-02T09:05:08Z,,,new
 17626709,[BE][HOTFIX] Registration email verification link opens 404,2026-12-01T12:06:50Z,,,new
 17626279,[Amaforce] Implement automated GEO-based domain availability monitoring,2026-12-01T10:54:51Z,,,new
 17625855,Working with tools for promo management,2026-12-01T09:24:42Z,,,new
@@ -2291,6 +2292,7 @@ id,name,createdAt,completedAt,dueDate,status
 17355844,[FE] Replace interface with type using the T prefix throughout the project,2026-07-27T16:09:38Z,2026-10-27T08:22:05Z,,completed
 17626168,[Back Office] Allow comma-separated Member IDs when assigning a free-spin offer,2026-12-01T10:19:54Z,,,new
 17626704,[Back Office] Add search by Bonus Package ID to the Package directory,2026-12-01T12:01:45Z,,,new
+17627798,Crypto direct intagration,2026-12-01T15:27:09Z,,,new
 17351873,Redirect fix for Neosurf,2026-07-24T09:47:08Z,2026-10-20T19:25:12Z,,completed
 17205492,New NDB for Amaforce bp_gamblerslab,2026-05-05T13:56:01Z,2026-06-26T14:04:40Z,,completed
 17570784,[DEVOPS] Migrate Wallet to GitHub and verify sandbox,2026-11-02T10:43:25Z,2026-11-10T08:54:54Z,,completed
@@ -2417,7 +2419,6 @@ id,name,createdAt,completedAt,dueDate,status
 17533437,Фиксы в автофиле,2026-10-13T17:21:21Z,2026-10-23T08:31:32Z,,completed
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
-17627798,Crypto direct intagration,2026-12-01T15:27:09Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -3389,7 +3390,7 @@ id,name,createdAt,completedAt,dueDate,status
 17592019,[BE] Lucky Button,2026-11-13T07:58:13Z,,,new
 17592020,[FE] Lucky Button UI,2026-11-13T07:58:32Z,,,new
 17598081,[FE] Referral Reward Unavailable,2026-11-17T15:31:10Z,2026-11-24T15:20:11Z,,completed
-17604201,[FE]Lucky popup shows raw HTML tags in the reward title when the promo title is rich text,2026-11-20T10:30:07Z,,,new
+17604201,[FE]Lucky popup shows raw HTML tags in the reward title when the promo title is rich text,2026-11-20T10:30:07Z,2026-12-02T07:53:36Z,,completed
 17616943,[BE] Duplicate phone numbers across player accounts - normalization and uniqueness validation,2026-11-26T18:55:58Z,2026-11-27T16:36:30Z,,completed
 17607905,Pilot.bet: games don't open,2026-11-23T14:00:48Z,,,new
 17604602,[BUG] Demo mode doesn't work for any EvenBet game,2026-11-20T12:42:35Z,2026-11-24T13:02:10Z,,completed
@@ -3434,6 +3435,7 @@ id,name,createdAt,completedAt,dueDate,status
 17603827,[FE] Advent Calendar UI & Player Interaction,2026-11-20T09:15:47Z,,,new
 17603589,"[BE][PAP] Calendar Configuration, Activation, Rewards & API",2026-11-20T08:29:21Z,,,new
 17603581,[BE][PSS] Temporal Rules & Activation-Aware Evaluation,2026-11-20T08:27:16Z,,,new
+17629303,[PROD] [Performance] Site and game search are slow for periods of time: search sometimes shows only a spinner for more than 10 s,2026-12-02T08:51:11Z,,,new
 17628472,[API] [Enhancement] Need API to delete created test users,2026-12-01T17:03:35Z,,,new
 17620725,"[API] [PROD] availableToWithdraw is a number on PROD, text on DEV",2026-11-30T11:23:43Z,,,new
 17620515,[UI] [Sandboxes] Pages took more than 15 s to become clickable,2026-11-30T10:10:25Z,,,new
