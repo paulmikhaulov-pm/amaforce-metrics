@@ -284,7 +284,7 @@ id,name,createdAt,completedAt,dueDate,status
 17124430,Section 21,2026-03-25T08:51:03Z,2026-04-06T06:31:50Z,2026-03-31,completed
 17124431,Section 22,2026-03-25T08:51:08Z,2026-04-06T06:44:38Z,2026-03-31,completed
 17147820,Удаление файлов тем,2026-04-03T15:03:01Z,2026-04-14T13:22:30Z,2026-03-31,completed
-17121786,Domain Configuration & Warm-Up Automation,2026-03-23T13:45:03Z,,2026-03-31,new
+17121786,Domain Configuration & Warm-Up Automation,2026-03-23T13:45:03Z,2026-12-03T11:06:35Z,2026-03-31,completed
 17187588,[BUGS] Redesign Deposit page,2026-04-24T06:38:18Z,2026-06-17T12:47:49Z,2026-03-31,completed
 17190034,"[FE] Clicking ""Activate"" on a bonus opens deposit drawer with wrong bonus pre-selected",2026-04-27T06:42:58Z,2026-04-28T10:59:55Z,2026-03-31,completed
 17193236,[FE] Invalid promo code error message and styling does not match design,2026-04-28T08:42:34Z,2026-04-28T09:43:26Z,2026-03-31,completed
@@ -603,7 +603,7 @@ id,name,createdAt,completedAt,dueDate,status
 17547510,Customer.io/Comms Subscription status migrates to VIP Customer.io incorrectly (removes unsubscription),2026-10-21T08:38:37Z,2026-10-26T13:38:47Z,2026-10-21,completed
 17547545,"Current Balance field migrates incorrectly, and contrary to claim in Customer.io we have 1 field/attribute/not all 3 separately",2026-10-21T08:48:36Z,2026-10-26T11:17:19Z,2026-10-21,completed
 17242247,Aff Bravo Migration and Reporting adjustments/Alignment Needs,2026-05-27T14:40:42Z,,2026-10-27,new
-17559695,Chatwoot info updates triggered by changes in BO,2026-10-27T10:30:47Z,,2026-10-28,new
+17559695,Chatwoot info updates triggered by changes in BO,2026-10-27T10:30:47Z,2026-12-02T14:07:47Z,2026-10-28,completed
 17559757,Несовподение валюты,2026-10-27T10:53:33Z,,2026-10-28,new
 17547701,Referral system : migrations with correct cross connection between referres and referees: 104 referrers and 181 referrals,2026-10-21T09:41:08Z,2026-11-12T15:25:18Z,2026-10-30,completed
 17545974,BARBERSHOP,2026-10-20T11:42:47Z,,2026-11-06,new
@@ -1921,18 +1921,26 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17632474,[Minor][Investigation] Bonus redirect can point to a category unavailable to the player,2026-12-03T14:57:43Z,,,new
+17631032,Migrate the BravoPlay (Project 1) backend to Vesara,2026-12-03T08:50:57Z,,,new
+17630954,"Accumulative bonuses (Cashback, rakeback, total deposits) don't count deposits made with new payment methods (Apple Pay Pylon, Interac, Revolut)",2026-12-03T08:13:29Z,,,new
+17630479,[QA Automation] Add tests / job to ping domains,2026-12-02T16:29:53Z,,,new
+17630464,[Promo configs] Tag as a reward type (with optional duration),2026-12-02T16:12:38Z,,,new
+17630400,"[Promo configs] Promofy prize as a flag on the trigger type, not a separate trigger type",2026-12-02T15:56:31Z,,,new
+17630166,QA Automation: Usability tests,2026-12-02T14:13:02Z,,,new
+17629338,Change redirect after successful email verification,2026-12-02T09:11:29Z,2026-12-02T10:18:01Z,,completed
 17629329,[UI/UX] Review and redesign Email Verification Flow after registration,2026-12-02T09:05:08Z,,,new
-17626709,[BE][HOTFIX] Registration email verification link opens 404,2026-12-01T12:06:50Z,,,new
+17626709,[BE][HOTFIX] Registration email verification link opens 404,2026-12-01T12:06:50Z,2026-12-02T09:14:05Z,,completed
 17626279,[Amaforce] Implement automated GEO-based domain availability monitoring,2026-12-01T10:54:51Z,,,new
 17625855,Working with tools for promo management,2026-12-01T09:24:42Z,,,new
 17625507,Tools on Roman’s server,2026-12-01T08:04:39Z,,,new
-17624990,QA Automation: Support for different locales,2026-11-30T17:40:31Z,,,new
-17624989,QA Automation: Support for mobile emulators,2026-11-30T17:40:11Z,,,new
+17624990,QA Automation: Support for different locales,2026-11-30T17:40:31Z,2026-12-02T17:49:57Z,,completed
+17624989,QA Automation: Mobile web view,2026-11-30T17:40:11Z,,,new
 17624988,QA Automation: Support for different browsers,2026-11-30T17:39:47Z,,,new
 17624987,QA Automation: Connect to BO,2026-11-30T17:38:40Z,2026-11-30T17:38:59Z,,completed
 17623140,Re-attribute signup-ref mismatches (Jun–Aug 2026) to the signup-link affiliate and deliver them to Scaleo,2026-11-30T16:52:14Z,,,new
 17619104,[AUTO] Possible issues detected by automation,2026-11-27T15:19:01Z,2026-11-27T16:07:50Z,,completed
-17617958,QA Automation: Analyze Test Run Results,2026-11-27T11:17:23Z,,,new
+17617958,QA Automation: Analyze Test Run Results,2026-11-27T11:17:23Z,,,reopened
 17617952,"[BE] Resolve existing duplicate phone numbers, normalize legacy phones and enforce DB uniqueness",2026-11-27T11:15:09Z,,,new
 17616370,[Puck Builder] Mobile navigation – show/hide each button by tags and GEO,2026-11-26T14:40:10Z,,,new
 17615830,[Puck Builder] Quick Navigation – show/hide each card by tags and GEO,2026-11-26T13:28:54Z,,,new
@@ -1940,9 +1948,9 @@ id,name,createdAt,completedAt,dueDate,status
 17614943,QA Automation: Set up webhooks for Slack,2026-11-26T09:06:37Z,2026-11-27T11:16:03Z,,completed
 17614942,QA Automation: Add performance tests,2026-11-26T09:05:41Z,2026-12-01T13:32:06Z,,completed
 17614940,QA Automation: Set up GitHub,2026-11-26T09:03:54Z,,,new
-17613856,bonus-queue-service не засчитывает депозиты через Apple Pay Pylon и Interac,2026-11-25T18:29:16Z,,,new
+17613856,bonus-queue-service не засчитывает депозиты через Apple Pay Pylon и Interac,2026-11-25T18:29:16Z,2026-12-03T08:15:19Z,,completed
 17612527,Promofy: stop dead-lettering non-game messages on gprocessing; fix the OTEL env label,2026-11-25T09:50:59Z,2026-11-26T09:20:46Z,,completed
-17612503,"GameBeat demo launch crashes for guests (Undefined array key ""token"")",2026-11-25T09:42:44Z,,,new
+17612503,"GameBeat demo launch crashes for guests (Undefined array key ""token"")",2026-11-25T09:42:44Z,2026-12-02T16:43:42Z,,completed
 17609689,[BE] Platform setup and configuration,2026-11-24T11:33:11Z,,,new
 17608031,"Game aggregator implementation: Imperium- second GambleHub integration (reuse _gh code, new endpoints) + Free Spins",2026-11-23T14:34:53Z,,,new
 17607423,QA Automation: Requirements,2026-11-23T12:09:38Z,2026-11-25T15:35:47Z,,completed
@@ -1966,7 +1974,7 @@ id,name,createdAt,completedAt,dueDate,status
 17557378,[FE] Incorrect decimal formatting for withdrawal amount in Last withdrawal block,2026-10-26T08:25:06Z,,,new
 17549961,Test the sandbox,2026-10-22T07:51:59Z,,,new
 17127679,[FE] Migrate frontend-app to standard access and refresh token session flow,2026-03-26T14:52:27Z,,,new
-17544399,[BUG] Bonus with `tag_holder` trigger is granted to a player only once,2026-10-19T15:15:13Z,,,new
+17544399,[Promo configs] Tag holder: give the same config to a player more than once,2026-10-19T15:15:13Z,,,new
 17542984,Deposit Wagering - add Allowed / Prohibited Game Categories (same as the bonus package wagering),2026-10-19T10:01:32Z,,,new
 17534560,[BE] Deposit Wagering - Existing deposit remains locked after enforcement is re-enabled,2026-10-14T09:49:41Z,,,new
 17533166,BO API: switch games on/off and set their order per skin,2026-10-13T14:56:51Z,,,new
@@ -2221,7 +2229,7 @@ id,name,createdAt,completedAt,dueDate,status
 17355857,[FE] Решить судьбу недостижимого delete-действия в CustomerInbox,2026-07-27T16:11:50Z,,,new
 16788999,[EPIC] [QA] tasks from QA,2025-09-08T07:26:37Z,2026-11-09T07:01:25Z,,completed
 17355872,[FE] Удалить оставшиеся закомментированные блоки кода,2026-07-27T16:12:46Z,,,new
-17355882,[FE] Stabilize the Countdown interval so it is created only once per countdown,2026-07-27T16:13:52Z,,,new
+17355882,[FE] Stabilize the Countdown interval so it is created only once per countdown,2026-07-27T16:13:52Z,2026-12-02T09:38:39Z,,completed
 17355885,[FE] Строить только выбранную ветку второго шага Deposit вместо всех трёх,2026-07-27T16:14:08Z,,,new
 17355886,[FE] Прекратить передачу auth-токена и PII пользователя в URL cross-domain редиректа,2026-07-27T16:14:23Z,,,new
 17355887,"[FE] Усилить cookie auth-токена (secure, httpOnly, sameSite)",2026-07-27T16:14:32Z,,,new
@@ -2255,7 +2263,7 @@ id,name,createdAt,completedAt,dueDate,status
 17546304,apple/google pay integration (pylon),2026-10-20T12:11:13Z,2026-11-19T08:49:44Z,,completed
 17573653,"External gateway: environment isolation, payment returns and sandbox acceptance",2026-11-02T20:47:38Z,,,new
 17545689,[FE] Move Game cards to the new section in the Edit mode,2026-10-20T09:34:11Z,2026-11-16T08:13:21Z,,completed
-17582331,[Bug][prod]Unable to edit tags with new role evern role permissons are correct,2026-11-09T08:09:46Z,,,new
+17582331,[Bug][prod]Unable to edit tags with new role evern role permissons are correct,2026-11-09T08:09:46Z,2026-12-02T16:43:30Z,,completed
 17121309,Daily tasks,2026-03-23T10:48:31Z,2026-09-01T16:49:31Z,,completed
 17582662,Add to Sandbox all transaction types matching prod,2026-11-09T09:46:57Z,2026-11-26T13:36:31Z,,completed
 17585617,Админка Amaforce: фильтры и поиск на странице «Payment methods»,2026-11-10T13:32:02Z,,,new
@@ -2293,6 +2301,7 @@ id,name,createdAt,completedAt,dueDate,status
 17626168,[Back Office] Allow comma-separated Member IDs when assigning a free-spin offer,2026-12-01T10:19:54Z,,,new
 17626704,[Back Office] Add search by Bonus Package ID to the Package directory,2026-12-01T12:01:45Z,,,new
 17627798,Crypto direct intagration,2026-12-01T15:27:09Z,,,new
+17630308,Direct integration for cards,2026-12-02T15:05:31Z,,,new
 17351873,Redirect fix for Neosurf,2026-07-24T09:47:08Z,2026-10-20T19:25:12Z,,completed
 17205492,New NDB for Amaforce bp_gamblerslab,2026-05-05T13:56:01Z,2026-06-26T14:04:40Z,,completed
 17570784,[DEVOPS] Migrate Wallet to GitHub and verify sandbox,2026-11-02T10:43:25Z,2026-11-10T08:54:54Z,,completed
@@ -3151,7 +3160,7 @@ id,name,createdAt,completedAt,dueDate,status
 17596849,[BE] Investigate X-Original-Client-IP Header Trust and Spoofing Risk,2026-11-17T09:42:30Z,,,new
 17615400,Fix missing project origin in Promofy widget and reward webhooks,2026-11-26T11:15:12Z,2026-11-27T10:00:47Z,,completed
 17626059,[Tech Debt] Unify Assignment-Driven and Tag-Driven Architecture,2026-12-01T10:01:28Z,,,new
-17626248,[Hotfix][FE] Fix Advent Calendar pagination,2026-12-01T10:40:16Z,,,new
+17626248,[Hotfix][FE] Fix Advent Calendar pagination,2026-12-01T10:40:16Z,2026-12-02T16:43:07Z,,completed
 17327457,[FE] Add personalized VIP progress to VIP Page,2026-07-12T15:30:07Z,2026-09-14T07:56:51Z,,completed
 17376119,[BE] Replace user language with locale,2026-08-05T12:18:29Z,2026-08-07T07:19:05Z,,completed
 17457401,[BE] Release rolling limit after withdrawal decline,2026-09-08T13:10:01Z,2026-09-18T09:49:53Z,,completed
@@ -3330,9 +3339,12 @@ id,name,createdAt,completedAt,dueDate,status
 17562739,[BE] Isolate platform workloads and issue due split free spins immediately,2026-10-28T13:51:17Z,2026-11-04T12:10:05Z,,completed
 17597111,[bug]OR package pays two tiers when a second deposit arrives during processing of the first (bonus tier system),2026-11-17T11:05:20Z,,,new
 17597113,[bug]Free-spins offer missing in the player’s currency blocks all following packages on deposit(bonus tier system),2026-11-17T11:06:30Z,,,new
-17584496,"[BE] Dynamic Bonus Builder — Versioned Hybrid Architecture, Issuance & Isolated BQS Runtime",2026-11-10T08:43:03Z,,,new
-17584500,[FE] Customizable Bonus Builder — BravoPlay Cashier & Dynamic Bonus Back Office,2026-11-10T08:45:14Z,,,new
-17615895,Counter & Notification,2026-11-26T14:14:26Z,,,new
+17584496,"[BE] Dynamic Bonus Builder — Versioned Hybrid Architecture, Issuance & Isolated BQS Runtime",2026-11-10T08:43:03Z,2026-12-03T09:30:35Z,,completed
+17584500,[FE] Customizable Bonus Builder — BravoPlay Cashier & Dynamic Bonus Back Office,2026-11-10T08:45:14Z,2026-12-03T09:29:55Z,,completed
+17615895,Counter & Notification,2026-11-26T14:14:26Z,2026-12-02T17:06:06Z,,completed
+17630172,Locked Bonus Shield can be changed through API requests,2026-12-02T14:18:29Z,,,new
+17630176,Free Spins offer selector overlaps the Wager field in BO,2026-12-02T14:21:06Z,,,new
+17630507,[BO] Dynamic Bonus Builder - Upload button becomes unresponsive after a successful preset image upload,2026-12-02T16:51:24Z,,,new
 17498204,[BE] Validator pages: Twig rendering by brand host and sealUrl,2026-09-30T05:30:30Z,2026-12-01T09:25:33Z,,completed
 17498203,"[FE] React admin panel at /admo (records, users, submissions, audit)",2026-09-30T05:30:18Z,,,new
 17498201,[BE] Licence seal inventory and seal-hash compatibility,2026-09-30T05:29:56Z,,,new
@@ -3356,7 +3368,7 @@ id,name,createdAt,completedAt,dueDate,status
 17550211,[BE] Monorepo + project setup,2026-10-22T08:25:05Z,2026-11-03T08:42:28Z,,completed
 17566560,[BE] Create user entity and admin user migration,2026-10-30T10:05:04Z,2026-11-09T08:39:17Z,,completed
 17586016,[BE][PROD] 500 Internal Server Error when opening SMTP settings page,2026-11-10T14:43:21Z,2026-11-11T10:48:40Z,,completed
-17582624,Lucky Button (retention bonuses),2026-11-09T09:34:57Z,,,new
+17582624,Lucky Button (retention bonuses),2026-11-09T09:34:57Z,2026-12-03T07:53:58Z,,completed
 17564689,[FE] [DEVOPS] Vesara PROD servers,2026-10-29T11:40:44Z,2026-11-17T18:16:43Z,,completed
 17566724,[FE] Withdraw page: show remaining deposit wagering and block withdrawal until it’s complete,2026-10-30T10:45:35Z,2026-11-16T12:45:09Z,,completed
 17563769,[BE] Block specific games for selected players,2026-10-28T20:51:09Z,2026-11-18T11:12:50Z,,completed
@@ -3387,8 +3399,8 @@ id,name,createdAt,completedAt,dueDate,status
 17582295,"[BE] Test Mode — AI test definitions, OpenRouter and controlled agent runner",2026-11-09T07:59:59Z,,,new
 17582296,"[FE] Test Mode — AI Tests UI for authoring, model choice and evidence",2026-11-09T08:00:11Z,,,new
 17601582,[BE][BUG] Backend runs out of memory when the Playwright run history is requested,2026-11-19T10:22:09Z,,,new
-17592019,[BE] Lucky Button,2026-11-13T07:58:13Z,,,new
-17592020,[FE] Lucky Button UI,2026-11-13T07:58:32Z,,,new
+17592019,[BE] Lucky Button,2026-11-13T07:58:13Z,2026-12-02T16:43:35Z,,completed
+17592020,[FE] Lucky Button UI,2026-11-13T07:58:32Z,2026-12-03T07:53:53Z,,completed
 17598081,[FE] Referral Reward Unavailable,2026-11-17T15:31:10Z,2026-11-24T15:20:11Z,,completed
 17604201,[FE]Lucky popup shows raw HTML tags in the reward title when the promo title is rich text,2026-11-20T10:30:07Z,2026-12-02T07:53:36Z,,completed
 17616943,[BE] Duplicate phone numbers across player accounts - normalization and uniqueness validation,2026-11-26T18:55:58Z,2026-11-27T16:36:30Z,,completed
@@ -3400,7 +3412,7 @@ id,name,createdAt,completedAt,dueDate,status
 17600664,"The cashier treats an empty ""Max Amount"" as a €0 limit, so the bonus can't be selected",2026-11-18T17:14:15Z,2026-11-26T13:01:08Z,,completed
 17600628,"Cashback and Rakeback promos: different rewards per tier (Free Spins, fixed cash, % cash)",2026-11-18T16:44:47Z,,,new
 17573952,Integrate new game aggregator (c2gaming),2026-11-03T08:26:45Z,,,new
-17600527,Deposit grants every activated bonus instead of only the one the player chose,2026-11-18T15:57:54Z,,,new
+17600527,Deposit grants every activated bonus instead of only the one the player chose,2026-11-18T15:57:54Z,2026-12-02T12:04:59Z,,completed
 17334163,Admin self-service - create new tags & triggers from the BO (generic builder),2026-07-15T12:07:25Z,,,new
 17589979,[AMA] Games Categories (tags issue),2026-11-12T09:12:57Z,,,new
 17545981,Max single bet — configurable limit per player tag,2026-10-20T11:43:20Z,,,new
@@ -3409,15 +3421,15 @@ id,name,createdAt,completedAt,dueDate,status
 17557631,[BE] Cover Factory publishes game covers to the platform through the admin API,2026-10-26T10:22:32Z,,,new
 17330884,[PRODUCT] Serve Chatwoot widget via same-origin /cw proxy on every mirror,2026-07-13T18:14:26Z,,,new
 17333715,[Payment method][Managing Tags] Add search to list,2026-07-15T08:49:00Z,,,new
-17528532,[BUG] Cannot link a configuration that is not yet active (scheduled) to a promo code,2026-10-10T18:26:42Z,,,new
+17528532,[BUG] Cannot link a configuration that is not yet active (scheduled) to a promo code,2026-10-10T18:26:42Z,2026-12-02T16:09:29Z,,completed
 17550884,[BE] Temporary player block with automatic unblock,2026-10-22T09:53:06Z,,,new
 17575311,[PRODUCT] Player Experience Recovery & Self-Service Game Blocking — BravoPlay MVP,2026-11-03T15:22:40Z,,,new
 17582598,[BE] Enable approved cash bonus and free-spin issuance from AgentSmith,2026-11-09T09:23:34Z,,,new
 17592536,[Anti-fraud] Device & identity signals for multi-account detection — Phase 1 Background,2026-11-13T10:47:14Z,,,new
 17592858,Sign Up fails when referralCode is invalid,2026-11-13T12:21:32Z,,,new
-17600259,Payment Methods > user block,2026-11-18T15:08:23Z,,,reopened
-17604208,[BE] Player gets a second open Lucky reward when another Lucky package matches while one is still open,2026-11-20T10:33:50Z,,,new
-17603580,[EPIC] Advent Calendar,2026-11-20T08:26:27Z,,,new
+17600259,Payment Methods > user block,2026-11-18T15:08:23Z,2026-12-02T16:43:00Z,,completed
+17604208,[BE] Player gets a second open Lucky reward when another Lucky package matches while one is still open,2026-11-20T10:33:50Z,2026-12-02T16:42:28Z,,completed
+17603580,[EPIC] Advent Calendar,2026-11-20T08:26:27Z,2026-12-02T16:42:45Z,,completed
 17447754,[BE] Page Builder history: store before/after snapshots and expose history read API,2026-09-07T18:53:57Z,2026-11-11T09:24:26Z,,completed
 17447791,[FE] Page Builder history: change list and before/after diff viewer in Puck History panel,2026-09-07T18:57:42Z,,,new
 17447900,[BE] Page Builder history: rollback endpoint to restore a previous snapshot,2026-09-07T19:04:31Z,2026-11-20T12:42:58Z,,completed
@@ -3426,18 +3438,23 @@ id,name,createdAt,completedAt,dueDate,status
 17447992,[FE] Page Builder history: remove legacy history-response compatibility,2026-09-07T19:10:35Z,,,new
 17448007,[BE] Page Builder history: remove legacy history endpoint compatibility,2026-09-07T19:11:31Z,,,new
 17503507,[FE] Sign up Payment Methods,2026-10-01T12:02:35Z,,,new
-17623179,[FE] Social Login,2026-11-30T16:54:00Z,,,new
+17623179,[FE] Social Login (GOOGLE),2026-11-30T16:54:00Z,,,new
 17557634,[BE] Implement an OAuth flow to authorize third-party applications with admin permissions,2026-10-26T10:23:06Z,,,new
 17557635,"[BE] Game cover admin API: formats, skins, games, upload, remove, set default",2026-10-26T10:23:41Z,,,new
 17557638,[BE] Cover Factory: platform connection and publish queue,2026-10-26T10:24:25Z,,,new
 17557641,[FE] Cover Factory: Connect platform card and Publish to site,2026-10-26T10:24:50Z,,,new
 17557644,[BE] Cover Factory: image storage on the shared FTP host,2026-10-26T10:25:40Z,,,new
-17603827,[FE] Advent Calendar UI & Player Interaction,2026-11-20T09:15:47Z,,,new
-17603589,"[BE][PAP] Calendar Configuration, Activation, Rewards & API",2026-11-20T08:29:21Z,,,new
-17603581,[BE][PSS] Temporal Rules & Activation-Aware Evaluation,2026-11-20T08:27:16Z,,,new
+17603827,[FE] Advent Calendar UI & Player Interaction,2026-11-20T09:15:47Z,2026-12-02T16:42:43Z,,completed
+17603589,"[BE][PAP] Calendar Configuration, Activation, Rewards & API",2026-11-20T08:29:21Z,2026-12-02T16:42:39Z,,completed
+17603581,[BE][PSS] Temporal Rules & Activation-Aware Evaluation,2026-11-20T08:27:16Z,2026-12-02T16:42:40Z,,completed
+17632012,"[Sandboxes] game demo does not start, the API times out connecting to the game provider (GAME_LAUNCH_ERROR, cURL error 28)",2026-12-03T12:36:46Z,,,new
+17631152,[CI] Start the QA full regression on PROD after every successful PROD deploy,2026-12-03T09:10:02Z,,,new
+17630099,[PROD] [Localization] <html lang> is removed after switching languages in the header (until a reload),2026-12-02T13:15:00Z,,,new
+17630092,"[PROD] [Localization] Footer link ""Dices"" is mistranslated as a verb (""Sagst"", ""Dis"")",2026-12-02T13:10:59Z,2026-12-02T15:42:06Z,,completed
+17630091,[PROD] [Localization] Page titles and some texts are shown in English instead of the selected language,2026-12-02T13:08:52Z,,,new
 17629303,[PROD] [Performance] Site and game search are slow for periods of time: search sometimes shows only a spinner for more than 10 s,2026-12-02T08:51:11Z,,,new
 17628472,[API] [Enhancement] Need API to delete created test users,2026-12-01T17:03:35Z,,,new
-17620725,"[API] [PROD] availableToWithdraw is a number on PROD, text on DEV",2026-11-30T11:23:43Z,,,new
+17620725,"[API] [PROD] availableToWithdraw is a number on PROD, text on sandboxes",2026-11-30T11:23:43Z,,,new
 17620515,[UI] [Sandboxes] Pages took more than 15 s to become clickable,2026-11-30T10:10:25Z,,,new
 17620500,[API] [Sandboxes] The VIP level is missing in the header and /vip/progress answered 503,2026-11-30T10:04:50Z,,,new
 17620491,[API] [PROD] [Sandboxes] The wallet list crashes the server: 500,2026-11-30T10:01:34Z,,,new
