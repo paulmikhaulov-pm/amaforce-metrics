@@ -1948,7 +1948,7 @@ id,name,createdAt,completedAt,dueDate,status
 17615295,QA Automation: Review and automate additional scenarios,2026-11-26T10:50:38Z,,,new
 17614943,QA Automation: Set up webhooks for Slack,2026-11-26T09:06:37Z,2026-11-27T11:16:03Z,,completed
 17614942,QA Automation: Add performance tests,2026-11-26T09:05:41Z,2026-12-01T13:32:06Z,,completed
-17614940,QA Automation: Set up GitHub,2026-11-26T09:03:54Z,,,new
+17614940,QA Automation: Set up GitHub,2026-11-26T09:03:54Z,2026-12-04T17:37:10Z,,completed
 17613856,bonus-queue-service не засчитывает депозиты через Apple Pay Pylon и Interac,2026-11-25T18:29:16Z,2026-12-03T08:15:19Z,,completed
 17612527,Promofy: stop dead-lettering non-game messages on gprocessing; fix the OTEL env label,2026-11-25T09:50:59Z,2026-11-26T09:20:46Z,,completed
 17612503,"GameBeat demo launch crashes for guests (Undefined array key ""token"")",2026-11-25T09:42:44Z,2026-12-02T16:43:42Z,,completed
@@ -2431,6 +2431,8 @@ id,name,createdAt,completedAt,dueDate,status
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
 17632876,"First-deposit minimums — добавить настраиваемое число депозитов, на которое действует override",2026-12-03T17:40:01Z,,,new
+17635307,[BUG][PROD] Lucky Wheel free-spin wins without wagering are credited to the bonus wallet,2026-12-04T13:42:15Z,,,new
+17635580,Customer.io: eliminate the ability to spoof events and profiles via the public write key used on the frontend,2026-12-04T15:21:21Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -3372,8 +3374,8 @@ id,name,createdAt,completedAt,dueDate,status
 17584496,"[BE] Dynamic Bonus Builder — Versioned Hybrid Architecture, Issuance & Isolated BQS Runtime",2026-11-10T08:43:03Z,2026-12-03T09:30:35Z,,completed
 17584500,[FE] Customizable Bonus Builder — BravoPlay Cashier & Dynamic Bonus Back Office,2026-11-10T08:45:14Z,2026-12-03T09:29:55Z,,completed
 17615895,Counter & Notification,2026-11-26T14:14:26Z,2026-12-02T17:06:06Z,,completed
-17630172,Locked Bonus Shield can be changed through API requests,2026-12-02T14:18:29Z,,,new
-17630176,Free Spins offer selector overlaps the Wager field in BO,2026-12-02T14:21:06Z,,,new
+17630172,Locked Bonus Shield can be changed through API requests,2026-12-02T14:18:29Z,2026-12-04T15:59:30Z,,completed
+17630176,Free Spins offer selector overlaps the Wager field in BO,2026-12-02T14:21:06Z,2026-12-04T15:22:02Z,,completed
 17630507,[BO] Dynamic Bonus Builder - Upload button becomes unresponsive after a successful preset image upload,2026-12-02T16:51:24Z,,,new
 17498204,[BE] Validator pages: Twig rendering by brand host and sealUrl,2026-09-30T05:30:30Z,2026-12-01T09:25:33Z,,completed
 17498203,"[FE] React admin panel at /admo (records, users, submissions, audit)",2026-09-30T05:30:18Z,,,new
@@ -3449,7 +3451,7 @@ id,name,createdAt,completedAt,dueDate,status
 17534891,EvenBet → AMA game sync: games deleted on EvenBet must not be synced to AMA,2026-10-14T11:26:56Z,,,new
 17476891,[FE] Registration & Login Interface Update,2026-09-18T01:23:34Z,,,new
 17557631,[BE] Cover Factory publishes game covers to the platform through the admin API,2026-10-26T10:22:32Z,,,new
-17330884,[PRODUCT] Serve Chatwoot widget via same-origin /cw proxy on every mirror,2026-07-13T18:14:26Z,,,new
+17330884,[PRODUCT] Serve Chatwoot widget via same-origin /cw proxy on every mirror,2026-07-13T18:14:26Z,2026-12-04T15:36:17Z,,completed
 17333715,[Payment method][Managing Tags] Add search to list,2026-07-15T08:49:00Z,2026-12-04T09:03:17Z,,completed
 17528532,[BUG] Cannot link a configuration that is not yet active (scheduled) to a promo code,2026-10-10T18:26:42Z,2026-12-02T16:09:29Z,,completed
 17550884,[BE] Temporary player block with automatic unblock,2026-10-22T09:53:06Z,,,new
@@ -3477,6 +3479,7 @@ id,name,createdAt,completedAt,dueDate,status
 17603827,[FE] Advent Calendar UI & Player Interaction,2026-11-20T09:15:47Z,2026-12-02T16:42:43Z,,completed
 17603589,"[BE][PAP] Calendar Configuration, Activation, Rewards & API",2026-11-20T08:29:21Z,2026-12-02T16:42:39Z,,completed
 17603581,[BE][PSS] Temporal Rules & Activation-Aware Evaluation,2026-11-20T08:27:16Z,2026-12-02T16:42:40Z,,completed
+17634152,"[Automation] Check that analytics captures what players enter in app fields, including mistypes",2026-12-04T10:12:30Z,,,reopened
 17632012,"[Sandboxes] game demo does not start, the API times out connecting to the game provider (GAME_LAUNCH_ERROR, cURL error 28)",2026-12-03T12:36:46Z,,,new
 17631152,[CI] Start the QA full regression on PROD after every successful PROD deploy,2026-12-03T09:10:02Z,,,new
 17630099,[PROD] [Localization] <html lang> is removed after switching languages in the header (until a reload),2026-12-02T13:15:00Z,,,new
