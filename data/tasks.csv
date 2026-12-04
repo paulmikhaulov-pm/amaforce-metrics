@@ -1921,6 +1921,7 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17632874,[BE] BQS restart loses deposit accumulation starts and bonus queue adds (no retry),2026-12-03T17:31:49Z,,,new
 17632474,[Minor][Investigation] Bonus redirect can point to a category unavailable to the player,2026-12-03T14:57:43Z,,,new
 17631032,Migrate the BravoPlay (Project 1) backend to Vesara,2026-12-03T08:50:57Z,,,new
 17630954,"Accumulative bonuses (Cashback, rakeback, total deposits) don't count deposits made with new payment methods (Apple Pay Pylon, Interac, Revolut)",2026-12-03T08:13:29Z,,,new
@@ -2303,6 +2304,7 @@ id,name,createdAt,completedAt,dueDate,status
 17627798,Crypto direct intagration,2026-12-01T15:27:09Z,,,new
 17630308,Direct integration for cards,2026-12-02T15:05:31Z,,,new
 17351873,Redirect fix for Neosurf,2026-07-24T09:47:08Z,2026-10-20T19:25:12Z,,completed
+17632741,[Platform] Сплит 50/50 при регистрации: выдавать половине новых игроков тег min_dep_20,2026-12-03T16:29:00Z,,,new
 17205492,New NDB for Amaforce bp_gamblerslab,2026-05-05T13:56:01Z,2026-06-26T14:04:40Z,,completed
 17570784,[DEVOPS] Migrate Wallet to GitHub and verify sandbox,2026-11-02T10:43:25Z,2026-11-10T08:54:54Z,,completed
 17578624,Sign-up button is active when the e-mail box is invalid,2026-11-05T08:28:01Z,2026-11-11T11:01:18Z,,completed
@@ -2428,6 +2430,7 @@ id,name,createdAt,completedAt,dueDate,status
 17533437,Фиксы в автофиле,2026-10-13T17:21:21Z,2026-10-23T08:31:32Z,,completed
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
+17632876,"First-deposit minimums — добавить настраиваемое число депозитов, на которое действует override",2026-12-03T17:40:01Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -2871,6 +2874,33 @@ id,name,createdAt,completedAt,dueDate,status
 17589273,[BE] Payment method blocking – Backend (admin panel + API),2026-11-12T07:20:09Z,2026-11-18T10:05:10Z,,completed
 17589274,[FE]  Payment method blocking – Frontend (storefront),2026-11-12T07:20:09Z,2026-11-24T14:51:20Z,,completed
 17603478,[bug] Deposit method cards have different widths in the deposit drawer when all methods are blocked for the player,2026-11-20T07:58:24Z,2026-11-24T14:50:53Z,,completed
+17633275,[BE] Login restriction (responsible gaming) must end every session and revoke login links,2026-12-04T08:04:18Z,,,new
+17633276,"[FE] Strip credential query params from telemetry events (_auth, token, code, signature, hash)",2026-12-04T08:04:19Z,,,new
+17633277,[BE][Analytics] Redact credential params in addTelemetryEvent before MySQL insert and OTLP export,2026-12-04T08:04:19Z,,,new
+17633278,"[DEVOPS] OTEL collector redaction rule for credential params (logs and traces, incl. cascade url.query / url.full)",2026-12-04T08:04:19Z,,,new
+17633279,[BE][DEVOPS] Clean up already stored player tokens in OTEL and telemetry DB; decide on ending affected sessions,2026-12-04T08:04:19Z,,,new
+17633281,[FE] Password-reset and email-verify pages: take the token out of the query string,2026-12-04T08:04:20Z,,,new
+17633282,[FE][BE] Replace cross-mirror _auth hand-off with a one-time code exchange,2026-12-04T08:04:20Z,,,new
+17633283,[BE] Migrated-player login link: switch off unused Customer.io issuing endpoint; move channels to the new login-link mechanism,2026-12-04T08:04:20Z,,,new
+17633284,[FE] Login page redirect loop with nested returnTo,2026-12-04T08:04:21Z,,,new
+17633285,[BE][Analytics] Cascade: answer 503 on failure and log the chosen mirror (with lid),2026-12-04T08:04:21Z,,,new
+17633286,[FE] Stop sending personal data values to telemetry and Sentry,2026-12-04T08:04:21Z,,,new
+17633287,[FE] Persist telemetry events raised before init,2026-12-04T08:04:21Z,,,new
+17633288,[BE] Publish config/jwt.php with explicit values,2026-12-04T08:04:22Z,,,new
+17633289,"[FE] Profile: mark a typed, unsaved phone number as not saved",2026-12-04T08:04:22Z,,,new
+17633290,[BE][SMS] Players cannot save a phone in countries without an OTP SMS route,2026-12-04T08:04:22Z,,,new
+17633291,[EPIC] Login links on request for players Contactor contacts,2026-12-04T08:04:23Z,,,new
+17633293,[PRODUCT] Platform team review of the login-link proposal,2026-12-04T08:04:48Z,,,new
+17633294,[BE] Tables player_login_links and player_login_link_uses,2026-12-04T08:04:48Z,,,new
+17633295,[BE] POST /api/webhook/player-login-link (Contactor only),2026-12-04T08:04:48Z,,,new
+17633296,"[FE] Storefront page /[locale]/l — ""Continue to your account""",2026-12-04T08:04:49Z,,,new
+17633297,[BE] POST /api/login-link/redeem + automatic revocation,2026-12-04T08:04:49Z,,,new
+17633298,[BE][FE] Step-up for sessions that came from a login link,2026-12-04T08:04:49Z,,,new
+17633299,[Contactor] Send mode for registered players: request login link at dispatch,2026-12-04T08:04:50Z,,,new
+17633300,"[Contactor] Treat the login URL as a credential: encrypted storage, 14-day lifetime",2026-12-04T08:04:50Z,,,new
+17633301,[Contactor] Attribution for login-link campaigns,2026-12-04T08:04:50Z,,,new
+17633302,[BI] Login-link funnel query by lid,2026-12-04T08:04:51Z,,,new
+17633303,[QA] Verify #fragment token survives the redirect chain on mobile and in-app browsers,2026-12-04T08:04:51Z,,,new
 17282510,[EPIC] Display withdrawal rejection events in Financial History,2026-06-17T15:30:40Z,,,new
 17311227,"[DOC] Declined document- no notes, explanations or reasons for a player to understand what to do differently",2026-07-02T03:03:41Z,2026-07-13T11:10:38Z,,completed
 17311233,[BONUS] Incorrect bonus queue/differences,2026-07-02T03:23:08Z,2026-07-02T17:39:49Z,,completed
@@ -3420,7 +3450,7 @@ id,name,createdAt,completedAt,dueDate,status
 17476891,[FE] Registration & Login Interface Update,2026-09-18T01:23:34Z,,,new
 17557631,[BE] Cover Factory publishes game covers to the platform through the admin API,2026-10-26T10:22:32Z,,,new
 17330884,[PRODUCT] Serve Chatwoot widget via same-origin /cw proxy on every mirror,2026-07-13T18:14:26Z,,,new
-17333715,[Payment method][Managing Tags] Add search to list,2026-07-15T08:49:00Z,,,new
+17333715,[Payment method][Managing Tags] Add search to list,2026-07-15T08:49:00Z,2026-12-04T09:03:17Z,,completed
 17528532,[BUG] Cannot link a configuration that is not yet active (scheduled) to a promo code,2026-10-10T18:26:42Z,2026-12-02T16:09:29Z,,completed
 17550884,[BE] Temporary player block with automatic unblock,2026-10-22T09:53:06Z,,,new
 17575311,[PRODUCT] Player Experience Recovery & Self-Service Game Blocking — BravoPlay MVP,2026-11-03T15:22:40Z,,,new
