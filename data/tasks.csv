@@ -3376,7 +3376,7 @@ id,name,createdAt,completedAt,dueDate,status
 17615895,Counter & Notification,2026-11-26T14:14:26Z,2026-12-02T17:06:06Z,,completed
 17630172,Locked Bonus Shield can be changed through API requests,2026-12-02T14:18:29Z,2026-12-04T15:59:30Z,,completed
 17630176,Free Spins offer selector overlaps the Wager field in BO,2026-12-02T14:21:06Z,2026-12-04T15:22:02Z,,completed
-17630507,[BO] Dynamic Bonus Builder - Upload button becomes unresponsive after a successful preset image upload,2026-12-02T16:51:24Z,,,new
+17630507,[BO] Dynamic Bonus Builder - Upload button becomes unresponsive after a successful preset image upload,2026-12-02T16:51:24Z,2026-12-07T08:12:18Z,,completed
 17498204,[BE] Validator pages: Twig rendering by brand host and sealUrl,2026-09-30T05:30:30Z,2026-12-01T09:25:33Z,,completed
 17498203,"[FE] React admin panel at /admo (records, users, submissions, audit)",2026-09-30T05:30:18Z,,,new
 17498201,[BE] Licence seal inventory and seal-hash compatibility,2026-09-30T05:29:56Z,,,new
@@ -3446,7 +3446,7 @@ id,name,createdAt,completedAt,dueDate,status
 17573952,Integrate new game aggregator (c2gaming),2026-11-03T08:26:45Z,,,new
 17600527,Deposit grants every activated bonus instead of only the one the player chose,2026-11-18T15:57:54Z,2026-12-02T12:04:59Z,,completed
 17334163,Admin self-service - create new tags & triggers from the BO (generic builder),2026-07-15T12:07:25Z,,,new
-17589979,[AMA] Games Categories (tags issue),2026-11-12T09:12:57Z,,,new
+17589979,[AMA] Games Categories (tags issue),2026-11-12T09:12:57Z,2026-12-07T08:08:35Z,,completed
 17545981,Max single bet — configurable limit per player tag,2026-10-20T11:43:20Z,,,new
 17534891,EvenBet → AMA game sync: games deleted on EvenBet must not be synced to AMA,2026-10-14T11:26:56Z,,,new
 17476891,[FE] Registration & Login Interface Update,2026-09-18T01:23:34Z,,,new
