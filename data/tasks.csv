@@ -619,7 +619,9 @@ id,name,createdAt,completedAt,dueDate,status
 17610294,"Migration Script for People who deposited on both, and different affiliates",2026-11-24T13:31:13Z,2026-11-27T09:39:20Z,2026-11-26,completed
 17590787,[PRODUCT] Christmas Advent Calendar - Cross-functional December Engagement Campaign,2026-11-12T13:44:31Z,,2026-11-26,new
 17608500,Migration Script for People who deposited on both but Affiliate code/affiliate matches,2026-11-23T16:53:39Z,2026-11-26T12:16:07Z,2026-11-27,completed
-17026932,[AF Bravo][Design] Error Pages,2026-02-09T09:13:47Z,,2026-12-15,new
+17636521,[PLATFORM] A/B testing capability for Amaforce,2026-12-07T10:09:28Z,,2026-12-07,new
+17637687,[Contactor] HOT: most short-link taps shown as lost after the tracker — research and fix,2026-12-07T16:29:54Z,,2026-12-09,new
+17026932,[AF Bravo][Design] Error Pages,2026-02-09T09:13:47Z,,2026-12-31,new
 17466770,[Admin panel][PROD] Slow loading of Freespin Offers list in Bonus Configuration,2026-09-14T07:21:47Z,2026-11-03T15:37:51Z,,completed
 17464061,[FE] anjgam.site: Intermittent session logout during navigation and Domain 365 save,2026-09-11T10:45:14Z,2026-09-28T12:49:44Z,,completed
 17460645,[FE] Header elements overlap the Search field on 1024–1280px viewport width,2026-09-10T07:05:08Z,,,new
@@ -1925,7 +1927,7 @@ id,name,createdAt,completedAt,dueDate,status
 17632474,[Minor][Investigation] Bonus redirect can point to a category unavailable to the player,2026-12-03T14:57:43Z,,,new
 17631032,Migrate the BravoPlay (Project 1) backend to Vesara,2026-12-03T08:50:57Z,,,new
 17630954,"Accumulative bonuses (Cashback, rakeback, total deposits) don't count deposits made with new payment methods (Apple Pay Pylon, Interac, Revolut)",2026-12-03T08:13:29Z,,,new
-17630479,[QA Automation] Add tests / job to ping domains,2026-12-02T16:29:53Z,,,new
+17630479,[QA Automation] Add autotests & CI job to monitor providers,2026-12-02T16:29:53Z,,,new
 17630464,[Promo configs] Tag as a reward type (with optional duration),2026-12-02T16:12:38Z,,,new
 17630400,"[Promo configs] Promofy prize as a flag on the trigger type, not a separate trigger type",2026-12-02T15:56:31Z,,,new
 17630166,QA Automation: Usability tests,2026-12-02T14:13:02Z,,,new
@@ -2433,6 +2435,11 @@ id,name,createdAt,completedAt,dueDate,status
 17632876,"First-deposit minimums — добавить настраиваемое число депозитов, на которое действует override",2026-12-03T17:40:01Z,,,new
 17635307,[BUG][PROD] Lucky Wheel free-spin wins without wagering are credited to the bonus wallet,2026-12-04T13:42:15Z,,,new
 17635580,Customer.io: eliminate the ability to spoof events and profiles via the public write key used on the frontend,2026-12-04T15:21:21Z,,,new
+17636372,"[Bravo] Phone verification shows generic ""Wrong phone"" instead of the real reason (number already used by another account)",2026-12-07T08:48:22Z,,,new
+17636374,[Feature] Login via phone number (SMS one-time code),2026-12-07T08:50:05Z,,,new
+17636801,[BE/FE] Deposit bonus picker allows offers with exhausted activation limits,2026-12-07T11:23:37Z,,,new
+17636841,integration PayID > Gate2way,2026-12-07T11:46:23Z,,,new
+17637469,Change hpp url for Corefy card,2026-12-07T14:21:23Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -3193,6 +3200,7 @@ id,name,createdAt,completedAt,dueDate,status
 17615400,Fix missing project origin in Promofy widget and reward webhooks,2026-11-26T11:15:12Z,2026-11-27T10:00:47Z,,completed
 17626059,[Tech Debt] Unify Assignment-Driven and Tag-Driven Architecture,2026-12-01T10:01:28Z,,,new
 17626248,[Hotfix][FE] Fix Advent Calendar pagination,2026-12-01T10:40:16Z,2026-12-02T16:43:07Z,,completed
+17637716,[BE] Fix duplicate rollback handling in Wallet to prevent game blocking,2026-12-07T16:45:24Z,,,new
 17327457,[FE] Add personalized VIP progress to VIP Page,2026-07-12T15:30:07Z,2026-09-14T07:56:51Z,,completed
 17376119,[BE] Replace user language with locale,2026-08-05T12:18:29Z,2026-08-07T07:19:05Z,,completed
 17457401,[BE] Release rolling limit after withdrawal decline,2026-09-08T13:10:01Z,2026-09-18T09:49:53Z,,completed
@@ -3458,10 +3466,12 @@ id,name,createdAt,completedAt,dueDate,status
 17575311,[PRODUCT] Player Experience Recovery & Self-Service Game Blocking — BravoPlay MVP,2026-11-03T15:22:40Z,,,new
 17582598,[BE] Enable approved cash bonus and free-spin issuance from AgentSmith,2026-11-09T09:23:34Z,,,new
 17592536,[Anti-fraud] Device & identity signals for multi-account detection — Phase 1 Background,2026-11-13T10:47:14Z,,,new
-17592858,Sign Up fails when referralCode is invalid,2026-11-13T12:21:32Z,,,new
+17592858,Sign Up fails when referralCode is invalid,2026-11-13T12:21:32Z,2026-12-07T09:50:31Z,,completed
 17600259,Payment Methods > user block,2026-11-18T15:08:23Z,2026-12-02T16:43:00Z,,completed
 17604208,[BE] Player gets a second open Lucky reward when another Lucky package matches while one is still open,2026-11-20T10:33:50Z,2026-12-02T16:42:28Z,,completed
 17603580,[EPIC] Advent Calendar,2026-11-20T08:26:27Z,2026-12-02T16:42:45Z,,completed
+17637475,[BE] Service clients: let unattended applications call the Integration API with OAuth client credentials,2026-12-07T14:24:36Z,,,new
+17637495,[BE] Integration API routes for Contactor and its contact bridge,2026-12-07T14:43:47Z,,,new
 17447754,[BE] Page Builder history: store before/after snapshots and expose history read API,2026-09-07T18:53:57Z,2026-11-11T09:24:26Z,,completed
 17447791,[FE] Page Builder history: change list and before/after diff viewer in Puck History panel,2026-09-07T18:57:42Z,,,new
 17447900,[BE] Page Builder history: rollback endpoint to restore a previous snapshot,2026-09-07T19:04:31Z,2026-11-20T12:42:58Z,,completed
@@ -3471,6 +3481,9 @@ id,name,createdAt,completedAt,dueDate,status
 17448007,[BE] Page Builder history: remove legacy history endpoint compatibility,2026-09-07T19:11:31Z,,,new
 17503507,[FE] Sign up Payment Methods,2026-10-01T12:02:35Z,,,new
 17623179,[FE] Social Login (GOOGLE),2026-11-30T16:54:00Z,,,new
+17636813,[FE] Social Login (META),2026-12-07T11:28:34Z,,,new
+17636814,[FE] Social Login (TIKTOK),2026-12-07T11:28:35Z,,,new
+17636815,[FE] Social Login (X),2026-12-07T11:28:36Z,,,new
 17557634,[BE] Implement an OAuth flow to authorize third-party applications with admin permissions,2026-10-26T10:23:06Z,,,new
 17557635,"[BE] Game cover admin API: formats, skins, games, upload, remove, set default",2026-10-26T10:23:41Z,,,new
 17557638,[BE] Cover Factory: platform connection and publish queue,2026-10-26T10:24:25Z,,,new
@@ -3479,6 +3492,7 @@ id,name,createdAt,completedAt,dueDate,status
 17603827,[FE] Advent Calendar UI & Player Interaction,2026-11-20T09:15:47Z,2026-12-02T16:42:43Z,,completed
 17603589,"[BE][PAP] Calendar Configuration, Activation, Rewards & API",2026-11-20T08:29:21Z,2026-12-02T16:42:39Z,,completed
 17603581,[BE][PSS] Temporal Rules & Activation-Aware Evaluation,2026-11-20T08:27:16Z,2026-12-02T16:42:40Z,,completed
+17636444,[PROD] Clicking the search icon while the home page is still loading sometimes does nothing,2026-12-07T09:29:13Z,,,new
 17634152,"[Automation] Check that analytics captures what players enter in app fields, including mistypes",2026-12-04T10:12:30Z,,,reopened
 17632012,"[Sandboxes] game demo does not start, the API times out connecting to the game provider (GAME_LAUNCH_ERROR, cURL error 28)",2026-12-03T12:36:46Z,,,new
 17631152,[CI] Start the QA full regression on PROD after every successful PROD deploy,2026-12-03T09:10:02Z,,,new
