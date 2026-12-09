@@ -2077,14 +2077,14 @@ id,name,createdAt,completedAt,dueDate,status
 17597111,[bug]OR package pays two tiers when a second deposit arrives during processing of the first (bonus tier system),2026-11-17T11:05:20Z,,,new
 17597113,[bug]Free-spins offer missing in the player’s currency blocks all following packages on deposit(bonus tier system),2026-11-17T11:06:30Z,,,new
 17554846,[BE] Install DB,2026-10-23T11:13:32Z,2026-11-03T09:42:08Z,,completed
-17555649,[BE] create user API endpoints,2026-10-23T11:30:21Z,,,new
+17555649,[BE] create user API endpoints,2026-10-23T11:30:21Z,2026-12-09T11:03:16Z,,completed
 17555763,[BE] create Records API endpoints,2026-10-23T11:52:17Z,2026-11-17T18:17:33Z,,completed
 17554848,[BE] Import BD data from the Bolt DB,2026-10-23T11:15:46Z,,,new
 17575181,[BE] Brands registry module,2026-11-03T14:28:42Z,2026-11-09T08:39:04Z,,completed
 17550211,[BE] Monorepo + project setup,2026-10-22T08:25:05Z,2026-11-03T08:42:28Z,,completed
 17566560,[BE] Create user entity and admin user migration,2026-10-30T10:05:04Z,2026-11-09T08:39:17Z,,completed
 17616943,[BE] Duplicate phone numbers across player accounts - normalization and uniqueness validation,2026-11-26T18:55:58Z,2026-11-27T16:36:30Z,,completed
-17607905,Pilot.bet: games don't open,2026-11-23T14:00:48Z,,,new
+17607905,Pilot.bet: games don't open,2026-11-23T14:00:48Z,2026-12-09T10:58:12Z,,completed
 17604602,[BUG] Demo mode doesn't work for any EvenBet game,2026-11-20T12:42:35Z,2026-11-24T13:02:10Z,,completed
 17447753,[EPIC] Page Builder (Puck) config change history with before/after snapshots,2026-09-07T18:52:23Z,,,new
 17600664,"The cashier treats an empty ""Max Amount"" as a €0 limit, so the bonus can't be selected",2026-11-18T17:14:15Z,2026-11-26T13:01:08Z,,completed
@@ -2147,6 +2147,8 @@ id,name,createdAt,completedAt,dueDate,status
 17636813,[FE] Social Login (META),2026-12-07T11:28:34Z,,,new
 17636814,[FE] Social Login (TIKTOK),2026-12-07T11:28:35Z,,,new
 17636815,[FE] Social Login (X),2026-12-07T11:28:36Z,,,new
+17639701,[FE] Bootstrap a guest session and switch storefront analytics to user_id,2026-12-08T19:00:07Z,,,new
+17639702,[BE] Add persistent guest identity and switch Platform and Analytics to user_id,2026-12-08T19:00:09Z,,,new
 17498204,[BE] Validator pages: Twig rendering by brand host and sealUrl,2026-09-30T05:30:30Z,2026-12-01T09:25:33Z,,completed
 17498203,"[FE] React admin panel at /admo (records, users, submissions, audit)",2026-09-30T05:30:18Z,,,new
 17498201,[BE] Licence seal inventory and seal-hash compatibility,2026-09-30T05:29:56Z,,,new
