@@ -191,7 +191,7 @@ id,name,createdAt,completedAt,dueDate,status
 17320284,Player-Added Withdrawals (requests) notes not migrating,2026-07-08T07:08:00Z,2026-07-20T10:24:09Z,2026-07-03,completed
 17312535,VIP Migration seems to time-out/ keeps running never reaching full completion status,2026-07-02T12:17:16Z,2026-07-17T11:41:47Z,2026-07-03,completed
 17329236,[TELEMETRY EVENTS] Discrepancy in the number of user event records during telemetry database migration,2026-07-13T14:25:18Z,2026-07-17T10:50:10Z,2026-07-03,completed
-17289904,[Amaforce] Integrate 01.Tech Aggregator and Bonus Features,2026-06-22T12:45:43Z,,2026-07-03,new
+17289904,[Amaforce] Integrate 01.Tech Aggregator and Bonus Features,2026-06-22T12:45:43Z,,2026-07-03,reopened
 17288104,PROMOFY INTEGRATION,2026-06-19T16:05:28Z,2026-11-24T08:03:03Z,2026-07-03,completed
 17267081,Game cover synchronization between RP (Evenbet) and Amaforce is not working,2026-06-10T07:29:21Z,2026-10-27T08:22:31Z,2026-07-03,completed
 17416326,[BE] Normalize casino Bet/Win amounts for Promofy,2026-08-27T13:25:41Z,2026-09-14T12:39:14Z,2026-07-03,completed
@@ -781,12 +781,13 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17641400,Barbershop — time-on-site qualifier + separate shave percentages for Reg and FTD,2026-12-09T13:23:17Z,,,new
 17639241,Extend existing Game Provider Restrictions with Current IP GEO and Domain Restrictions,2026-12-08T13:17:08Z,,,new
 17632874,[BE] BQS restart loses deposit accumulation starts and bonus queue adds (no retry),2026-12-03T17:31:49Z,,,new
 17632474,[Minor][Investigation] Bonus redirect can point to a category unavailable to the player,2026-12-03T14:57:43Z,,,new
 17631032,Migrate the BravoPlay (Project 1) backend to Vesara,2026-12-03T08:50:57Z,,,new
 17630954,"Accumulative bonuses (Cashback, rakeback, total deposits) don't count deposits made with new payment methods (Apple Pay Pylon, Interac, Revolut)",2026-12-03T08:13:29Z,,,new
-17630479,[QA Automation] Add autotests & CI job to monitor GEO-based domains availability,2026-12-02T16:29:53Z,,,new
+17630479,[QA Automation] Add autotests & CI job to monitor GEO-based domains availability,2026-12-02T16:29:53Z,2026-12-09T13:38:05Z,,completed
 17630166,QA Automation: Usability tests,2026-12-02T14:13:02Z,,,new
 17629338,Change redirect after successful email verification,2026-12-02T09:11:29Z,2026-12-02T10:18:01Z,,completed
 17629329,[UI/UX] Review and redesign Email Verification Flow after registration,2026-12-02T09:05:08Z,,,new
@@ -1114,7 +1115,7 @@ id,name,createdAt,completedAt,dueDate,status
 17595434,[FE]Finance History shows transaction time in UTC instead of the user’s local timezone,2026-11-16T14:09:33Z,,,new
 17600480,Refferal link not generated immediately for user,2026-11-18T15:38:01Z,,,new
 17604376,Добавить шифрование домена для корефай в агрегаторе,2026-11-20T10:52:23Z,,,new
-17606650,Bot attack on payment methods,2026-11-23T09:24:01Z,,,new
+17606650,Bot attack on payment methods,2026-11-23T09:24:01Z,2026-12-09T15:08:18Z,,completed
 17615022,Interac and  Apple/google pay usd,2026-11-26T09:40:33Z,,,new
 17355819,[FE] Вынести общие хелперы row-click и класса строки для desktop/mobile таблиц,2026-07-27T15:51:28Z,2026-11-11T12:43:51Z,,completed
 17615682,Payments: static per-currency minimum deposit limits for payment methods,2026-11-26T12:53:47Z,2026-11-30T11:03:02Z,,completed
@@ -1139,10 +1140,15 @@ id,name,createdAt,completedAt,dueDate,status
 17546304,apple/google pay integration (pylon),2026-10-20T12:11:13Z,2026-11-19T08:49:44Z,,completed
 17638971,interac - Integration (gate2way),2026-12-08T10:38:03Z,,,new
 17545689,[FE] Move Game cards to the new section in the Edit mode,2026-10-20T09:34:11Z,2026-11-16T08:13:21Z,,completed
+17639401,Integration FTD channel for OB,2026-12-08T14:49:31Z,,,new
 17121309,Daily tasks,2026-03-23T10:48:31Z,2026-09-01T16:49:31Z,,completed
 17582662,Add to Sandbox all transaction types matching prod,2026-11-09T09:46:57Z,2026-11-26T13:36:31Z,,completed
+17640700,Integration Crypto method (Paydex),2026-12-09T11:36:07Z,,,new
+17641203,First-deposit minimums: ручная сумма минимального депозита для каждой валюты,2026-12-09T11:57:13Z,,,new
+17641275,[BO] Add basic filters to Bonus packages,2026-12-09T12:30:13Z,,,new
 17179290,Meetings,2026-04-20T11:02:41Z,2026-09-01T16:50:01Z,,completed
 17350721,[FE] Пропустить все API-хендлеры через существующий хелпер getAxiosError,2026-07-23T14:06:01Z,2026-10-27T11:57:19Z,,completed
+17641513,Self game block: stop new bets in game sessions opened before the block activates,2026-12-09T14:19:30Z,,,new
 17301330,Recheck users(Bonuses),2026-06-26T17:49:59Z,2026-10-22T20:04:48Z,,completed
 17387216,[FE] Phone change: add OTP verification step (new BE contract),2026-08-12T14:57:20Z,2026-11-10T09:15:25Z,,completed
 17597643,"[SECURITY] Asset upload: force .svg extension for vector files (webshell upload vector, incident 2026-11)",2026-11-17T14:35:34Z,2026-11-24T14:22:24Z,,completed
@@ -1289,7 +1295,9 @@ id,name,createdAt,completedAt,dueDate,status
 17533437,Фиксы в автофиле,2026-10-13T17:21:21Z,2026-10-23T08:31:32Z,,completed
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
-17639401,Integration FTD channel for OB,2026-12-08T14:49:31Z,,,new
+17642037,Admin panel → Administration users: поиск по имени и email,2026-12-09T17:08:49Z,,,new
+17642061,Admin panel → Payment System → Payment Methods: фильтры по названию и по гейтвею,2026-12-09T17:18:12Z,,,new
+17642093,"Агрегатор: лимиты на метод по количеству депозитов игрока за день, неделю или месяц",2026-12-09T17:29:01Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -1747,6 +1755,7 @@ id,name,createdAt,completedAt,dueDate,status
 17633289,"[FE] Profile: mark a typed, unsaved phone number as not saved",2026-12-04T08:04:22Z,,,new
 17633290,[BE][SMS] Players cannot save a phone in countries without an OTP SMS route,2026-12-04T08:04:22Z,,,new
 17633291,[EPIC] Login links on request for players Contactor contacts,2026-12-04T08:04:23Z,,,new
+17642265,Platform: one shared helper for analytics-gateway links and the signed player value,2026-12-09T19:07:37Z,,,new
 17633293,[PRODUCT] Platform team review of the login-link proposal,2026-12-04T08:04:48Z,,,new
 17633294,[BE] Tables player_login_links and player_login_link_uses,2026-12-04T08:04:48Z,,,new
 17633295,[BE] POST /api/webhook/player-login-link (Contactor only),2026-12-04T08:04:48Z,,,new
@@ -2104,6 +2113,7 @@ id,name,createdAt,completedAt,dueDate,status
 17600259,Payment Methods > user block,2026-11-18T15:08:23Z,2026-12-02T16:43:00Z,,completed
 17604208,[BE] Player gets a second open Lucky reward when another Lucky package matches while one is still open,2026-11-20T10:33:50Z,2026-12-02T16:42:28Z,,completed
 17603580,[EPIC] Advent Calendar,2026-11-20T08:26:27Z,2026-12-02T16:42:45Z,,completed
+17641243,[BE + AgentSmith] Create and configure bonus packages through the bot,2026-12-09T12:20:06Z,,,new
 17447754,[BE] Page Builder history: store before/after snapshots and expose history read API,2026-09-07T18:53:57Z,2026-11-11T09:24:26Z,,completed
 17447791,[FE] Page Builder history: change list and before/after diff viewer in Puck History panel,2026-09-07T18:57:42Z,,,new
 17447900,[BE] Page Builder history: rollback endpoint to restore a previous snapshot,2026-09-07T19:04:31Z,2026-11-20T12:42:58Z,,completed
