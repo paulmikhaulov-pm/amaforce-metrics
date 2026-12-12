@@ -783,6 +783,8 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17647061,[QA Automation] Framework for Vesara project,2026-12-11T16:43:47Z,,,new
+17647059,[QA Automation] Create dashboards,2026-12-11T16:42:24Z,,,new
 17645367,Add color token,2026-12-11T10:56:26Z,,,new
 17641400,Barbershop — time-on-site qualifier + separate shave percentages for Reg and FTD,2026-12-09T13:23:17Z,,,new
 17639241,Extend existing Game Provider Restrictions with Current IP GEO and Domain Restrictions,2026-12-08T13:17:08Z,,,new
@@ -802,7 +804,7 @@ id,name,createdAt,completedAt,dueDate,status
 17624989,QA Automation: Mobile web view,2026-11-30T17:40:11Z,,,new
 17624988,QA Automation: Support for different browsers,2026-11-30T17:39:47Z,,,new
 17623140,Re-attribute signup-ref mismatches (Jun–Aug 2026) to the signup-link affiliate and deliver them to Scaleo,2026-11-30T16:52:14Z,,,new
-17617958,QA Automation: Analyze Test Run Results,2026-11-27T11:17:23Z,,,reopened
+17617958,[QA Automation] Analyze Test Run Results,2026-11-27T11:17:23Z,,,reopened
 17624987,QA Automation: Connect to BO,2026-11-30T17:38:40Z,2026-11-30T17:38:59Z,,completed
 17617952,"[BE] Resolve existing duplicate phone numbers, normalize legacy phones and enforce DB uniqueness",2026-11-27T11:15:09Z,,,new
 17616370,[Puck Builder] Mobile navigation – show/hide each button by tags and GEO,2026-11-26T14:40:10Z,,,new
@@ -818,7 +820,7 @@ id,name,createdAt,completedAt,dueDate,status
 17558975,Figure Out about what should happened with data,2026-10-27T06:48:07Z,,,new
 17614943,QA Automation: Set up webhooks for Slack,2026-11-26T09:06:37Z,2026-11-27T11:16:03Z,,completed
 17600591,Package Group Type limit (choice-N-from-M / choice-N-of-M) is not enforced on the deposit screen: all packages in the group can be selected,2026-11-18T16:24:51Z,,,new
-17532744,[BE] Complaint and self-exclusion intake with Slack and email notifications,2026-10-13T12:53:16Z,,,new
+17532744,[BE] Complaint and self-exclusion intake with Slack and email notifications,2026-10-13T12:53:16Z,2026-12-11T15:54:10Z,,completed
 17599635,Show and launch games for the player’s device (mobile / desktop) across the whole site,2026-11-18T12:48:36Z,,,new
 17596788,[BE] Scaleo revshare: NGR overstated — zeroed start balance and missed pending withdrawals,2026-11-17T09:17:01Z,,,new
 17594462,"[BE] [TECH DEBT] BQS — Isolate dynamic bonus execution from Platform DB (Redis runtime, internal activate/progress API, recovery)",2026-11-16T08:59:57Z,,,new
@@ -1160,6 +1162,7 @@ id,name,createdAt,completedAt,dueDate,status
 17387216,[FE] Phone change: add OTP verification step (new BE contract),2026-08-12T14:57:20Z,2026-11-10T09:15:25Z,,completed
 17644604,Доработка функционала агрегатора,2026-12-10T22:43:25Z,,,new
 17644851,Доработка платежной системы на платформе,2026-12-11T08:00:07Z,,,new
+17646341,AI-бот поддержки в Chatwoot,2026-12-11T14:45:36Z,,,new
 17597643,"[SECURITY] Asset upload: force .svg extension for vector files (webshell upload vector, incident 2026-11)",2026-11-17T14:35:34Z,2026-11-24T14:22:24Z,,completed
 17350765,[FE] Перенести телеметрию в useVerificationForm для форм email/phone,2026-07-23T14:12:28Z,2026-10-28T17:27:59Z,,completed
 17355843,[FE] Убрать сплошной @ts-nocheck из ~66 тест-файлов,2026-07-27T16:09:22Z,2026-10-30T15:58:43Z,,completed
@@ -1304,7 +1307,7 @@ id,name,createdAt,completedAt,dueDate,status
 17533437,Фиксы в автофиле,2026-10-13T17:21:21Z,2026-10-23T08:31:32Z,,completed
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
-17646341,AI-бот поддержки в Chatwoot,2026-12-11T14:45:36Z,,,new
+17647068,[BE] Prevent Vesara withdrawal-limit tags from being assigned to players in other projects,2026-12-11T16:56:33Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -1816,8 +1819,8 @@ id,name,createdAt,completedAt,dueDate,status
 17532743,"[BE] MySQL schema, Bolt import and NestJS API",2026-10-13T12:52:38Z,,,new
 17540901,[FE] Add deposit labels,2026-10-16T13:36:20Z,2026-12-10T16:16:43Z,,completed
 17534231,[BE] [Platform Admin] [Player State] Deposit wagering: coefficient 0 exempts a player,2026-10-14T07:59:05Z,,,new
-17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
 17537098,[BUG] GameBeat(and mancala) free-spin winnings from bonus packages are credited to the real balance instead of the bonus balance,2026-10-15T10:54:52Z,2026-10-16T11:17:17Z,,completed
+17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
 17488242,"[FE | BE]Campaign banners for the Sign Up / Login page: bulk upload, scheduling and fallback",2026-09-24T10:09:43Z,,,new
 17481281,"Bonuses page – per-promo option to hide the ""expires in"" countdown on offered bonus cards",2026-09-21T11:33:36Z,,,new
 17418129,[IMPROVEMENT] UI style,2026-08-28T08:12:08Z,,,new
@@ -2184,8 +2187,8 @@ id,name,createdAt,completedAt,dueDate,status
 17498205,"[BE] Parallel run, verification and DNS cutover",2026-09-30T05:30:38Z,,,new
 17582979,[BE] SealsService — port Bolt seal_id / stamp generation 1:1 (365 and 245),2026-11-09T11:44:00Z,2026-11-17T18:17:06Z,,completed
 17625813,"[BE] Validator pages: parity with production (templates, rules, forms, edge)",2026-12-01T09:15:13Z,,,new
-17555965,[FE] User login form /login,2026-10-23T12:37:28Z,,,new
-17556000,[FE] Implement 2 step factor auth,2026-10-23T12:42:36Z,,,new
+17555965,[FE] User login form /login,2026-10-23T12:37:28Z,2026-12-11T15:54:59Z,,completed
+17556000,[FE] Implement 2 step factor auth,2026-10-23T12:42:36Z,2026-12-11T15:55:41Z,,completed
 17556008,"[FE] User profile, logout menu and /profile page",2026-10-23T12:45:38Z,,,new
 17556003,[FE] User admin: Users table + Users menu,2026-10-23T12:43:17Z,,,new
 17556011,"[FE] Records: menu, table, CRUD",2026-10-23T12:48:24Z,,,new
