@@ -303,7 +303,7 @@ id,name,createdAt,completedAt,dueDate,status
 17636521,[PLATFORM] A/B testing capability for Amaforce,2026-12-07T10:09:28Z,,2026-12-07,new
 17637687,[Contactor] HOT: most short-link taps shown as lost after the tracker — research and fix,2026-12-07T16:29:54Z,2026-12-10T09:14:06Z,2026-12-09,completed
 17026932,[AF Bravo][Design] Error Pages,2026-02-09T09:13:47Z,,2026-12-31,new
-17643415,Affiliates: guarantee Scaleo delivery order and retries for re-attributed postbacks,2026-12-10T11:24:09Z,,,new
+17643415,Affiliates: guarantee Scaleo delivery order and retries for re-attributed postbacks,2026-12-10T11:24:09Z,2026-12-17T17:12:47Z,,completed
 17643291,"[Telemetry] Follow-ups from QA of 17634152: read-back hardening, email false redaction, birth-date mask",2026-12-10T10:39:33Z,,,new
 17460645,[FE] Header elements overlap the Search field on 1024–1280px viewport width,2026-09-10T07:05:08Z,,,new
 17466770,[Admin panel][PROD] Slow loading of Freespin Offers list in Bonus Configuration,2026-09-14T07:21:47Z,2026-11-03T15:37:51Z,,completed
@@ -783,6 +783,8 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17657922,"[SlotPark] Amatic and PGSoft can't be opened by AUD, CAD and NZD players: credentials missing",2026-12-17T20:41:58Z,,,new
+17656861,Affiliates: deposits after a shaved registration wait for Scaleo instead of being shaved,2026-12-17T14:07:52Z,,,new
 17655889,"[QA Automation] Add list of ""To be automated"" tests / areas",2026-12-17T10:09:02Z,2026-12-17T12:23:03Z,,completed
 17655881,[QA Automation] Add new metrics to dashboard,2026-12-17T10:07:11Z,2026-12-17T12:24:12Z,,completed
 17655536,[QA Automation] Security & Sensitive Data tests,2026-12-17T08:42:08Z,,,new
@@ -1173,7 +1175,7 @@ id,name,createdAt,completedAt,dueDate,status
 17355853,"[FE] Разные мелкие правки консистентности (AllGames, SignUpPage.config, withdrawal.schema, verifyPhoneCode)",2026-07-27T16:11:09Z,2026-11-11T10:03:12Z,,completed
 17105749,Daily tasks,2026-03-16T11:10:05Z,2026-09-01T16:49:41Z,,completed
 17647068,[BE] Prevent Vesara withdrawal-limit tags from being assigned to players in other projects,2026-12-11T16:56:33Z,,,new
-17649390,[BUG] Cashier allows selecting a bonus in the wrong currency,2026-12-14T14:23:47Z,,,new
+17649390,[BUG] Cashier allows selecting a bonus in the wrong currency,2026-12-14T14:23:47Z,2026-12-17T16:20:25Z,,completed
 17650723,"[PROD][BE] Restore Currencylayer FX sync after HTTP 401, assess stale-rate impact and deliver RCA (15 Dec 2026)",2026-12-15T07:55:05Z,2026-12-15T11:22:21Z,,completed
 17106710,Meeting,2026-03-16T15:39:55Z,2026-09-01T16:49:06Z,,completed
 17099356,[Bonus] Improve Bonus Queue Tab in Player Card,2026-03-11T12:40:57Z,2026-08-14T13:38:56Z,,completed
@@ -1183,6 +1185,8 @@ id,name,createdAt,completedAt,dueDate,status
 17655382,[BE] Weekly Cashback: stale VIP package blocks enrolment after rollover,2026-12-17T07:56:46Z,,,new
 17121309,Daily tasks,2026-03-23T10:48:31Z,2026-09-01T16:49:31Z,,completed
 17582662,Add to Sandbox all transaction types matching prod,2026-11-09T09:46:57Z,2026-11-26T13:36:31Z,,completed
+17656040,[BravoPlay] Let players disable self-unblocking for indefinite game blocks,2026-12-17T11:16:56Z,,,new
+17657357,[QA][PROD] New Games — verify Provider Coverage against live player activity,2026-12-17T16:11:44Z,,,new
 17179290,Meetings,2026-04-20T11:02:41Z,2026-09-01T16:50:01Z,,completed
 17350721,[FE] Пропустить все API-хендлеры через существующий хелпер getAxiosError,2026-07-23T14:06:01Z,2026-10-27T11:57:19Z,,completed
 17301330,Recheck users(Bonuses),2026-06-26T17:49:59Z,2026-10-22T20:04:48Z,,completed
@@ -1331,7 +1335,6 @@ id,name,createdAt,completedAt,dueDate,status
 17533437,Фиксы в автофиле,2026-10-13T17:21:21Z,2026-10-23T08:31:32Z,,completed
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
-17656040,[BravoPlay] Let players disable self-unblocking for indefinite game blocks,2026-12-17T11:16:56Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -2208,20 +2211,20 @@ id,name,createdAt,completedAt,dueDate,status
 17639701,[FE] Bootstrap a guest session and switch storefront analytics to user_id,2026-12-08T19:00:07Z,,,new
 17639702,[BE] Add persistent guest identity and switch Platform and Analytics to user_id,2026-12-08T19:00:09Z,,,new
 17498204,[BE] Validator pages: Twig rendering by brand host and sealUrl,2026-09-30T05:30:30Z,2026-12-01T09:25:33Z,,completed
-17498203,"[FE] React admin panel at /admo (records, users, submissions, audit)",2026-09-30T05:30:18Z,,,new
-17498201,[BE] Licence seal inventory and seal-hash compatibility,2026-09-30T05:29:56Z,,,new
+17498203,"[FE] React admin panel at /admo (records, users, submissions, audit)",2026-09-30T05:30:18Z,2026-12-17T18:00:06Z,,completed
+17498201,[BE] Licence seal inventory and seal-hash compatibility,2026-09-30T05:29:56Z,2026-12-17T17:17:16Z,,completed
 17498205,"[BE] Parallel run, verification and DNS cutover",2026-09-30T05:30:38Z,,,new
 17582979,[BE] SealsService — port Bolt seal_id / stamp generation 1:1 (365 and 245),2026-11-09T11:44:00Z,2026-11-17T18:17:06Z,,completed
 17625813,"[BE] Validator pages: parity with production (templates, rules, forms, edge)",2026-12-01T09:15:13Z,,,new
 17555965,[FE] User login form /login,2026-10-23T12:37:28Z,2026-12-11T15:54:59Z,,completed
 17556000,[FE] Implement 2 step factor auth,2026-10-23T12:42:36Z,2026-12-11T15:55:41Z,,completed
-17556008,"[FE] User profile, logout menu and /profile page",2026-10-23T12:45:38Z,,,new
-17556003,[FE] User admin: Users table + Users menu,2026-10-23T12:43:17Z,,,new
-17556011,"[FE] Records: menu, table, CRUD",2026-10-23T12:48:24Z,,,new
-17556014,"[FE] Create, edit, view, record form | preview link validator",2026-10-23T12:49:53Z,,,new
-17556015,[FE] Audit table (history),2026-10-23T12:50:57Z,,,new
-17556051,[FE] Compliance and self execution table and menu item,2026-10-23T13:00:03Z,,,new
-17556056,[FE] Compliance and self execution info,2026-10-23T13:00:19Z,,,new
+17556008,"[FE] User profile, logout menu and /profile page",2026-10-23T12:45:38Z,2026-12-17T17:59:15Z,,completed
+17556003,[FE] User admin: Users table + Users menu,2026-10-23T12:43:17Z,2026-12-17T17:17:03Z,,completed
+17556011,"[FE] Records: menu, table, CRUD",2026-10-23T12:48:24Z,2026-12-17T17:17:37Z,,completed
+17556014,"[FE] Create, edit, view, record form | preview link validator",2026-10-23T12:49:53Z,2026-12-17T17:20:56Z,,completed
+17556015,[FE] Audit table (history),2026-10-23T12:50:57Z,2026-12-17T17:18:04Z,,completed
+17556051,[FE] Compliance and self execution table and menu item,2026-10-23T13:00:03Z,2026-12-17T17:18:43Z,,completed
+17556056,[FE] Compliance and self execution info,2026-10-23T13:00:19Z,2026-12-17T17:18:29Z,,completed
 17523510,"[BE] First-deposit verification: setting, status endpoint, deposit guard",2026-10-07T16:54:08Z,2026-12-16T10:27:49Z,,completed
 17523511,[FE] First-deposit verification popup in cashier + admin checkbox,2026-10-07T16:54:28Z,2026-12-16T10:27:47Z,,completed
 17653837,"[PROD] Home page: game section headers are wider than a phone screen, so the page scrolls sideways",2026-12-16T10:50:51Z,,,new
