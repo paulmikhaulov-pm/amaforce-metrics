@@ -783,7 +783,8 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
-17658918,[Scaleo] casanalyz60 landing: NDB config for the new HOMD sub-account (like maxminer60),2026-12-18T12:08:25Z,,,new
+17659786,[QA] Write Strategy,2026-12-18T14:05:46Z,2026-12-18T14:06:03Z,,completed
+17658918,[Scaleo] casanalyz60 landing: NDB config for the new HOMD sub-account (like maxminer60),2026-12-18T12:08:25Z,2026-12-18T13:22:23Z,,completed
 17658893,"[API] [Enhancement] Don't send emails, SMS, Chatwoot contacts or affiliate events for TEST_ACCOUNT players",2026-12-18T11:52:53Z,,,new
 17657922,"[SlotPark] Amatic and PGSoft can't be opened by AUD, CAD and NZD players: credentials missing",2026-12-17T20:41:58Z,,,new
 17656861,Affiliates: deposits after a shaved registration wait for Scaleo instead of being shaved,2026-12-17T14:07:52Z,,,new
@@ -803,7 +804,7 @@ id,name,createdAt,completedAt,dueDate,status
 17655190,"[QA Automation] Add more header, sidebar and footer tests",2026-12-16T19:22:59Z,,,new
 17655189,[QA Automation] Add more password and verification tests,2026-12-16T19:22:04Z,,,new
 17655188,[QA Automation] Add more registration and sign in tests,2026-12-16T19:21:09Z,,,new
-17655186,[QA Automation] Daily check / update of what was released,2026-12-16T19:17:12Z,,,new
+17655186,[QA Automation] Daily check / update of what was released,2026-12-16T19:17:12Z,2026-12-18T14:04:36Z,,completed
 17653927,[QA Automation] Code refactoring,2026-12-16T11:25:27Z,,,new
 17651228,[Pilot.bet] Connect the site to live Promofy so the Lucky Wheel shows,2026-12-15T10:02:54Z,,,new
 17647384,QA Automation: Mobile views,2026-12-13T13:18:54Z,,,new
@@ -2269,3 +2270,7 @@ id,name,createdAt,completedAt,dueDate,status
 17505040,Очень сложное и некорректное поднятие нового проекта,2026-10-02T07:59:18Z,,,new
 17516652,[BE] FTD Hotfix,2026-10-05T11:34:41Z,,,new
 17528234,[BE] Simplify tag-holder promo rewards by reusing existing tag and bonus infrastructure,2026-10-09T16:05:04Z,,,new
+17660428,"[PROD] Session cookie ""token"" has no Secure, HttpOnly or SameSite and lives 400 days",2026-12-18T18:38:22Z,,,new
+17660429,[PROD] Player auth tokens and request bodies are sent to Sentry,2026-12-18T18:38:26Z,,,new
+17660430,[PROD] Bot-protection bypass token is hard-coded in nginx.conf,2026-12-18T18:38:30Z,,,new
+17660431,[PROD] Player IP can be spoofed: the ClientIp cookie is sent as X-Forwarded-For / X-Real-IP,2026-12-18T18:38:34Z,,,new
