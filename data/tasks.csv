@@ -2274,3 +2274,4 @@ id,name,createdAt,completedAt,dueDate,status
 17660429,[PROD] Player auth tokens and request bodies are sent to Sentry,2026-12-18T18:38:26Z,,,new
 17660430,[PROD] Bot-protection bypass token is hard-coded in nginx.conf,2026-12-18T18:38:30Z,,,new
 17660431,[PROD] Player IP can be spoofed: the ClientIp cookie is sent as X-Forwarded-For / X-Real-IP,2026-12-18T18:38:34Z,,,new
+17660549,"[PROD] Cookie Policy names another brand: ""Richprize Casino website"" instead of BravoPlay",2026-12-19T09:51:20Z,,,new
