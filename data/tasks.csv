@@ -680,7 +680,7 @@ id,name,createdAt,completedAt,dueDate,status
 17109794,[FE] Add promo banner and icon upload UI in bonus package form,2026-03-18T10:04:21Z,2026-04-14T13:41:09Z,,completed
 17109795,[BE] Add promo banner and icon upload for bonus packages,2026-03-18T10:04:22Z,2026-04-08T14:35:25Z,,completed
 17031593,[FE]Review and update Documentation for Feature flag process,2026-02-11T12:27:03Z,2026-04-29T12:54:24Z,,completed
-17031609,Design version of process for Backend Team,2026-02-11T12:31:46Z,,,new
+17031609,Design version of process for Backend Team,2026-02-11T12:31:46Z,2026-12-20T15:22:26Z,,completed
 17156627,[BE] Prepare k3s Kubernetes Deployment for Platform Admin Panel,2026-04-09T09:17:40Z,,,new
 17126885,[DevOps] Restore the Compliance work Pilot.bet,2026-03-26T10:34:34Z,2026-04-14T12:12:19Z,,completed
 17109570,[BE] Blocked Game Categories,2026-03-18T08:48:43Z,2026-03-26T09:00:02Z,,completed
