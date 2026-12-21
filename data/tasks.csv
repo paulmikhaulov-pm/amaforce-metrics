@@ -280,7 +280,7 @@ id,name,createdAt,completedAt,dueDate,status
 17481578,Exclusive Bonus for partner bp_ShadeClubSEO,2026-09-21T13:01:21Z,2026-09-24T06:23:55Z,2026-09-24,completed
 17481715,"Config CIO: Email, Inbox, Push, FS Split",2026-09-21T13:43:40Z,2026-09-23T13:22:55Z,2026-09-24,completed
 17520632,Edit Screenshots,2026-10-06T14:43:39Z,2026-10-07T15:34:25Z,2026-10-07,completed
-17537005,Instant Redirect and Lock out of previous product (Old BP),2026-10-15T10:15:01Z,,2026-10-20,new
+17537005,Instant Redirect and Lock out of previous product (Old BP),2026-10-15T10:15:01Z,2026-12-21T04:35:21Z,2026-10-20,completed
 17547510,Customer.io/Comms Subscription status migrates to VIP Customer.io incorrectly (removes unsubscription),2026-10-21T08:38:37Z,2026-10-26T13:38:47Z,2026-10-21,completed
 17547545,"Current Balance field migrates incorrectly, and contrary to claim in Customer.io we have 1 field/attribute/not all 3 separately",2026-10-21T08:48:36Z,2026-10-26T11:17:19Z,2026-10-21,completed
 17242247,Aff Bravo Migration and Reporting adjustments/Alignment Needs,2026-05-27T14:40:42Z,,2026-10-27,new
@@ -358,7 +358,7 @@ id,name,createdAt,completedAt,dueDate,status
 17196616,[BE] Multi-Currency for Player (Phase 1),2026-04-29T13:38:27Z,2026-09-29T12:35:09Z,,completed
 17076706,[BE] TAG service research and Tags Runtime 2.0 decomposition,2026-02-27T08:31:58Z,,,new
 17106486,[EPIC] CryptoCurrency direct integration (AlphaPo),2026-03-16T14:21:49Z,,,new
-17139699,[EPIC] Accumulative Bonuses Visibility and Progress,2026-03-31T07:13:39Z,,,new
+17139699,[EPIC] Accumulative Bonuses Visibility and Progress,2026-03-31T07:13:39Z,2026-12-21T04:35:25Z,,completed
 17350801,[BE][Admin Panel] Saving an existing user email returns HTTP 500 instead of a validation error,2026-07-23T14:29:37Z,2026-08-05T13:24:08Z,,completed
 17353998,[BE] Unify email verification endpoints,2026-07-27T08:42:27Z,2026-07-30T12:31:08Z,,completed
 17135338,[BE][BUG] Deposit Accumulation Mismatch (for User 1757),2026-03-27T16:04:28Z,2026-08-28T11:39:52Z,,completed
@@ -715,7 +715,7 @@ id,name,createdAt,completedAt,dueDate,status
 17144715,[BE] Add AlphaPo provider configuration in admin panel,2026-04-01T14:45:09Z,,,new
 17145018,[FE] Redesign crypto deposit flow for AlphaPo,2026-04-01T15:22:24Z,,,new
 17127212,"[FE] ""message"":""Failed to activate bonus""",2026-03-26T12:15:49Z,2026-03-31T07:46:20Z,,completed
-17165005,[BE] Expose Accumulative Bonuses for My Bonuses via Platform Endpoint,2026-04-13T16:10:03Z,,,new
+17165005,[BE] Expose Accumulative Bonuses for My Bonuses via Platform Endpoint,2026-04-13T16:10:03Z,2026-12-21T04:35:20Z,,completed
 17223503,[BE] Store game launch failure event in telemetry,2026-05-15T14:27:43Z,,,new
 17258049,[FE] Multi-language: error handling and rest of values (PUCK),2026-06-04T09:13:57Z,2026-08-03T09:20:42Z,,completed
 17195527,[BE] Сохранять выбранный пользователем язык,2026-04-29T08:04:52Z,2026-07-02T18:59:29Z,,completed
@@ -2196,7 +2196,7 @@ id,name,createdAt,completedAt,dueDate,status
 17544399,[Promo configs] Tag holder: give the same config to a player more than once,2026-10-19T15:15:13Z,,,new
 17533166,BO API: switch games on/off and set their order per skin,2026-10-13T14:56:51Z,,,new
 17592536,[Anti-fraud] Device & identity signals for multi-account detection — Phase 1 Background,2026-11-13T10:47:14Z,,,new
-17490263,Game sorting for logged-out players by country,2026-09-25T08:58:20Z,,,new
+17490263,Game sorting for logged-out players by country,2026-09-25T08:58:20Z,2026-12-21T04:35:24Z,,completed
 17630099,[PROD] [Localization] <html lang> is removed after switching languages in the header (until a reload),2026-12-02T13:15:00Z,2026-12-17T12:27:15Z,,completed
 17630091,[PROD] [Localization] Page titles and some texts are shown in English instead of the selected language,2026-12-02T13:08:52Z,,,new
 17628472,[API] [Enhancement] Need API to delete created test users,2026-12-01T17:03:35Z,,,new
@@ -2211,8 +2211,8 @@ id,name,createdAt,completedAt,dueDate,status
 17636813,[FE] Social Login (META),2026-12-07T11:28:34Z,,,new
 17636814,[FE] Social Login (TIKTOK),2026-12-07T11:28:35Z,,,new
 17636815,[FE] Social Login (X),2026-12-07T11:28:36Z,,,new
-17639701,[FE] Bootstrap a guest session and switch storefront analytics to user_id,2026-12-08T19:00:07Z,,,new
-17639702,[BE] Add persistent guest identity and switch Platform and Analytics to user_id,2026-12-08T19:00:09Z,,,new
+17639701,[FE] Bootstrap a guest session and switch storefront analytics to user_id,2026-12-08T19:00:07Z,2026-12-21T04:35:19Z,,completed
+17639702,[BE] Add persistent guest identity and switch Platform and Analytics to user_id,2026-12-08T19:00:09Z,2026-12-21T04:35:20Z,,completed
 17498204,[BE] Validator pages: Twig rendering by brand host and sealUrl,2026-09-30T05:30:30Z,2026-12-01T09:25:33Z,,completed
 17498203,"[FE] React admin panel at /admo (records, users, submissions, audit)",2026-09-30T05:30:18Z,2026-12-17T18:00:06Z,,completed
 17498201,[BE] Licence seal inventory and seal-hash compatibility,2026-09-30T05:29:56Z,2026-12-17T17:17:16Z,,completed
