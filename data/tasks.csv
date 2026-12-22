@@ -1181,7 +1181,7 @@ id,name,createdAt,completedAt,dueDate,status
 17024754,[FE] Duplicating of modals?,2026-02-05T16:55:03Z,2026-06-16T07:46:19Z,,completed
 17650723,"[PROD][BE] Restore Currencylayer FX sync after HTTP 401, assess stale-rate impact and deliver RCA (15 Dec 2026)",2026-12-15T07:55:05Z,2026-12-15T11:22:21Z,,completed
 17654733,[BE][BO] Bonus packages — apply a package to multiple players by ID and stop a running batch,2026-12-16T15:13:12Z,,,new
-17655382,[BE] Weekly Cashback: stale VIP package blocks enrolment after rollover,2026-12-17T07:56:46Z,,,new
+17655382,[BE] Weekly Cashback: stale VIP package blocks enrolment after rollover,2026-12-17T07:56:46Z,,,reopened
 17106096,[EPIC] Redesign Deposit page,2026-03-16T12:49:43Z,2026-06-17T12:47:58Z,,completed
 17123459,[BE] Additional Cashback Calculation Method (Net Loss v2),2026-03-24T12:43:46Z,2026-10-01T12:17:08Z,,completed
 17656040,[BravoPlay] Let players disable self-unblocking for indefinite game blocks,2026-12-17T11:16:56Z,,,new
@@ -1346,6 +1346,8 @@ id,name,createdAt,completedAt,dueDate,status
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
 17664696,Доработка интеграции для Paydex,2026-12-22T11:23:40Z,,,new
+17665798,Интеграция Blik(siquro),2026-12-22T15:22:44Z,,,new
+17666187,Open Banking add brand field in request,2026-12-22T21:18:56Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -1796,7 +1798,7 @@ id,name,createdAt,completedAt,dueDate,status
 17644855,Задача P3. Админка Payment Methods: подключение методов к проектам и настройки проекта,2026-12-11T08:01:54Z,,,new
 17644856,"Задача P4. Проверка, что методы проекта доступны у его мерчанта в агрегаторе",2026-12-11T08:01:56Z,,,new
 17644857,Задача P5. Проект Vesara: переключение на свой мерчант,2026-12-11T08:02:13Z,,,new
-17663151,[BE] Weekly Cashback/Rakeback: catch-up and reconciliation of unpaid VIP periods (AC3 of 17655382),2026-12-21T15:57:57Z,2026-12-22T13:52:00Z,,completed
+17663151,[BE] Weekly Cashback/Rakeback: catch-up and reconciliation of unpaid VIP periods (AC3 of 17655382),2026-12-21T15:57:57Z,,,reopened
 17653003,Audit IP-based rate limiting: inconsistent client-IP resolution risks throttling real players behind Cloudflare,2026-12-15T21:47:00Z,,,new
 17633275,[BE] Login restriction (responsible gaming) must end every session and revoke login links,2026-12-04T08:04:18Z,,,new
 17633276,"[FE] Strip credential query params from telemetry events (_auth, token, code, signature, hash)",2026-12-04T08:04:19Z,,,new
@@ -1859,8 +1861,8 @@ id,name,createdAt,completedAt,dueDate,status
 17532743,"[BE] MySQL schema, Bolt import and NestJS API",2026-10-13T12:52:38Z,,,new
 17540901,[FE] Add deposit labels,2026-10-16T13:36:20Z,2026-12-10T16:16:43Z,,completed
 17534231,[BE] [Platform Admin] [Player State] Deposit wagering: coefficient 0 exempts a player,2026-10-14T07:59:05Z,,,new
-17537098,[BUG] GameBeat(and mancala) free-spin winnings from bonus packages are credited to the real balance instead of the bonus balance,2026-10-15T10:54:52Z,2026-10-16T11:17:17Z,,completed
 17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
+17537098,[BUG] GameBeat(and mancala) free-spin winnings from bonus packages are credited to the real balance instead of the bonus balance,2026-10-15T10:54:52Z,2026-10-16T11:17:17Z,,completed
 17488242,"[FE | BE]Campaign banners for the Sign Up / Login page: bulk upload, scheduling and fallback",2026-09-24T10:09:43Z,,,new
 17481281,"Bonuses page – per-promo option to hide the ""expires in"" countdown on offered bonus cards",2026-09-21T11:33:36Z,,,new
 17418129,[IMPROVEMENT] UI style,2026-08-28T08:12:08Z,,,new
