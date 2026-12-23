@@ -785,6 +785,7 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17667242,"[BE] [Platform Admin] Deposit wagering: close the short withdrawal window after a deposit, fix ""Effective now"" after a refused save",2026-12-23T15:00:51Z,,,new
 17666909,[Back office] HTML markup is shown as text in bonus package page headings,2026-12-23T12:56:24Z,,,new
 17664360,[FE] Bonus builder: show the regular first-deposit bonuses when no builder is available,2026-12-22T10:07:36Z,,,new
 17661351,Show players the right message when a game can't be opened,2026-12-21T09:58:06Z,,,new
@@ -831,7 +832,7 @@ id,name,createdAt,completedAt,dueDate,status
 17626279,[Amaforce] Implement automated GEO-based domain availability monitoring,2026-12-01T10:54:51Z,2026-12-08T12:12:10Z,,completed
 17624988,QA Automation: Support for different browsers,2026-11-30T17:39:47Z,,,new
 17626709,[BE][HOTFIX] Registration email verification link opens 404,2026-12-01T12:06:50Z,2026-12-02T09:14:05Z,,completed
-17623140,Re-attribute signup-ref mismatches (Jun–Aug 2026) to the signup-link affiliate and deliver them to Scaleo,2026-11-30T16:52:14Z,,,new
+17623140,Re-attribute signup-ref mismatches (Jun–Aug 2026) to the signup-link affiliate and deliver them to Scaleo,2026-11-30T16:52:14Z,2026-12-23T17:28:24Z,,completed
 17617958,[QA Automation] Analyze Test Run Results,2026-11-27T11:17:23Z,,,reopened
 17617952,"[BE] Resolve existing duplicate phone numbers, normalize legacy phones and enforce DB uniqueness",2026-11-27T11:15:09Z,,,new
 17624990,QA Automation: Support for different locales,2026-11-30T17:40:31Z,2026-12-02T17:49:57Z,,completed
@@ -1780,7 +1781,7 @@ id,name,createdAt,completedAt,dueDate,status
 17458776,Adjustment rules to automatisation of reward processes: profitability of the player - LEO,2026-09-09T08:48:16Z,2026-11-05T08:40:29Z,,completed
 17459959,Log of LEO reward system,2026-09-09T14:22:45Z,,,new
 17459972,Construction of custom reward chain for the certain user_id,2026-09-09T14:30:30Z,,,new
-17475551,"[BE] Amaforce admin panel, section ""Post-registration redirect conditions"":",2026-09-17T08:39:52Z,,,new
+17475551,"[BE] Amaforce admin panel, section ""Post-registration redirect conditions"":",2026-09-17T08:39:52Z,,,reopened
 17475553,[FE] Redirect to deposit or promo page,2026-09-17T08:40:59Z,,,new
 17494839,[FE] Carousel banners: bulk upload and campaign automation,2026-09-28T12:54:49Z,2026-11-03T08:29:14Z,,completed
 17494840,[BE] Carousel banners: bulk upload and campaign automation,2026-09-28T12:54:58Z,2026-10-29T15:17:00Z,,completed
@@ -1864,8 +1865,8 @@ id,name,createdAt,completedAt,dueDate,status
 17532743,"[BE] MySQL schema, Bolt import and NestJS API",2026-10-13T12:52:38Z,,,new
 17540901,[FE] Add deposit labels,2026-10-16T13:36:20Z,2026-12-10T16:16:43Z,,completed
 17534231,[BE] [Platform Admin] [Player State] Deposit wagering: coefficient 0 exempts a player,2026-10-14T07:59:05Z,,,new
-17537098,[BUG] GameBeat(and mancala) free-spin winnings from bonus packages are credited to the real balance instead of the bonus balance,2026-10-15T10:54:52Z,2026-10-16T11:17:17Z,,completed
 17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
+17537098,[BUG] GameBeat(and mancala) free-spin winnings from bonus packages are credited to the real balance instead of the bonus balance,2026-10-15T10:54:52Z,2026-10-16T11:17:17Z,,completed
 17488242,"[FE | BE]Campaign banners for the Sign Up / Login page: bulk upload, scheduling and fallback",2026-09-24T10:09:43Z,,,new
 17481281,"Bonuses page – per-promo option to hide the ""expires in"" countdown on offered bonus cards",2026-09-21T11:33:36Z,,,new
 17418129,[IMPROVEMENT] UI style,2026-08-28T08:12:08Z,,,new
@@ -2187,7 +2188,7 @@ id,name,createdAt,completedAt,dueDate,status
 17447791,[FE] Page Builder history: change list and before/after diff viewer in Puck History panel,2026-09-07T18:57:42Z,2026-12-15T09:04:09Z,,completed
 17447900,[BE] Page Builder history: rollback endpoint to restore a previous snapshot,2026-09-07T19:04:31Z,2026-11-20T12:42:58Z,,completed
 17447901,"[FE] Page Builder history: ""Restore this version"" action in the History panel",2026-09-07T19:05:23Z,2026-12-15T09:04:45Z,,completed
-17447911,[BE] Page Builder history: retention job for old snapshots,2026-09-07T19:07:20Z,,,new
+17447911,[BE] Page Builder history: retention job for old snapshots,2026-09-07T19:07:20Z,2026-12-23T14:20:41Z,,completed
 17447992,[FE] Page Builder history: remove legacy history-response compatibility,2026-09-07T19:10:35Z,2026-12-15T09:04:48Z,,completed
 17448007,[BE] Page Builder history: remove legacy history endpoint compatibility,2026-09-07T19:11:31Z,,,new
 17557634,[BE] Implement an OAuth flow to authorize third-party applications with admin permissions,2026-10-26T10:23:06Z,2026-12-08T12:28:10Z,,completed
@@ -2253,7 +2254,7 @@ id,name,createdAt,completedAt,dueDate,status
 17652619,"[PROD] Withdrawal page: the ""Balance"" and ""Boost your cashout"" sections don't open with Enter or Space",2026-12-15T17:01:30Z,,,new
 17652618,[PROD] Drawers and dialogs don't handle the keyboard: the focus doesn't move in and Escape doesn't close them,2026-12-15T17:00:14Z,,,new
 17649857,"[PROD] Pages jump while they load: layout shift (CLS) above Google's ""good"" level on 4 main pages",2026-12-14T16:33:09Z,,,new
-17649167,[Sandboxes] BO › Promo Codes › Create: package search returns 500 (Unknown column 'title'),2026-12-14T13:19:04Z,,,new
+17649167,[Sandboxes] BO › Promo Codes › Create: package search returns 500 (Unknown column 'title'),2026-12-14T13:19:04Z,2026-12-23T14:20:19Z,,completed
 17648593,[Sandboxes] ConfigCat flag isNewDatepickerEnabled is missing from the sandbox configuration,2026-12-14T10:30:27Z,,,new
 17647382,[PROD] Forms: field errors are not tied to their field for screen readers,2026-12-13T12:54:40Z,,,new
 17647365,[PROD] Withdrawal page: React error #418 on every load,2026-12-13T11:30:48Z,,,new
@@ -2306,9 +2307,10 @@ id,name,createdAt,completedAt,dueDate,status
 17662372,[PROD] The browser sends the signed-in player's email to Sentry and to Customer.io,2026-12-21T12:03:46Z,,,new
 17662373,[PROD] Sign-in and password reset reveal whether an email is registered,2026-12-21T12:03:47Z,,,new
 17662374,[PROD] No limit on wrong passwords at player sign-in (POST /api/login),2026-12-21T12:03:47Z,,,new
-17662671,[PROD] GET /api/config-ui sometimes takes over 1 s in the nightly test run (intermittent),2026-12-21T12:48:27Z,,,new
+17662671,[PROD] GET /api/config-ui sometimes takes over 1 s in the nightly test run (intermittent),2026-12-21T12:48:27Z,2026-12-23T16:15:26Z,,completed
 17662866,[PROD] Accessibility: the hidden search input of the sign-up currency dropdown has black text (axe color-contrast),2026-12-21T14:35:30Z,,,new
 17662867,"[PROD] Accessibility: fill ""Collapsed label (tooltip)"" of the sidebar accent button in every language (content)",2026-12-21T14:35:30Z,,,new
 17664826,"[PROD] [Sandboxes] Promo codes: no limit on wrong promo codes, codes can be guessed",2026-12-22T11:50:33Z,,,new
 17664827,"[PROD] [Sandboxes] Promo codes: the answer tells whether a code exists (not eligible, used up, not started yet)",2026-12-22T11:50:33Z,,,new
 17664828,"[PROD] [Sandboxes] Promo codes: failed attempts are logged as plain text, no fields to count or alert on",2026-12-22T11:50:34Z,,,new
+17667501,Free-spin offer picker ignores game eligibility (has_fs) across all providers,2026-12-23T18:04:59Z,,,new
