@@ -303,6 +303,7 @@ id,name,createdAt,completedAt,dueDate,status
 17636521,[PLATFORM] A/B testing capability for Amaforce,2026-12-07T10:09:28Z,,2026-12-07,new
 17637687,[Contactor] HOT: most short-link taps shown as lost after the tracker — research and fix,2026-12-07T16:29:54Z,2026-12-10T09:14:06Z,2026-12-09,completed
 17663102,[BravoPlay] VIP Journey: Monthly Rewards widget redesign (mystery reward + deposit cohorts),2026-12-21T15:39:08Z,,2026-12-24,new
+17662816,Registration: email and phone validation and verification,2026-12-21T14:09:19Z,,2026-12-25,new
 17026932,[AF Bravo][Design] Error Pages,2026-02-09T09:13:47Z,,2027-01-10,new
 17643415,Affiliates: guarantee Scaleo delivery order and retries for re-attributed postbacks,2026-12-10T11:24:09Z,2026-12-17T17:12:47Z,,completed
 17643291,"[Telemetry] Follow-ups from QA of 17634152: read-back hardening, email false redaction, birth-date mask",2026-12-10T10:39:33Z,,,new
@@ -784,6 +785,7 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17666909,[Back office] HTML markup is shown as text in bonus package page headings,2026-12-23T12:56:24Z,,,new
 17664360,[FE] Bonus builder: show the regular first-deposit bonuses when no builder is available,2026-12-22T10:07:36Z,,,new
 17661351,Show players the right message when a game can't be opened,2026-12-21T09:58:06Z,,,new
 17659786,[QA] Write Strategy,2026-12-18T14:05:46Z,2026-12-18T14:06:03Z,,completed
@@ -845,7 +847,7 @@ id,name,createdAt,completedAt,dueDate,status
 17532744,[BE] Complaint and self-exclusion intake with Slack and email notifications,2026-10-13T12:53:16Z,2026-12-11T15:54:10Z,,completed
 17599635,Show and launch games for the player’s device (mobile / desktop) across the whole site,2026-11-18T12:48:36Z,,,new
 17613856,bonus-queue-service не засчитывает депозиты через Apple Pay Pylon и Interac,2026-11-25T18:29:16Z,2026-12-03T08:15:19Z,,completed
-17596788,[BE] Scaleo revshare: NGR overstated — zeroed start balance and missed pending withdrawals,2026-11-17T09:17:01Z,,,new
+17596788,[BE] Scaleo revshare: NGR overstated — zeroed start balance and missed pending withdrawals,2026-11-17T09:17:01Z,2026-12-23T11:07:09Z,,completed
 17614942,QA Automation: Add performance tests,2026-11-26T09:05:41Z,2026-12-01T13:32:06Z,,completed
 17594462,"[BE] [TECH DEBT] BQS — Isolate dynamic bonus execution from Platform DB (Redis runtime, internal activate/progress API, recovery)",2026-11-16T08:59:57Z,,,new
 17619104,[AUTO] Possible issues detected by automation,2026-11-27T15:19:01Z,2026-11-27T16:07:50Z,,completed
@@ -881,7 +883,7 @@ id,name,createdAt,completedAt,dueDate,status
 17397622,[Game Category] Category icons cannot be uploaded,2026-08-18T11:54:54Z,,,new
 17595578,Scaleo affiliates-sync: create codes for commission plans that players are on but the affiliate's plan list doesn't return,2026-11-16T15:00:15Z,2026-11-23T06:33:48Z,,completed
 17598233,"[BUG] Expired bonuses stay ""Wagering"" forever — expiry never set, BO Remove fails for packages in trash",2026-11-17T16:30:07Z,2026-11-18T16:35:50Z,,completed
-17397621,[Game Category] Rename the three category types to remove confusion,2026-08-18T11:54:20Z,,,new
+17397621,[Game Category] Rename the three category types to remove confusion,2026-08-18T11:54:20Z,2026-12-23T08:44:57Z,,completed
 17394620,AMA is taking the game list from the wrong skin on RP,2026-08-17T11:23:24Z,,,new
 17392894,FS Split pack,2026-08-16T21:44:24Z,,,reopened
 17590495,[FE] Закрыть форму регистрации на стaром браво,2026-11-12T12:13:10Z,2026-11-16T09:13:22Z,,completed
@@ -1173,7 +1175,7 @@ id,name,createdAt,completedAt,dueDate,status
 17644604,Доработка функционала агрегатора,2026-12-10T22:43:25Z,,,new
 17644851,Доработка платежной системы на платформе,2026-12-11T08:00:07Z,,,new
 17646341,AI-бот поддержки в Chatwoot,2026-12-11T14:45:36Z,,,new
-17647068,[BE] Prevent Vesara withdrawal-limit tags from being assigned to players in other projects,2026-12-11T16:56:33Z,,,new
+17647068,[BE] Prevent Vesara withdrawal-limit tags from being assigned to players in other projects,2026-12-11T16:56:33Z,2026-12-23T08:50:48Z,,completed
 17649390,[BUG] Cashier allows selecting a bonus in the wrong currency,2026-12-14T14:23:47Z,2026-12-17T16:20:25Z,,completed
 17355819,[FE] Вынести общие хелперы row-click и класса строки для desktop/mobile таблиц,2026-07-27T15:51:28Z,2026-11-11T12:43:51Z,,completed
 17615682,Payments: static per-currency minimum deposit limits for payment methods,2026-11-26T12:53:47Z,2026-11-30T11:03:02Z,,completed
@@ -1191,10 +1193,14 @@ id,name,createdAt,completedAt,dueDate,status
 17355853,"[FE] Разные мелкие правки консистентности (AllGames, SignUpPage.config, withdrawal.schema, verifyPhoneCode)",2026-07-27T16:11:09Z,2026-11-11T10:03:12Z,,completed
 17663709,Доработка лимитов в агрегаторе,2026-12-21T19:47:35Z,2026-12-22T11:23:05Z,,completed
 17105749,Daily tasks,2026-03-16T11:10:05Z,2026-09-01T16:49:41Z,,completed
+17664696,Доработка интеграции для Paydex,2026-12-22T11:23:40Z,,,new
+17665798,Интеграция Blik(siquro),2026-12-22T15:22:44Z,,,new
 17106710,Meeting,2026-03-16T15:39:55Z,2026-09-01T16:49:06Z,,completed
 17099356,[Bonus] Improve Bonus Queue Tab in Player Card,2026-03-11T12:40:57Z,2026-08-14T13:38:56Z,,completed
 17546304,apple/google pay integration (pylon),2026-10-20T12:11:13Z,2026-11-19T08:49:44Z,,completed
+17666187,Open Banking add brand field in request,2026-12-22T21:18:56Z,,,new
 17545689,[FE] Move Game cards to the new section in the Edit mode,2026-10-20T09:34:11Z,2026-11-16T08:13:21Z,,completed
+17666360,"[FE] Withdraw page: show the real reason when a withdrawal limit is reached (not ""below minimum"")",2026-12-23T08:51:50Z,,,new
 17121309,Daily tasks,2026-03-23T10:48:31Z,2026-09-01T16:49:31Z,,completed
 17582662,Add to Sandbox all transaction types matching prod,2026-11-09T09:46:57Z,2026-11-26T13:36:31Z,,completed
 17179290,Meetings,2026-04-20T11:02:41Z,2026-09-01T16:50:01Z,,completed
@@ -1345,9 +1351,6 @@ id,name,createdAt,completedAt,dueDate,status
 17533437,Фиксы в автофиле,2026-10-13T17:21:21Z,2026-10-23T08:31:32Z,,completed
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
-17664696,Доработка интеграции для Paydex,2026-12-22T11:23:40Z,,,new
-17665798,Интеграция Blik(siquro),2026-12-22T15:22:44Z,,,new
-17666187,Open Banking add brand field in request,2026-12-22T21:18:56Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -1861,8 +1864,8 @@ id,name,createdAt,completedAt,dueDate,status
 17532743,"[BE] MySQL schema, Bolt import and NestJS API",2026-10-13T12:52:38Z,,,new
 17540901,[FE] Add deposit labels,2026-10-16T13:36:20Z,2026-12-10T16:16:43Z,,completed
 17534231,[BE] [Platform Admin] [Player State] Deposit wagering: coefficient 0 exempts a player,2026-10-14T07:59:05Z,,,new
-17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
 17537098,[BUG] GameBeat(and mancala) free-spin winnings from bonus packages are credited to the real balance instead of the bonus balance,2026-10-15T10:54:52Z,2026-10-16T11:17:17Z,,completed
+17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
 17488242,"[FE | BE]Campaign banners for the Sign Up / Login page: bulk upload, scheduling and fallback",2026-09-24T10:09:43Z,,,new
 17481281,"Bonuses page – per-promo option to hide the ""expires in"" countdown on offered bonus cards",2026-09-21T11:33:36Z,,,new
 17418129,[IMPROVEMENT] UI style,2026-08-28T08:12:08Z,,,new
@@ -2207,7 +2210,7 @@ id,name,createdAt,completedAt,dueDate,status
 17476891,[FE] Registration & Login Interface Update,2026-09-18T01:23:34Z,,,new
 17563771,[FE] Hide and block restricted games for players with a restricted tag,2026-10-28T21:03:00Z,,,new
 17544399,[Promo configs] Tag holder: give the same config to a player more than once,2026-10-19T15:15:13Z,,,new
-17533166,BO API: switch games on/off and set their order per skin,2026-10-13T14:56:51Z,,,new
+17533166,BO API: switch games on/off and set their order per skin,2026-10-13T14:56:51Z,2026-12-23T08:51:34Z,,completed
 17592536,[Anti-fraud] Device & identity signals for multi-account detection — Phase 1 Background,2026-11-13T10:47:14Z,,,new
 17490263,Game sorting for logged-out players by country,2026-09-25T08:58:20Z,2026-12-21T04:35:24Z,,completed
 17630099,[PROD] [Localization] <html lang> is removed after switching languages in the header (until a reload),2026-12-02T13:15:00Z,2026-12-17T12:27:15Z,,completed
@@ -2259,9 +2262,9 @@ id,name,createdAt,completedAt,dueDate,status
 17645337,[PROD] SEO: robots.txt and sitemap.xml do not exist (HTML page answered instead),2026-12-11T10:46:48Z,,,new
 17645335,[PROD] SEO: no canonical link and no hreflang links on the main pages,2026-12-11T10:45:48Z,2026-12-16T11:18:13Z,,completed
 17645333,"[PROD] SEO: no main heading (h1) on 4 pages, and the same meta description on every page",2026-12-11T10:44:02Z,2026-12-17T08:49:53Z,,completed
-17645298,"[PROD] Accessibility: buttons without an accessible name, and an unlabelled currency field on sign-up",2026-12-11T10:42:27Z,,,new
-17645294,"[PROD] Mobile menu: Escape does not close it, and Tab does not enter it",2026-12-11T10:38:38Z,,,new
-17645143,[PROD] Search dialog: the keyboard focus escapes it and is not returned,2026-12-11T09:41:24Z,,,reopened
+17645298,"[PROD] Accessibility: buttons without an accessible name, and an unlabelled currency field on sign-up",2026-12-11T10:42:27Z,2026-12-23T09:02:14Z,,completed
+17645294,"[PROD] Mobile menu: Escape does not close it, and Tab does not enter it",2026-12-11T10:38:38Z,2026-12-23T08:46:05Z,,completed
+17645143,[PROD] Search dialog: the keyboard focus escapes it and is not returned,2026-12-11T09:41:24Z,2026-12-23T08:47:39Z,,completed
 17643471,[PROD] Footer: the Slotozilla badge link doesn't respond,2026-12-10T12:05:22Z,2026-12-16T08:27:54Z,,completed
 17643469,"[PROD] The ""Page Not Found"" page answers HTTP 200 instead of 404",2026-12-10T12:02:47Z,2026-12-16T11:18:20Z,,completed
 17643461,"[PROD] FAQ: ""Bravoplay.casino"" links are broken because of an unfilled placeholder %SITE_DOMAIN%",2026-12-10T11:55:07Z,2026-12-16T08:28:16Z,,completed
@@ -2271,7 +2274,7 @@ id,name,createdAt,completedAt,dueDate,status
 17631152,[CI] Start the QA full regression on PROD after every successful PROD deploy,2026-12-03T09:10:02Z,,,new
 17629303,[PROD] [Performance] Site and game search are slow for periods of time: search sometimes shows only a spinner for more than 10 s,2026-12-02T08:51:11Z,,,new
 17630092,"[PROD] [Localization] Footer link ""Dices"" is mistranslated as a verb (""Sagst"", ""Dis"")",2026-12-02T13:10:59Z,2026-12-02T15:42:06Z,,completed
-17620725,"[API] [PROD] availableToWithdraw is a number on PROD, text on sandboxes",2026-11-30T11:23:43Z,,,new
+17620725,"[API] [PROD] availableToWithdraw is a number on PROD, text on sandboxes",2026-11-30T11:23:43Z,2026-12-23T13:42:10Z,,completed
 17620515,[UI] [Sandboxes] Pages took more than 15 s to become clickable,2026-11-30T10:10:25Z,,,new
 17620500,[API] [Sandboxes] The VIP level is missing in the header and /vip/progress answered 503,2026-11-30T10:04:50Z,,,new
 17620491,[API] [PROD] [Sandboxes] The wallet list crashes the server: 500,2026-11-30T10:01:34Z,,,new
