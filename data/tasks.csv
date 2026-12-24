@@ -787,7 +787,7 @@ id,name,createdAt,completedAt,dueDate,status
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
 17667910,[FE] Animated gift box in Sidebar and All Games → My Bonuses,2026-12-24T12:09:42Z,,,new
 17667242,"[BE] [Platform Admin] Deposit wagering: close the short withdrawal window after a deposit, fix ""Effective now"" after a refused save",2026-12-23T15:00:51Z,,,new
-17666909,[Back office] HTML markup is shown as text in bonus package page headings,2026-12-23T12:56:24Z,,,new
+17666909,[Back office] HTML markup is shown as text in bonus package page headings,2026-12-23T12:56:24Z,2026-12-24T14:08:37Z,,completed
 17664360,[FE] Bonus builder: show the regular first-deposit bonuses when no builder is available,2026-12-22T10:07:36Z,,,new
 17661351,Show players the right message when a game can't be opened,2026-12-21T09:58:06Z,,,new
 17659786,[QA] Write Strategy,2026-12-18T14:05:46Z,2026-12-18T14:06:03Z,,completed
@@ -906,7 +906,7 @@ id,name,createdAt,completedAt,dueDate,status
 17361540,The games aren't working,2026-07-29T20:45:20Z,,,new
 17527022,Change logos in the footer,2026-10-09T07:41:12Z,2026-10-09T21:36:37Z,,completed
 17417134,[BE] Add game cover images to Promofy game catalog export,2026-08-27T16:24:24Z,,,reopened
-17356293,Some game providers are unavailable on the website,2026-07-28T00:43:35Z,,,reopened
+17356293,Some game providers are unavailable on the website,2026-07-28T00:43:35Z,2026-12-24T15:36:45Z,,completed
 17350317,"CRM: CIO: Add event in CIO AMAFORCE to identify users, who refused to select bonus",2026-07-23T10:50:36Z,,,new
 17580435,"[BUG] ""Add tag"" button dissapears on prod env",2026-11-06T08:33:21Z,2026-11-09T08:07:39Z,,completed
 17537065,[FE] Winnings block and footer jump during winners data refresh,2026-10-15T10:35:57Z,2026-11-12T10:45:01Z,,completed
@@ -957,7 +957,7 @@ id,name,createdAt,completedAt,dueDate,status
 16646090,"Implement ""Recent Slots"" Category on Home Page",2025-06-16T09:39:00Z,,,new
 16271797,FE Functionality Refactoring,2024-11-11T08:22:47Z,,,new
 17108723,Direct access to /en/my/profile leads to broken UI state and may cause Loading chunk failed error,2026-03-17T15:26:29Z,,,new
-17131786,Fix null reference JS error in registration page component,2026-03-27T08:25:04Z,,,new
+17131786,Fix null reference JS error in registration page component,2026-03-27T08:25:04Z,2026-12-24T14:36:41Z,,completed
 17336738,[EVENBET] Tournament Leaderboard Calculation Service — EvenBet Platform,2026-07-16T13:13:03Z,2026-11-20T20:42:28Z,,completed
 17405276,Create design for merch items,2026-08-21T16:04:36Z,2026-11-02T08:48:57Z,,completed
 17458114,Third Free Spins Pack Is Cancelled in Split Bonus,2026-09-08T20:11:54Z,2026-10-05T09:04:18Z,,completed
@@ -1353,6 +1353,7 @@ id,name,createdAt,completedAt,dueDate,status
 17533437,Фиксы в автофиле,2026-10-13T17:21:21Z,2026-10-23T08:31:32Z,,completed
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
+17668106,[FE] Quick Navigation chips: stable analytics key in Puck builder + full click/view telemetry,2026-12-24T15:20:51Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -1869,7 +1870,7 @@ id,name,createdAt,completedAt,dueDate,status
 17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
 17537098,[BUG] GameBeat(and mancala) free-spin winnings from bonus packages are credited to the real balance instead of the bonus balance,2026-10-15T10:54:52Z,2026-10-16T11:17:17Z,,completed
 17488242,"[FE | BE]Campaign banners for the Sign Up / Login page: bulk upload, scheduling and fallback",2026-09-24T10:09:43Z,,,new
-17481281,"Bonuses page – per-promo option to hide the ""expires in"" countdown on offered bonus cards",2026-09-21T11:33:36Z,,,reopened
+17481281,"Bonuses page – per-promo option to hide the ""expires in"" countdown on offered bonus cards",2026-09-21T11:33:36Z,2026-12-24T14:07:02Z,,completed
 17418129,[IMPROVEMENT] UI style,2026-08-28T08:12:08Z,,,new
 17391783,"[Bug] Cancelled bonus is shown as ""Waiting Deposit"" in the player's Bonus Queue",2026-08-14T14:34:44Z,,,new
 17486208,"[BUG] Tags show ""Stored Player State rule is malformed"" and cannot be saved",2026-09-23T12:38:13Z,2026-09-24T10:14:06Z,,completed
@@ -2167,7 +2168,7 @@ id,name,createdAt,completedAt,dueDate,status
 17616943,[BE] Duplicate phone numbers across player accounts - normalization and uniqueness validation,2026-11-26T18:55:58Z,2026-11-27T16:36:30Z,,completed
 17607905,Pilot.bet: games don't open,2026-11-23T14:00:48Z,2026-12-09T10:58:12Z,,completed
 17604602,[BUG] Demo mode doesn't work for any EvenBet game,2026-11-20T12:42:35Z,2026-11-24T13:02:10Z,,completed
-17447753,[EPIC] Page Builder (Puck) config change history with before/after snapshots,2026-09-07T18:52:23Z,,,new
+17447753,[EPIC] Page Builder (Puck) config change history with before/after snapshots,2026-09-07T18:52:23Z,2026-12-24T15:43:17Z,,completed
 17600664,"The cashier treats an empty ""Max Amount"" as a €0 limit, so the bonus can't be selected",2026-11-18T17:14:15Z,2026-11-26T13:01:08Z,,completed
 17600628,"Cashback and Rakeback promos: different rewards per tier (Free Spins, fixed cash, % cash)",2026-11-18T16:44:47Z,2026-12-16T12:51:32Z,,completed
 17600527,Deposit grants every activated bonus instead of only the one the player chose,2026-11-18T15:57:54Z,2026-12-02T12:04:59Z,,completed
@@ -2191,7 +2192,7 @@ id,name,createdAt,completedAt,dueDate,status
 17447901,"[FE] Page Builder history: ""Restore this version"" action in the History panel",2026-09-07T19:05:23Z,2026-12-15T09:04:45Z,,completed
 17447911,[BE] Page Builder history: retention job for old snapshots,2026-09-07T19:07:20Z,2026-12-23T14:20:41Z,,completed
 17447992,[FE] Page Builder history: remove legacy history-response compatibility,2026-09-07T19:10:35Z,2026-12-15T09:04:48Z,,completed
-17448007,[BE] Page Builder history: remove legacy history endpoint compatibility,2026-09-07T19:11:31Z,,,new
+17448007,[BE] Page Builder history: remove legacy history endpoint compatibility,2026-09-07T19:11:31Z,2026-12-24T15:42:55Z,,completed
 17557634,[BE] Implement an OAuth flow to authorize third-party applications with admin permissions,2026-10-26T10:23:06Z,2026-12-08T12:28:10Z,,completed
 17557635,"[BE] Game cover admin API: formats, skins, games, upload, remove, set default",2026-10-26T10:23:41Z,2026-12-16T10:12:54Z,,completed
 17557638,[BE] Cover Factory: platform connection and publish queue,2026-10-26T10:24:25Z,2026-12-16T10:13:35Z,,completed
@@ -2258,9 +2259,9 @@ id,name,createdAt,completedAt,dueDate,status
 17649167,[Sandboxes] BO › Promo Codes › Create: package search returns 500 (Unknown column 'title'),2026-12-14T13:19:04Z,2026-12-23T14:20:19Z,,completed
 17648593,[Sandboxes] ConfigCat flag isNewDatepickerEnabled is missing from the sandbox configuration,2026-12-14T10:30:27Z,,,new
 17647382,[PROD] Forms: field errors are not tied to their field for screen readers,2026-12-13T12:54:40Z,,,new
-17647365,[PROD] Withdrawal page: React error #418 on every load,2026-12-13T11:30:48Z,,,new
+17647365,[PROD] Withdrawal page: React error #418 on every load,2026-12-13T11:30:48Z,2026-12-24T14:06:30Z,,completed
 17647364,"[PROD] Forms: no autofill hints, and the profile email field opens no email keyboard",2026-12-13T11:29:51Z,2026-12-16T11:17:58Z,,completed
-17647363,[PROD] Signed-in pages: buttons without an accessible name and fields without a label,2026-12-13T11:28:27Z,,,new
+17647363,[PROD] Signed-in pages: buttons without an accessible name and fields without a label,2026-12-13T11:28:27Z,2026-12-24T14:06:04Z,,completed
 17645337,[PROD] SEO: robots.txt and sitemap.xml do not exist (HTML page answered instead),2026-12-11T10:46:48Z,,,new
 17645335,[PROD] SEO: no canonical link and no hreflang links on the main pages,2026-12-11T10:45:48Z,2026-12-16T11:18:13Z,,completed
 17645333,"[PROD] SEO: no main heading (h1) on 4 pages, and the same meta description on every page",2026-12-11T10:44:02Z,2026-12-17T08:49:53Z,,completed
