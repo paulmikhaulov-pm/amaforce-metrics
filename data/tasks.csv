@@ -785,6 +785,7 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17667910,[FE] Animated gift box in Sidebar and All Games → My Bonuses,2026-12-24T12:09:42Z,,,new
 17667242,"[BE] [Platform Admin] Deposit wagering: close the short withdrawal window after a deposit, fix ""Effective now"" after a refused save",2026-12-23T15:00:51Z,,,new
 17666909,[Back office] HTML markup is shown as text in bonus package page headings,2026-12-23T12:56:24Z,,,new
 17664360,[FE] Bonus builder: show the regular first-deposit bonuses when no builder is available,2026-12-22T10:07:36Z,,,new
@@ -836,8 +837,8 @@ id,name,createdAt,completedAt,dueDate,status
 17617958,[QA Automation] Analyze Test Run Results,2026-11-27T11:17:23Z,,,reopened
 17617952,"[BE] Resolve existing duplicate phone numbers, normalize legacy phones and enforce DB uniqueness",2026-11-27T11:15:09Z,,,new
 17624990,QA Automation: Support for different locales,2026-11-30T17:40:31Z,2026-12-02T17:49:57Z,,completed
-17616370,[Puck Builder] Mobile navigation – show/hide each button by tags and GEO,2026-11-26T14:40:10Z,,,new
-17615830,[Puck Builder] Quick Navigation – show/hide each card by tags and GEO,2026-11-26T13:28:54Z,,,new
+17616370,[Puck Builder] Mobile navigation – show/hide each button by tags and GEO,2026-11-26T14:40:10Z,2026-12-24T09:06:29Z,,completed
+17615830,[Puck Builder] Quick Navigation – show/hide each card by tags and GEO,2026-11-26T13:28:54Z,2026-12-24T09:06:41Z,,completed
 17615295,QA Automation: Review and automate additional scenarios,2026-11-26T10:50:38Z,,,new
 17609689,[BE] Platform setup and configuration,2026-11-24T11:33:11Z,,,new
 17608031,"Game aggregator implementation: Imperium- second GambleHub integration (reuse _gh code, new endpoints) + Free Spins",2026-11-23T14:34:53Z,,,new
@@ -1126,7 +1127,7 @@ id,name,createdAt,completedAt,dueDate,status
 16495198,Describe the business Bonus logic from the product perspective,2025-03-18T14:41:00Z,2026-10-22T20:02:49Z,,completed
 17281876,Bonus placeholders not replaced for non-logged-in (guest) users,2026-06-17T11:51:32Z,2026-06-30T08:45:49Z,,completed
 17488249,Email validation warning during registration,2026-09-24T10:16:14Z,,,new
-17505573,Payment methods: tags to hide a method from users,2026-10-02T10:23:51Z,,,new
+17505573,Payment methods: tags to hide a method from users,2026-10-02T10:23:51Z,2026-12-24T10:09:16Z,,completed
 17042836,[BE] Logs standartisation NodeJs,2026-02-13T09:44:43Z,2026-10-30T08:41:39Z,,completed
 17273896,[BE] User profile comments for backoffice admins,2026-06-12T14:49:10Z,2026-06-30T13:46:55Z,,completed
 17528531,"[BUG] Text field is not cleared when changing the trigger to ""Promo Code"" and remains disabled",2026-10-10T18:23:00Z,,,new
@@ -1868,7 +1869,7 @@ id,name,createdAt,completedAt,dueDate,status
 17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
 17537098,[BUG] GameBeat(and mancala) free-spin winnings from bonus packages are credited to the real balance instead of the bonus balance,2026-10-15T10:54:52Z,2026-10-16T11:17:17Z,,completed
 17488242,"[FE | BE]Campaign banners for the Sign Up / Login page: bulk upload, scheduling and fallback",2026-09-24T10:09:43Z,,,new
-17481281,"Bonuses page – per-promo option to hide the ""expires in"" countdown on offered bonus cards",2026-09-21T11:33:36Z,,,new
+17481281,"Bonuses page – per-promo option to hide the ""expires in"" countdown on offered bonus cards",2026-09-21T11:33:36Z,,,reopened
 17418129,[IMPROVEMENT] UI style,2026-08-28T08:12:08Z,,,new
 17391783,"[Bug] Cancelled bonus is shown as ""Waiting Deposit"" in the player's Bonus Queue",2026-08-14T14:34:44Z,,,new
 17486208,"[BUG] Tags show ""Stored Player State rule is malformed"" and cannot be saved",2026-09-23T12:38:13Z,2026-09-24T10:14:06Z,,completed
@@ -2200,17 +2201,17 @@ id,name,createdAt,completedAt,dueDate,status
 17603827,[FE] Advent Calendar UI & Player Interaction,2026-11-20T09:15:47Z,2026-12-02T16:42:43Z,,completed
 17603589,"[BE][PAP] Calendar Configuration, Activation, Rewards & API",2026-11-20T08:29:21Z,2026-12-02T16:42:39Z,,completed
 17603581,[BE][PSS] Temporal Rules & Activation-Aware Evaluation,2026-11-20T08:27:16Z,2026-12-02T16:42:40Z,,completed
-17630464,[Promo configs] Tag as a reward type (with optional duration),2026-12-02T16:12:38Z,,,new
+17630464,[Promo configs] Tag as a reward type (with optional duration),2026-12-02T16:12:38Z,2026-12-24T08:32:56Z,,completed
 17630400,"[Promo configs] Promofy prize as a flag on the trigger type, not a separate trigger type",2026-12-02T15:56:31Z,,,new
 17464069,[BE] Investigate 5–6s API response delay between Frontend BFF and Backend API,2026-09-11T10:49:59Z,,,new
 17529944,"Game categories: add a separate internal ""Tech title"" field",2026-10-12T10:28:21Z,,,new
-17600701,Option to revoke all unclaimed rewards when a promo config is stopped,2026-11-18T17:42:25Z,,,new
+17600701,Option to revoke all unclaimed rewards when a promo config is stopped,2026-11-18T17:42:25Z,2026-12-24T08:32:45Z,,completed
 17573952,Integrate new game aggregator (c2gaming),2026-11-03T08:26:45Z,,,new
 17498199,"[EPIC] Migrate Validance (Anjouan & Curaçao validators) to NestJS + React + MySQL on Docker Compose, keeping every issued licence seal working",2026-09-30T05:29:35Z,,,new
 17534891,EvenBet → AMA game sync: games deleted on EvenBet must not be synced to AMA,2026-10-14T11:26:56Z,,,new
 17476891,[FE] Registration & Login Interface Update,2026-09-18T01:23:34Z,,,new
-17563771,[FE] Hide and block restricted games for players with a restricted tag,2026-10-28T21:03:00Z,,,new
-17544399,[Promo configs] Tag holder: give the same config to a player more than once,2026-10-19T15:15:13Z,,,new
+17563771,[FE] Hide and block restricted games for players with a restricted tag,2026-10-28T21:03:00Z,2026-12-24T08:29:20Z,,completed
+17544399,[Promo configs] Tag holder: give the same config to a player more than once,2026-10-19T15:15:13Z,2026-12-24T09:07:33Z,,completed
 17533166,BO API: switch games on/off and set their order per skin,2026-10-13T14:56:51Z,2026-12-23T08:51:34Z,,completed
 17592536,[Anti-fraud] Device & identity signals for multi-account detection — Phase 1 Background,2026-11-13T10:47:14Z,,,new
 17490263,Game sorting for logged-out players by country,2026-09-25T08:58:20Z,2026-12-21T04:35:24Z,,completed
@@ -2253,7 +2254,7 @@ id,name,createdAt,completedAt,dueDate,status
 17652620,"[PROD] Home page banner keeps sliding when ""Reduce motion"" is on, and has no pause button",2026-12-15T17:02:26Z,,,new
 17652619,"[PROD] Withdrawal page: the ""Balance"" and ""Boost your cashout"" sections don't open with Enter or Space",2026-12-15T17:01:30Z,,,new
 17652618,[PROD] Drawers and dialogs don't handle the keyboard: the focus doesn't move in and Escape doesn't close them,2026-12-15T17:00:14Z,,,new
-17649857,"[PROD] Pages jump while they load: layout shift (CLS) above Google's ""good"" level on 4 main pages",2026-12-14T16:33:09Z,,,new
+17649857,"[PROD] Pages jump while they load: layout shift (CLS) above Google's ""good"" level on 4 main pages",2026-12-14T16:33:09Z,2026-12-24T10:49:31Z,,completed
 17649167,[Sandboxes] BO › Promo Codes › Create: package search returns 500 (Unknown column 'title'),2026-12-14T13:19:04Z,2026-12-23T14:20:19Z,,completed
 17648593,[Sandboxes] ConfigCat flag isNewDatepickerEnabled is missing from the sandbox configuration,2026-12-14T10:30:27Z,,,new
 17647382,[PROD] Forms: field errors are not tied to their field for screen readers,2026-12-13T12:54:40Z,,,new
