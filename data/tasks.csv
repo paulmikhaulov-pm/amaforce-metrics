@@ -305,9 +305,10 @@ id,name,createdAt,completedAt,dueDate,status
 17663102,[BravoPlay] VIP Journey: Monthly Rewards widget redesign (mystery reward + deposit cohorts),2026-12-21T15:39:08Z,,2026-12-24,new
 17662816,Registration: email and phone validation and verification,2026-12-21T14:09:19Z,,2026-12-25,new
 17668176,[BO] VIP and Pre-VIP deposit tags: 4 automatic tags (BravoPlay),2026-12-25T12:05:57Z,2026-12-28T10:03:07Z,2026-12-29,completed
+17670212,URGENT AMA: Security check - 129 automated sign-ups on 26 December,2026-12-30T10:07:40Z,,2026-12-30,new
 17026932,[AF Bravo][Design] Error Pages,2026-02-09T09:13:47Z,,2027-01-10,new
 17668159,AMA: Send self-exclusion and bonus data to Customer.io,2026-12-25T10:52:16Z,,2027-01-15,new
-17668152,AMA: Send player language changes from the site to Customer.io,2026-12-25T10:19:30Z,,2027-01-15,new
+17668152,AMA: Send player language changes from the site to Customer.io,2026-12-25T10:19:30Z,2026-12-30T08:53:13Z,2027-01-15,completed
 17643415,Affiliates: guarantee Scaleo delivery order and retries for re-attributed postbacks,2026-12-10T11:24:09Z,2026-12-17T17:12:47Z,,completed
 17643291,"[Telemetry] Follow-ups from QA of 17634152: read-back hardening, email false redaction, birth-date mask",2026-12-10T10:39:33Z,,,new
 17460645,[FE] Header elements overlap the Search field on 1024–1280px viewport width,2026-09-10T07:05:08Z,,,new
@@ -788,6 +789,7 @@ id,name,createdAt,completedAt,dueDate,status
 17618801,"[BE] Platform: gamification hooks (session endpoint, RG outbox, bonus grant and claim, FX target, deposit outbox fields)",2026-11-27T14:00:59Z,,,new
 17618803,"[DevOps] Gamification: a4c-gamify repository, build-once CI and sandbox service registration",2026-11-27T14:01:02Z,,,new
 17618804,"[FE] Gamification: widget shell, views and host embed",2026-11-27T14:01:03Z,,,new
+17670203,"[Puck Builder] Start and end date for Promofy widgets, Quick Navigation cards and mobile menu",2026-12-30T09:58:03Z,,,new
 17669642,Scaleo report: NGR overstated for players whose registration has no affiliate code,2026-12-29T13:56:37Z,,,new
 17655889,"[QA Automation] Add list of ""To be automated"" tests / areas",2026-12-17T10:09:02Z,2026-12-17T12:23:03Z,,completed
 17668592,[PRODUCT] Barbershop: player quality score for FTD shaving,2026-12-28T10:54:43Z,,,new
@@ -867,7 +869,7 @@ id,name,createdAt,completedAt,dueDate,status
 17542984,Deposit Wagering - add Allowed / Prohibited Game Categories (same as the bonus package wagering),2026-10-19T10:01:32Z,,,new
 17534560,[BE] Deposit Wagering - Existing deposit remains locked after enforcement is re-enabled,2026-10-14T09:49:41Z,,,new
 17526098,[FE][Design] Horizontal page overflow caused by long tab label on mobile,2026-10-08T15:49:05Z,,,new
-17526089,[FE] Info icon overflows game iframe boundaries when error message is long,2026-10-08T15:35:29Z,,,new
+17526089,[FE] Info icon overflows game iframe boundaries when error message is long,2026-10-08T15:35:29Z,2026-12-30T11:21:38Z,,completed
 17499788,[BE] Bulk banner upload: raise the file limit and overwrite files with the same name,2026-09-30T13:20:52Z,,,new
 17488352,Scaleo postback retry: process players in bounded batches,2026-09-24T10:23:26Z,,,new
 17612527,Promofy: stop dead-lettering non-game messages on gprocessing; fix the OTEL env label,2026-11-25T09:50:59Z,2026-11-26T09:20:46Z,,completed
@@ -1219,11 +1221,12 @@ id,name,createdAt,completedAt,dueDate,status
 17668532,[BE][Bonus] Enforce required bonus package before deposit reward (AMA Day After Deals),2026-12-28T09:13:26Z,,,new
 17668643,Free-spin offer form: Game stays selected after producer change; SlotPark missing in producer list,2026-12-28T12:10:06Z,,,new
 17597643,"[SECURITY] Asset upload: force .svg extension for vector files (webshell upload vector, incident 2026-11)",2026-11-17T14:35:34Z,2026-11-24T14:22:24Z,,completed
-17669191,[BO] Bonus package edit page returns error 500 (out of memory),2026-12-29T07:43:31Z,,,new
+17669191,[BO] Bonus package edit page returns error 500 (out of memory),2026-12-29T07:43:31Z,2026-12-30T12:09:23Z,,completed
 17350765,[FE] Перенести телеметрию в useVerificationForm для форм email/phone,2026-07-23T14:12:28Z,2026-10-28T17:27:59Z,,completed
 17355843,[FE] Убрать сплошной @ts-nocheck из ~66 тест-файлов,2026-07-27T16:09:22Z,2026-10-30T15:58:43Z,,completed
 17597920,"[SECURITY] DocumentUploadService: store MIME-derived extension, not client extension",2026-11-17T15:02:01Z,2026-11-24T13:52:22Z,,completed
 17669409,[BE][BUG] Guest profiles on same IP may trigger Potential_Fraud and block deposit bonuses (AMA),2026-12-29T10:17:57Z,,,new
+17668151,[FE] Мультибренд: разный UI для брендов и работа дизайн-команды в a4c-frontend,2026-12-25T10:17:59Z,,,new
 17597921,[SECURITY] ProjectBanners: sanitize upload filename and use MIME-derived extension,2026-11-17T15:02:07Z,2026-11-24T12:59:50Z,,completed
 17583907,Homepage – Winnings block displays broken game covers due to external image URLs,2026-11-09T16:31:23Z,2026-11-18T11:03:00Z,,completed
 17597922,[SECURITY] GameContentController: sanitize upload filename and use MIME-derived extension,2026-11-17T15:02:12Z,2026-11-26T13:11:15Z,,completed
@@ -1368,6 +1371,7 @@ id,name,createdAt,completedAt,dueDate,status
 17131411,[EPIC] Investigate and reduce /deposit page load time,2026-03-26T20:36:30Z,2026-05-19T14:57:08Z,,completed
 17657357,[QA][PROD] New Games — verify Provider Coverage against live player activity,2026-12-17T16:11:44Z,2026-12-18T09:48:24Z,,completed
 17457533,[FE] User may be temporarily or completely logged out after returning from the payment page,2026-09-08T13:59:38Z,2026-09-25T09:52:55Z,,completed
+17670348,[BE] Автоматически передавать домены проектов в payment gateway (сейчас депозиты на новом домене падают с 503),2026-12-30T13:02:48Z,,,new
 16217438,Main page,2024-10-11T09:03:09Z,2025-02-20T08:22:40Z,,completed
 16217455,Info page,2024-10-11T09:03:45Z,,,reopened
 16217456,Game suppliers,2024-10-11T09:04:09Z,,,new
@@ -1883,8 +1887,8 @@ id,name,createdAt,completedAt,dueDate,status
 17532743,"[BE] MySQL schema, Bolt import and NestJS API",2026-10-13T12:52:38Z,,,new
 17540901,[FE] Add deposit labels,2026-10-16T13:36:20Z,2026-12-10T16:16:43Z,,completed
 17534231,[BE] [Platform Admin] [Player State] Deposit wagering: coefficient 0 exempts a player,2026-10-14T07:59:05Z,,,new
-17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
 17537098,[BUG] GameBeat(and mancala) free-spin winnings from bonus packages are credited to the real balance instead of the bonus balance,2026-10-15T10:54:52Z,2026-10-16T11:17:17Z,,completed
+17534347,"[BE] Bonus package cascade: keep free-spin winnings out of it, stop logging it as an error",2026-10-14T08:39:58Z,2026-10-21T14:11:53Z,,completed
 17488242,"[FE | BE]Campaign banners for the Sign Up / Login page: bulk upload, scheduling and fallback",2026-09-24T10:09:43Z,,,new
 17481281,"Bonuses page – per-promo option to hide the ""expires in"" countdown on offered bonus cards",2026-09-21T11:33:36Z,2026-12-24T14:07:02Z,,completed
 17418129,[IMPROVEMENT] UI style,2026-08-28T08:12:08Z,,,new
@@ -2063,6 +2067,7 @@ id,name,createdAt,completedAt,dueDate,status
 17637716,[BE] Fix duplicate rollback handling in Wallet to prevent game blocking,2026-12-07T16:45:24Z,2026-12-08T16:05:22Z,,completed
 17645230,"[EPIC] Daily Race — ежедневная гонка по обороту (две лиги), MVP",2026-12-11T10:19:04Z,,,new
 17668164,"[EPIC] AMA | Customer.io — player data, promo eligibility and event delivery",2026-12-25T11:43:01Z,,,new
+17670471,[BE][BO] Phone number takeover: the real owner reclaims a number held unverified by another account,2026-12-30T17:19:44Z,,,new
 16919943,[BE] Implement Unified Error Codes,2025-12-01T05:44:41Z,,,new
 16919944,[FE] Integrate Unified Error Codes,2025-12-01T05:44:55Z,,,new
 16933655,[FE] [user session] Pass Session ID for Live Sessions,2025-12-05T10:25:10Z,2026-01-20T16:15:31Z,,completed
@@ -2247,7 +2252,7 @@ id,name,createdAt,completedAt,dueDate,status
 17653837,"[PROD] Home page: game section headers are wider than a phone screen, so the page scrolls sideways",2026-12-16T10:50:51Z,,,new
 17653584,"[PROD] Enlarged text spills out of cards, FAQ questions and the phone bottom menu",2026-12-16T10:04:08Z,,,new
 17652620,"[PROD] Home page banner keeps sliding when ""Reduce motion"" is on, and has no pause button",2026-12-15T17:02:26Z,,,new
-17652619,"[PROD] Withdrawal page: the ""Balance"" and ""Boost your cashout"" sections don't open with Enter or Space",2026-12-15T17:01:30Z,,,new
+17652619,"[PROD] Withdrawal page: the ""Balance"" and ""Boost your cashout"" sections don't open with Enter or Space",2026-12-15T17:01:30Z,2026-12-30T11:22:12Z,,completed
 17652618,[PROD] Drawers and dialogs don't handle the keyboard: the focus doesn't move in and Escape doesn't close them,2026-12-15T17:00:14Z,,,new
 17649857,"[PROD] Pages jump while they load: layout shift (CLS) above Google's ""good"" level on 4 main pages",2026-12-14T16:33:09Z,2026-12-24T10:49:31Z,,completed
 17649167,[Sandboxes] BO › Promo Codes › Create: package search returns 500 (Unknown column 'title'),2026-12-14T13:19:04Z,2026-12-23T14:20:19Z,,completed
@@ -2275,7 +2280,7 @@ id,name,createdAt,completedAt,dueDate,status
 17620515,[UI] [Sandboxes] Pages took more than 15 s to become clickable,2026-11-30T10:10:25Z,,,new
 17620500,[API] [Sandboxes] The VIP level is missing in the header and /vip/progress answered 503,2026-11-30T10:04:50Z,,,new
 17620491,[API] [PROD] [Sandboxes] The wallet list crashes the server: 500,2026-11-30T10:01:34Z,,,new
-17620140,[API] [Sandboxes] Withdrawal limits are missing,2026-11-30T08:58:07Z,,,new
+17620140,[API] [Sandboxes] Withdrawal limits are missing,2026-11-30T08:58:07Z,2026-12-30T13:32:55Z,,completed
 17619970,"[API] [PROD] [Sandboxes] ""My tournaments"" crashes the server: 500",2026-11-30T08:23:40Z,,,new
 17619233,[API] [PROD] [Sandboxes] Registration through the API accepts a 1-character password,2026-11-27T16:29:55Z,,,new
 17532452,Investigate проблема быстродействия ответов бэкенда,2026-10-13T11:35:59Z,,,new
@@ -2297,7 +2302,7 @@ id,name,createdAt,completedAt,dueDate,status
 17661215,[PROD] No cookie consent banner; cookies are set on the first visit and the Cookie Policy does not name them,2026-12-21T09:08:41Z,,,new
 17661216,"[PROD] Privacy Policy reads like a generic template: names services the site does not use, not the ones it does",2026-12-21T09:08:42Z,,,new
 17661302,"[PROD] Deposit: ""Siquro error: HTTP 400"" shown instead of a clear message when Siquro's monthly limit is reached; no fallback to another PSP",2026-12-21T09:35:11Z,,,new
-17662369,"[PROD] Player profile API shows the player's own anti-fraud assessment (fraud_status, lbd_score, lbd_verdict)",2026-12-21T12:03:46Z,,,new
+17662369,"[PROD] Player profile API shows the player's own anti-fraud assessment (fraud_status, lbd_score, lbd_verdict)",2026-12-21T12:03:46Z,2026-12-30T11:23:20Z,,completed
 17662370,[PROD] Security headers missing on the storefront and the API; the API names its PHP version,2026-12-21T12:03:46Z,,,new
 17662371,"[PROD] Player's email is stored in the readable ""user"" cookie (no HttpOnly or Secure, 400 days)",2026-12-21T12:03:46Z,,,new
 17662372,[PROD] The browser sends the signed-in player's email to Sentry and to Customer.io,2026-12-21T12:03:46Z,,,new
@@ -2320,3 +2325,5 @@ id,name,createdAt,completedAt,dueDate,status
 17669243,[Sandboxes] Puck builder: a disabled Publish button doesn't say why,2026-12-29T08:12:04Z,,,new
 17669319,[PROD] Password reset link opens the English page for players of other languages,2026-12-29T09:19:55Z,2026-12-29T10:01:01Z,,completed
 17669678,"[Sandboxes] c2gaming: Amatic games show CAD, AUD and NZD amounts as US$",2026-12-29T14:20:44Z,,,new
+17670179,"[PROD] Header: ""Sign In"" and ""Sign Up"" have the same text in German, Dutch and Croatian",2026-12-30T09:23:17Z,2026-12-30T12:12:35Z,,completed
+17670180,"[PROD] English sites: the header is in another language (en-NZ in Dutch, en-CA ""My Bonuses"" in French)",2026-12-30T09:23:19Z,,,new
