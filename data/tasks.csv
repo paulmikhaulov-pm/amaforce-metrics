@@ -2327,3 +2327,8 @@ id,name,createdAt,completedAt,dueDate,status
 17669678,"[Sandboxes] c2gaming: Amatic games show CAD, AUD and NZD amounts as US$",2026-12-29T14:20:44Z,,,new
 17670179,"[PROD] Header: ""Sign In"" and ""Sign Up"" have the same text in German, Dutch and Croatian",2026-12-30T09:23:17Z,2026-12-30T12:12:35Z,,completed
 17670180,"[PROD] English sites: the header is in another language (en-NZ in Dutch, en-CA ""My Bonuses"" in French)",2026-12-30T09:23:19Z,,,new
+17670539,"[Sandboxes] Profile: the hint ""This number is not saved yet"" is not translated (English in German and French)",2026-12-31T07:57:55Z,,,new
+17670540,"[Sandboxes] Profile: screen readers never announce the hint ""This number is not saved yet""",2026-12-31T07:57:56Z,,,new
+17670858,[PROD] Storefront answers 503 when two pages load at the same time from one client,2026-12-31T13:28:16Z,,,new
+17670879,"[PROD] Storefront: a player who comes back after an hour is signed out, although the refresh token lasts 14 days",2026-12-31T13:34:48Z,,,new
+17670885,[PROD] API: the access token still works after GET /logout (passes on sandboxes),2026-12-31T13:38:47Z,,,new
